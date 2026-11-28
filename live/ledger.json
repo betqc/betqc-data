@@ -56802,7 +56802,7 @@
  {
   "key": "8d4d857a9a957498c2c0b8d8feb4b15e|1X2|A|",
   "placed_ts": "2026-11-25T23:44:10Z",
-  "status": "open",
+  "status": "settled",
   "event_id": "8d4d857a9a957498c2c0b8d8feb4b15e",
   "league": "SUI",
   "commence": "2026-11-28T19:30:00Z",
@@ -56825,13 +56825,14 @@
   "confirmed": null,
   "close_p": 0.25919,
   "clv": 0.03674,
-  "result": null,
-  "pnl": null,
-  "score": null,
+  "result": "lost",
+  "pnl": -1.0,
+  "score": "0-0",
   "primary": true,
   "close_odds": 3.858,
   "close_final": true,
-  "close_lead_min": 461.8
+  "close_lead_min": 461.8,
+  "settled_ts": "2026-11-28T21:34:38Z"
  },
  {
   "key": "40236ab976955345ebd1edb72abf6b22|1X2|H|",

@@ -56871,7 +56871,7 @@
  {
   "key": "5234972ac1cce283a058f387ac45eac6|1X2|A|",
   "placed_ts": "2026-11-25T23:44:10Z",
-  "status": "open",
+  "status": "settled",
   "event_id": "5234972ac1cce283a058f387ac45eac6",
   "league": "POL",
   "commence": "2026-11-28T19:15:00Z",
@@ -56894,13 +56894,14 @@
   "confirmed": null,
   "close_p": 0.25072,
   "clv": 0.02796,
-  "result": null,
-  "pnl": null,
-  "score": null,
+  "result": "lost",
+  "pnl": -1.0,
+  "score": "1-1",
   "primary": true,
   "close_odds": 3.988,
   "close_final": true,
-  "close_lead_min": 446.8
+  "close_lead_min": 446.8,
+  "settled_ts": "2026-11-28T21:12:24Z"
  },
  {
   "key": "8a1de34b2f93482a80c60404f5422271|1X2|H|",

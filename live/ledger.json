@@ -60185,7 +60185,7 @@
  {
   "key": "69fc06d019491be2aa1bf69b8f8041e3|1X2|A|",
   "placed_ts": "2026-11-27T11:46:52Z",
-  "status": "open",
+  "status": "settled",
   "event_id": "69fc06d019491be2aa1bf69b8f8041e3",
   "league": "SP1",
   "commence": "2026-11-29T15:15:00Z",
@@ -60208,18 +60208,14 @@
   "confirmed": true,
   "close_p": 0.81566,
   "clv": 0.03588,
-  "result": null,
-  "pnl": null,
+  "result": "won",
+  "pnl": 0.27,
   "score": "1-5",
   "primary": true,
   "close_odds": 1.226,
   "close_final": true,
   "close_lead_min": 1646.8,
-  "live": {
-   "score": "1-5",
-   "now": "won",
-   "ts": "2026-11-29T17:12:16Z"
-  }
+  "settled_ts": "2026-11-29T17:23:00Z"
  },
  {
   "key": "f745c0453880329819da1ecfde118f1c|1X2|D|",
@@ -63978,7 +63974,7 @@
  {
   "key": "69fc06d019491be2aa1bf69b8f8041e3|1X2|A||v2",
   "placed_ts": "2026-11-29T03:20:59Z",
-  "status": "open",
+  "status": "settled",
   "event_id": "69fc06d019491be2aa1bf69b8f8041e3",
   "league": "SP1",
   "commence": "2026-11-29T15:15:00Z",
@@ -64001,23 +63997,19 @@
   "confirmed": true,
   "close_p": 0.81566,
   "clv": 0.03588,
-  "result": null,
-  "pnl": null,
+  "result": "won",
+  "pnl": 0.27,
   "score": "1-5",
   "strategy": "v2",
   "close_odds": 1.226,
   "close_final": true,
   "close_lead_min": 1646.8,
-  "live": {
-   "score": "1-5",
-   "now": "won",
-   "ts": "2026-11-29T17:12:16Z"
-  }
+  "settled_ts": "2026-11-29T17:23:00Z"
  },
  {
   "key": "69fc06d019491be2aa1bf69b8f8041e3|1X2|A||qc",
   "placed_ts": "2026-11-29T03:20:59Z",
-  "status": "open",
+  "status": "settled",
   "event_id": "69fc06d019491be2aa1bf69b8f8041e3",
   "league": "SP1",
   "commence": "2026-11-29T15:15:00Z",
@@ -64040,18 +64032,14 @@
   "confirmed": true,
   "close_p": 0.81566,
   "clv": 0.03588,
-  "result": null,
-  "pnl": null,
+  "result": "won",
+  "pnl": 0.27,
   "score": "1-5",
   "strategy": "qc",
   "close_odds": 1.226,
   "close_final": true,
   "close_lead_min": 1646.8,
-  "live": {
-   "score": "1-5",
-   "now": "won",
-   "ts": "2026-11-29T17:12:16Z"
-  }
+  "settled_ts": "2026-11-29T17:23:00Z"
  },
  {
   "key": "71c08940a73e9f42d503449f052a1bdf|1X2|H||v2",

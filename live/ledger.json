@@ -61031,7 +61031,7 @@
  {
   "key": "98415e21c147d701bd81e70b1af0f3a7|1X2|A|",
   "placed_ts": "2026-11-27T11:46:52Z",
-  "status": "open",
+  "status": "settled",
   "event_id": "98415e21c147d701bd81e70b1af0f3a7",
   "league": "D1",
   "commence": "2026-11-29T18:30:00Z",
@@ -61054,13 +61054,14 @@
   "confirmed": true,
   "close_p": 0.3151,
   "clv": 0.03982,
-  "result": null,
-  "pnl": null,
-  "score": null,
+  "result": "won",
+  "pnl": 2.3,
+  "score": "1-2",
   "primary": true,
   "close_odds": 3.174,
   "close_final": true,
-  "close_lead_min": 1841.8
+  "close_lead_min": 1841.8,
+  "settled_ts": "2026-11-29T20:32:53Z"
  },
  {
   "key": "a0cb53ac67285a074ae43865d0891ff8|1X2|A|",

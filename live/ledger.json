@@ -60596,11 +60596,16 @@
   "clv": 0.03723,
   "result": null,
   "pnl": null,
-  "score": null,
+  "score": "1-0",
   "primary": true,
   "close_odds": 4.821,
   "close_final": true,
-  "close_lead_min": 1691.8
+  "close_lead_min": 1691.8,
+  "live": {
+   "score": "1-0",
+   "now": "lost",
+   "ts": "2026-11-29T17:56:36Z"
+  }
  },
  {
   "key": "eac7209d871ae3ebf0d2f5ffdd2fdee9|1X2|A|",

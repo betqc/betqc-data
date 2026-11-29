@@ -59734,7 +59734,9 @@
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 3.258
+  "close_odds": 3.258,
+  "close_final": true,
+  "close_lead_min": 1451.8
  },
  {
   "key": "0689fad71c2bc2820c8946edb854b89f|1X2|A|",
@@ -60485,7 +60487,9 @@
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 4.088
+  "close_odds": 4.088,
+  "close_final": true,
+  "close_lead_min": 1451.8
  },
  {
   "key": "ee2f876832dcd55d952ae1857515b304|1X2|H|",

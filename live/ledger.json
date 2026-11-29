@@ -63414,7 +63414,7 @@
  {
   "key": "f892ea6d5eca105c36ca9468b12857f2|1X2|H|",
   "placed_ts": "2026-11-28T11:48:13Z",
-  "status": "open",
+  "status": "settled",
   "event_id": "f892ea6d5eca105c36ca9468b12857f2",
   "league": "SP1",
   "commence": "2026-11-29T20:00:00Z",
@@ -63437,18 +63437,14 @@
   "confirmed": true,
   "close_p": 0.4589,
   "clv": 0.01876,
-  "result": null,
-  "pnl": null,
+  "result": "lost",
+  "pnl": -1.0,
   "score": "2-4",
   "primary": true,
   "close_odds": 2.179,
   "close_final": true,
   "close_lead_min": 1931.8,
-  "live": {
-   "score": "2-4",
-   "now": "lost",
-   "ts": "2026-11-29T22:00:59Z"
-  }
+  "settled_ts": "2026-11-29T22:12:10Z"
  },
  {
   "key": "09bb0ba9a9025d64fed410375c0c8f80|1X2|A|",
@@ -64185,7 +64181,7 @@
  {
   "key": "f892ea6d5eca105c36ca9468b12857f2|1X2|H||v2",
   "placed_ts": "2026-11-29T08:11:59Z",
-  "status": "open",
+  "status": "settled",
   "event_id": "f892ea6d5eca105c36ca9468b12857f2",
   "league": "SP1",
   "commence": "2026-11-29T20:00:00Z",
@@ -64208,18 +64204,14 @@
   "confirmed": true,
   "close_p": 0.4589,
   "clv": 0.01876,
-  "result": null,
-  "pnl": null,
+  "result": "lost",
+  "pnl": -1.0,
   "score": "2-4",
   "strategy": "v2",
   "close_odds": 2.179,
   "close_final": true,
   "close_lead_min": 1931.8,
-  "live": {
-   "score": "2-4",
-   "now": "lost",
-   "ts": "2026-11-29T22:00:59Z"
-  }
+  "settled_ts": "2026-11-29T22:12:10Z"
  },
  {
   "key": "d12e5cab1c311e27cef5a36e8a545f3b|1X2|H||v2",
@@ -64259,7 +64251,7 @@
  {
   "key": "f892ea6d5eca105c36ca9468b12857f2|1X2|H||qc",
   "placed_ts": "2026-11-29T08:11:59Z",
-  "status": "open",
+  "status": "settled",
   "event_id": "f892ea6d5eca105c36ca9468b12857f2",
   "league": "SP1",
   "commence": "2026-11-29T20:00:00Z",
@@ -64282,18 +64274,14 @@
   "confirmed": true,
   "close_p": 0.4589,
   "clv": 0.01876,
-  "result": null,
-  "pnl": null,
+  "result": "lost",
+  "pnl": -1.0,
   "score": "2-4",
   "strategy": "qc",
   "close_odds": 2.179,
   "close_final": true,
   "close_lead_min": 1931.8,
-  "live": {
-   "score": "2-4",
-   "now": "lost",
-   "ts": "2026-11-29T22:00:59Z"
-  }
+  "settled_ts": "2026-11-29T22:12:10Z"
  },
  {
   "key": "342640e76c87dd0c75d13f51795d1e30|1X2|H||v2",

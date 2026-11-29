@@ -60314,7 +60314,9 @@
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 4.65
+  "close_odds": 4.65,
+  "close_final": true,
+  "close_lead_min": 1751.8
  },
  {
   "key": "067753ca2e86ca4cec98f6b4005830bf|1X2|A|",
@@ -62816,7 +62818,9 @@
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 1.912
+  "close_odds": 1.912,
+  "close_final": true,
+  "close_lead_min": 1751.8
  },
  {
   "key": "c81520b9a9794749cfdab57f89bdeb16|1X2|D|",
@@ -63276,7 +63280,7 @@
  {
   "key": "f4e0a881abf2fc607ce769d8c738b639|1X2|H|",
   "placed_ts": "2026-11-28T11:48:13Z",
-  "status": "open",
+  "status": "settled",
   "event_id": "f4e0a881abf2fc607ce769d8c738b639",
   "league": "DEN",
   "commence": "2026-11-29T15:00:00Z",
@@ -63299,13 +63303,14 @@
   "confirmed": null,
   "close_p": 0.44704,
   "clv": 0.01926,
-  "result": null,
-  "pnl": null,
-  "score": null,
+  "result": "lost",
+  "pnl": -1.0,
+  "score": "0-0",
   "primary": true,
   "close_odds": 2.237,
   "close_final": true,
-  "close_lead_min": 1631.8
+  "close_lead_min": 1631.8,
+  "settled_ts": "2026-11-29T17:00:55Z"
  },
  {
   "key": "e12585885a7f135127f276b7f1ecdf89|1X2|D|",
@@ -63931,7 +63936,7 @@
  {
   "key": "f4e0a881abf2fc607ce769d8c738b639|1X2|H||v2",
   "placed_ts": "2026-11-29T03:09:53Z",
-  "status": "open",
+  "status": "settled",
   "event_id": "f4e0a881abf2fc607ce769d8c738b639",
   "league": "DEN",
   "commence": "2026-11-29T15:00:00Z",
@@ -63954,13 +63959,14 @@
   "confirmed": null,
   "close_p": 0.44704,
   "clv": 0.01926,
-  "result": null,
-  "pnl": null,
-  "score": null,
+  "result": "lost",
+  "pnl": -1.0,
+  "score": "0-0",
   "strategy": "v2",
   "close_odds": 2.237,
   "close_final": true,
-  "close_lead_min": 1631.8
+  "close_lead_min": 1631.8,
+  "settled_ts": "2026-11-29T17:00:55Z"
  },
  {
   "key": "69fc06d019491be2aa1bf69b8f8041e3|1X2|A||v2",
@@ -64094,7 +64100,9 @@
   "pnl": null,
   "score": null,
   "strategy": "v2",
-  "close_odds": 1.912
+  "close_odds": 1.912,
+  "close_final": true,
+  "close_lead_min": 1751.8
  },
  {
   "key": "c979bd4559d2d81a8e2fe8f2d4aec376|TOT|O|3.5|qc",
@@ -64126,7 +64134,9 @@
   "pnl": null,
   "score": null,
   "strategy": "qc",
-  "close_odds": 1.912
+  "close_odds": 1.912,
+  "close_final": true,
+  "close_lead_min": 1751.8
  },
  {
   "key": "f892ea6d5eca105c36ca9468b12857f2|1X2|H||v2",

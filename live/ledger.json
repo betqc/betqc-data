@@ -62648,7 +62648,7 @@
  {
   "key": "90e2fb42e06ff92ab3579d01103eab8e|1X2|A|",
   "placed_ts": "2026-11-28T11:48:13Z",
-  "status": "open",
+  "status": "settled",
   "event_id": "90e2fb42e06ff92ab3579d01103eab8e",
   "league": "NOR",
   "commence": "2026-11-30T18:00:00Z",
@@ -62671,13 +62671,14 @@
   "confirmed": null,
   "close_p": 0.21625,
   "clv": 0.05961,
-  "result": null,
-  "pnl": null,
-  "score": null,
+  "result": "lost",
+  "pnl": -1.0,
+  "score": "2-0",
   "primary": true,
   "close_odds": 4.624,
   "close_final": true,
-  "close_lead_min": 3251.8
+  "close_lead_min": 3251.8,
+  "settled_ts": "2026-11-30T20:00:28Z"
  },
  {
   "key": "aaa86a483888836242da663a46957894|1X2|A|",

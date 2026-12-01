@@ -64503,7 +64503,9 @@
   "pnl": null,
   "score": null,
   "strategy": "v2",
-  "close_odds": 1.486
+  "close_odds": 1.486,
+  "close_final": true,
+  "close_lead_min": 27.8
  },
  {
   "key": "10abd18165c999264777913e42c9f96c|1X2|A|",
@@ -64709,7 +64711,9 @@
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 1.486
+  "close_odds": 1.486,
+  "close_final": true,
+  "close_lead_min": 27.8
  },
  {
   "key": "daee481cabfc5ccc30c777d18e2bda08|1X2|H|",
@@ -64806,13 +64810,13 @@
   "stake_kelly": 10.79,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.69799,
-  "clv": 0.01906,
+  "close_p": 0.69895,
+  "clv": 0.02046,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 1.433
+  "close_odds": 1.431
  },
  {
   "key": "0c405290d0f977236962e55ba90c2c04|1X2|H|",
@@ -65062,9 +65066,16 @@
   "clv": -0.00513,
   "result": null,
   "pnl": null,
-  "score": null,
+  "score": "0-0",
   "primary": true,
-  "close_odds": 3.116
+  "close_odds": 3.116,
+  "close_final": true,
+  "close_lead_min": 27.8,
+  "live": {
+   "score": "0-0",
+   "now": "lost",
+   "ts": "2026-12-01T20:04:58Z"
+  }
  },
  {
   "key": "34bdfd6bd6ee37f62b90e1798192958a|TOT|U|2.5",

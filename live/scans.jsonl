@@ -2610,3 +2610,5 @@
 {"mode": "recalc", "new_bets": 1, "settled": 0, "credits_remaining": null, "credits_used": 0, "ts": "2026-12-01T16:54:28Z"}
 {"scan_ts": "2026-12-01T18:02:15Z", "horizon_h": 24, "leagues": {"SP1": "1 matchs"}, "rows": 94, "credits_remaining": 19952, "credits_used_scan": 2, "mode": "mid"}
 {"scan_ts": "2026-12-01T18:24:12Z", "horizon_h": 1.1666666666666665, "leagues": {"E2": "1 matchs"}, "rows": 80, "credits_remaining": 19950, "credits_used_scan": 2, "mode": "near"}
+{"scan_ts": "2026-12-01T18:58:08Z", "horizon_h": 24, "leagues": {"E2": "11 matchs", "E0": "1 matchs", "E3": "11 matchs", "NHL": "9 matchs, 9 en 3 issues", "NBA": "8 matchs"}, "rows": 3495, "credits_remaining": 19931, "credits_used_scan": 19, "mode": "near+mid"}
+{"mode": "recalc", "new_bets": 6, "settled": 0, "credits_remaining": null, "credits_used": 0, "ts": "2026-12-01T18:58:13Z"}

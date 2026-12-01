@@ -64419,13 +64419,13 @@
   "stake_kelly": 4.64,
   "tier": 3,
   "confirmed": true,
-  "close_p": 0.43978,
-  "clv": 0.02469,
+  "close_p": 0.43997,
+  "clv": 0.02513,
   "result": null,
   "pnl": null,
   "score": null,
   "strategy": "v2",
-  "close_odds": 2.274
+  "close_odds": 2.273
  },
  {
   "key": "82c8572825c5b9eeb3009483c3fd03f5|TOT|U|2.5|v2",
@@ -64451,13 +64451,13 @@
   "stake_kelly": 6.24,
   "tier": 4,
   "confirmed": null,
-  "close_p": 0.52499,
-  "clv": 0.02373,
+  "close_p": 0.51534,
+  "clv": 0.00491,
   "result": null,
   "pnl": null,
   "score": null,
   "strategy": "v2",
-  "close_odds": 1.905
+  "close_odds": 1.94
  },
  {
   "key": "f1a55e4fb84064b507658b86ddd6c060|1X2|H||v2",
@@ -64483,13 +64483,13 @@
   "stake_kelly": 10.63,
   "tier": 3,
   "confirmed": null,
-  "close_p": 0.67661,
-  "clv": 0.02168,
+  "close_p": 0.68713,
+  "clv": 0.03757,
   "result": null,
   "pnl": null,
   "score": null,
   "strategy": "v2",
-  "close_odds": 1.478
+  "close_odds": 1.455
  },
  {
   "key": "10abd18165c999264777913e42c9f96c|1X2|A|",
@@ -64611,13 +64611,13 @@
   "stake_kelly": 4.64,
   "tier": 3,
   "confirmed": true,
-  "close_p": 0.43978,
-  "clv": 0.02469,
+  "close_p": 0.43997,
+  "clv": 0.02513,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 2.274
+  "close_odds": 2.273
  },
  {
   "key": "82c8572825c5b9eeb3009483c3fd03f5|TOT|U|2.5",
@@ -64643,13 +64643,13 @@
   "stake_kelly": 6.24,
   "tier": 4,
   "confirmed": null,
-  "close_p": 0.52499,
-  "clv": 0.02373,
+  "close_p": 0.51534,
+  "clv": 0.00491,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 1.905
+  "close_odds": 1.94
  },
  {
   "key": "f1a55e4fb84064b507658b86ddd6c060|1X2|H|",
@@ -64675,13 +64675,13 @@
   "stake_kelly": 10.63,
   "tier": 3,
   "confirmed": null,
-  "close_p": 0.67661,
-  "clv": 0.02168,
+  "close_p": 0.68713,
+  "clv": 0.03757,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 1.478
+  "close_odds": 1.455
  },
  {
   "key": "daee481cabfc5ccc30c777d18e2bda08|1X2|H|",
@@ -64739,13 +64739,13 @@
   "stake_kelly": 2.49,
   "tier": 3,
   "confirmed": false,
-  "close_p": 0.33996,
-  "clv": 0.01989,
+  "close_p": 0.34601,
+  "clv": 0.03803,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 2.941
+  "close_odds": 2.89
  },
  {
   "key": "dc10f5ff4125d724e0fbfe7efe6d86aa|1X2|A|",
@@ -64842,5 +64842,37 @@
   "score": null,
   "primary": true,
   "close_odds": 1.605
+ },
+ {
+  "key": "b02e50a2b42a908621fe036761fe4736|1X2|A|",
+  "placed_ts": "2026-12-01T16:54:28Z",
+  "status": "open",
+  "event_id": "b02e50a2b42a908621fe036761fe4736",
+  "league": "E3",
+  "commence": "2026-12-01T19:45:00Z",
+  "home": "Grimsby Town",
+  "away": "Colchester United",
+  "market": "1X2",
+  "sel": "A",
+  "point": null,
+  "label": "Colchester United",
+  "book": "unibet_nl",
+  "book_name": "Unibet NL",
+  "odds": 4.8,
+  "fair_odds": 4.391,
+  "p": 0.2277,
+  "edge": 0.0931,
+  "edge_bfx": 0.019,
+  "kelly": 0.00613,
+  "stake_kelly": 6.13,
+  "tier": 4,
+  "confirmed": true,
+  "close_p": 0.22773,
+  "clv": 0.09312,
+  "result": null,
+  "pnl": null,
+  "score": null,
+  "primary": true,
+  "close_odds": 4.391
  }
 ]

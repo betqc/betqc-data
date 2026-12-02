@@ -65596,7 +65596,7 @@
  {
   "key": "53f52d3ce935c2d20ea97b9fa1ee197d|1X2|A|",
   "placed_ts": "2026-12-01T23:05:53Z",
-  "status": "open",
+  "status": "settled",
   "event_id": "53f52d3ce935c2d20ea97b9fa1ee197d",
   "league": "NBA",
   "commence": "2026-12-02T01:40:00Z",
@@ -65619,18 +65619,14 @@
   "confirmed": true,
   "close_p": 0.33768,
   "clv": 0.0468,
-  "result": null,
-  "pnl": null,
-  "score": "109-104",
+  "result": "lost",
+  "pnl": -1.0,
+  "score": "119-114",
   "primary": true,
   "close_odds": 2.961,
   "close_final": true,
   "close_lead_min": 19.7,
-  "live": {
-   "score": "109-104",
-   "now": "lost",
-   "ts": "2026-12-02T03:46:13Z"
-  }
+  "settled_ts": "2026-12-02T04:19:34Z"
  },
  {
   "key": "9624072633d6831ccec878409de3e7f8|1X2|A|",

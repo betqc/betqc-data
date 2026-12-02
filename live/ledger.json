@@ -65455,7 +65455,7 @@
  {
   "key": "968478b41b6e76e76d67c222a52b2506|1X2|A||v2",
   "placed_ts": "2026-12-01T23:05:53Z",
-  "status": "open",
+  "status": "settled",
   "event_id": "968478b41b6e76e76d67c222a52b2506",
   "league": "NBA",
   "commence": "2026-12-02T00:10:00Z",
@@ -65478,18 +65478,14 @@
   "confirmed": true,
   "close_p": 0.46829,
   "clv": 0.03492,
-  "result": null,
-  "pnl": null,
-  "score": "91-93",
+  "result": "won",
+  "pnl": 1.21,
+  "score": "107-124",
   "strategy": "v2",
   "close_odds": 2.135,
   "close_final": true,
   "close_lead_min": 29.8,
-  "live": {
-   "score": "91-93",
-   "now": "won",
-   "ts": "2026-12-02T01:54:14Z"
-  }
+  "settled_ts": "2026-12-02T02:27:54Z"
  },
  {
   "key": "9624072633d6831ccec878409de3e7f8|1X2|A||v2",
@@ -65519,21 +65515,21 @@
   "clv": 0.01835,
   "result": null,
   "pnl": null,
-  "score": "55-55",
+  "score": "80-76",
   "strategy": "v2",
   "close_odds": 2.357,
   "close_final": true,
   "close_lead_min": 26.3,
   "live": {
-   "score": "55-55",
+   "score": "80-76",
    "now": "lost",
-   "ts": "2026-12-02T01:54:14Z"
+   "ts": "2026-12-02T02:27:54Z"
   }
  },
  {
   "key": "968478b41b6e76e76d67c222a52b2506|1X2|A||qc",
   "placed_ts": "2026-12-01T23:05:53Z",
-  "status": "open",
+  "status": "settled",
   "event_id": "968478b41b6e76e76d67c222a52b2506",
   "league": "NBA",
   "commence": "2026-12-02T00:10:00Z",
@@ -65556,24 +65552,20 @@
   "confirmed": true,
   "close_p": 0.46829,
   "clv": 0.03492,
-  "result": null,
-  "pnl": null,
-  "score": "91-93",
+  "result": "won",
+  "pnl": 1.21,
+  "score": "107-124",
   "strategy": "qc",
   "close_odds": 2.135,
   "alerted": true,
   "close_final": true,
   "close_lead_min": 29.8,
-  "live": {
-   "score": "91-93",
-   "now": "won",
-   "ts": "2026-12-02T01:54:14Z"
-  }
+  "settled_ts": "2026-12-02T02:27:54Z"
  },
  {
   "key": "968478b41b6e76e76d67c222a52b2506|1X2|A|",
   "placed_ts": "2026-12-01T23:05:53Z",
-  "status": "open",
+  "status": "settled",
   "event_id": "968478b41b6e76e76d67c222a52b2506",
   "league": "NBA",
   "commence": "2026-12-02T00:10:00Z",
@@ -65596,18 +65588,14 @@
   "confirmed": true,
   "close_p": 0.46829,
   "clv": 0.03492,
-  "result": null,
-  "pnl": null,
-  "score": "91-93",
+  "result": "won",
+  "pnl": 1.21,
+  "score": "107-124",
   "primary": true,
   "close_odds": 2.135,
   "close_final": true,
   "close_lead_min": 29.8,
-  "live": {
-   "score": "91-93",
-   "now": "won",
-   "ts": "2026-12-02T01:54:14Z"
-  }
+  "settled_ts": "2026-12-02T02:27:54Z"
  },
  {
   "key": "53f52d3ce935c2d20ea97b9fa1ee197d|1X2|A|",
@@ -65637,15 +65625,15 @@
   "clv": 0.0468,
   "result": null,
   "pnl": null,
-  "score": "11-16",
+  "score": "48-51",
   "primary": true,
   "close_odds": 2.961,
   "close_final": true,
   "close_lead_min": 19.7,
   "live": {
-   "score": "11-16",
+   "score": "48-51",
    "now": "won",
-   "ts": "2026-12-02T01:54:14Z"
+   "ts": "2026-12-02T02:27:54Z"
   }
  },
  {
@@ -65676,15 +65664,15 @@
   "clv": 0.01835,
   "result": null,
   "pnl": null,
-  "score": "55-55",
+  "score": "80-76",
   "primary": true,
   "close_odds": 2.357,
   "close_final": true,
   "close_lead_min": 26.3,
   "live": {
-   "score": "55-55",
+   "score": "80-76",
    "now": "lost",
-   "ts": "2026-12-02T01:54:14Z"
+   "ts": "2026-12-02T02:27:54Z"
   }
  },
  {

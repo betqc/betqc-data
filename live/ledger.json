@@ -64559,13 +64559,13 @@
   "stake_kelly": 6.19,
   "tier": 1,
   "confirmed": null,
-  "close_p": 0.37115,
-  "clv": 0.00209,
+  "close_p": 0.36952,
+  "clv": -0.00229,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 2.694
+  "close_odds": 2.706
  },
  {
   "key": "836ad618789e171f7357649ce8e62b49|1X2|A|",
@@ -68604,13 +68604,13 @@
   "stake_kelly": 1.02,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.20026,
-  "clv": 0.01129,
+  "close_p": 0.19704,
+  "clv": -0.00494,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 4.994
+  "close_odds": 5.075
  },
  {
   "key": "f25c768a00d5a173b1e5e22a7176427c|1X2|H|",
@@ -69286,5 +69286,37 @@
   "score": null,
   "primary": true,
   "close_odds": 1.92
+ },
+ {
+  "key": "0c1ccc010b185ada698661a21316696c|TOT|U|2.5",
+  "placed_ts": "2026-12-03T05:17:43Z",
+  "status": "open",
+  "event_id": "0c1ccc010b185ada698661a21316696c",
+  "league": "E0",
+  "commence": "2026-12-03T20:00:00Z",
+  "home": "Tottenham Hotspur",
+  "away": "Fulham",
+  "market": "TOT",
+  "sel": "U",
+  "point": 2.5,
+  "label": "Moins de 2,5",
+  "book": "onexbet",
+  "book_name": "1xBet",
+  "odds": 2.06,
+  "fair_odds": 2.0,
+  "p": 0.5,
+  "edge": 0.03,
+  "edge_bfx": null,
+  "kelly": 0.00708,
+  "stake_kelly": 7.08,
+  "tier": 1,
+  "confirmed": null,
+  "close_p": 0.5,
+  "clv": 0.03,
+  "result": null,
+  "pnl": null,
+  "score": null,
+  "primary": true,
+  "close_odds": 2.0
  }
 ]

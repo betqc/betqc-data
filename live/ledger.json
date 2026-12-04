@@ -67172,13 +67172,13 @@
   "stake_kelly": 15.6,
   "tier": 1,
   "confirmed": null,
-  "close_p": 0.70878,
-  "clv": 0.02064,
+  "close_p": 0.70901,
+  "clv": 0.02098,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 1.411
+  "close_odds": 1.41
  },
  {
   "key": "4fe42abedc03cbb553ba2ed8d9983b29|1X2|H|",
@@ -67332,13 +67332,13 @@
   "stake_kelly": 6.72,
   "tier": 2,
   "confirmed": null,
-  "close_p": 0.53544,
-  "clv": 0.02804,
+  "close_p": 0.58424,
+  "clv": 0.12173,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 1.868
+  "close_odds": 1.712
  },
  {
   "key": "08bc048e18105e5b3e41fae5d67a0500|1X2|A|",
@@ -67460,13 +67460,13 @@
   "stake_kelly": 2.23,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.27494,
-  "clv": -0.08446,
+  "close_p": 0.27628,
+  "clv": -0.07999,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 3.637
+  "close_odds": 3.62
  },
  {
   "key": "1723ebe2bc6540360b5e349227f3cfd1|TOT|U|2.5",
@@ -67591,13 +67591,13 @@
   "stake_kelly": 7.95,
   "tier": 1,
   "confirmed": null,
-  "close_p": 0.66962,
-  "clv": 0.01112,
+  "close_p": 0.67855,
+  "clv": 0.02461,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 1.493
+  "close_odds": 1.474
  },
  {
   "key": "94929f40890e9c7e951802b99440308b|1X2|H|",
@@ -68965,13 +68965,13 @@
   "stake_kelly": 6.18,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.47718,
-  "clv": 0.03547,
+  "close_p": 0.47532,
+  "clv": 0.03144,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": false,
-  "close_odds": 2.096
+  "close_odds": 2.104
  },
  {
   "key": "bfd4403d5e49ce329c226c94d1bae155|1X2|A|",
@@ -69221,13 +69221,13 @@
   "stake_kelly": 0.97,
   "tier": 1,
   "confirmed": null,
-  "close_p": 0.19798,
-  "clv": 0.00969,
+  "close_p": 0.18357,
+  "clv": -0.06381,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 5.051
+  "close_odds": 5.448
  },
  {
   "key": "5afa7d67daab2f3dd9aecd3562a7440c|1X2|D|",
@@ -69416,13 +69416,13 @@
   "stake_kelly": 2.58,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.20273,
-  "clv": 0.07446,
+  "close_p": 0.20238,
+  "clv": 0.07263,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 4.933
+  "close_odds": 4.941
  },
  {
   "key": "c1b32a69a95876364c09e6c6fbae8a18|TOT|U|3",
@@ -69448,13 +69448,13 @@
   "stake_kelly": 10.12,
   "tier": 1,
   "confirmed": null,
-  "close_p": 0.5027,
-  "clv": 0.04058,
+  "close_p": 0.4973,
+  "clv": 0.02942,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 1.989
+  "close_odds": 2.011
  },
  {
   "key": "ecfbbd9537f81d25746539e719d015a0|1X2|H|",
@@ -71159,13 +71159,13 @@
   "stake_kelly": 3.53,
   "tier": 2,
   "confirmed": true,
-  "close_p": 0.40075,
-  "clv": 0.02191,
+  "close_p": 0.35841,
+  "clv": -0.08605,
   "result": null,
   "pnl": null,
   "score": null,
   "strategy": "v2",
-  "close_odds": 2.495
+  "close_odds": 2.79
  },
  {
   "key": "1a0b104e0d1de4302de2ed3be2e8f9af|1X2|H||v2",
@@ -71256,13 +71256,13 @@
   "stake_kelly": 3.53,
   "tier": 2,
   "confirmed": true,
-  "close_p": 0.40075,
-  "clv": 0.02191,
+  "close_p": 0.35841,
+  "clv": -0.08605,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 2.495
+  "close_odds": 2.79
  },
  {
   "key": "63464fd06ff621c032eee43679a0acc7|1X2|A|",
@@ -71327,5 +71327,37 @@
   "score": null,
   "primary": false,
   "close_odds": 1.4
+ },
+ {
+  "key": "fead8c029f933d58e55e0bd36236e87e|1X2|A|",
+  "placed_ts": "2026-12-04T16:54:52Z",
+  "status": "open",
+  "event_id": "fead8c029f933d58e55e0bd36236e87e",
+  "league": "E0",
+  "commence": "2026-12-05T15:00:00Z",
+  "home": "Manchester United",
+  "away": "Coventry City",
+  "market": "1X2",
+  "sel": "A",
+  "point": null,
+  "label": "Coventry City",
+  "book": "unibet_nl",
+  "book_name": "Unibet NL",
+  "odds": 6.0,
+  "fair_odds": 5.817,
+  "p": 0.1719,
+  "edge": 0.0315,
+  "edge_bfx": 0.0255,
+  "kelly": 0.00158,
+  "stake_kelly": 1.58,
+  "tier": 1,
+  "confirmed": true,
+  "close_p": 0.17192,
+  "clv": 0.03155,
+  "result": null,
+  "pnl": null,
+  "score": null,
+  "primary": false,
+  "close_odds": 5.817
  }
 ]

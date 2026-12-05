@@ -67297,15 +67297,15 @@
   "clv": 0.01921,
   "result": null,
   "pnl": null,
-  "score": "0-0",
+  "score": "1-0",
   "primary": true,
   "close_odds": 1.462,
   "close_final": true,
   "close_lead_min": 5.1,
   "live": {
-   "score": "0-0",
+   "score": "1-0",
    "now": "lost",
-   "ts": "2026-12-05T14:07:16Z"
+   "ts": "2026-12-05T14:43:10Z"
   }
  },
  {
@@ -69603,15 +69603,15 @@
   "clv": 0.05253,
   "result": null,
   "pnl": null,
-  "score": "0-0",
+  "score": "0-2",
   "primary": true,
   "close_odds": 3.135,
   "close_final": true,
   "close_lead_min": 5.1,
   "live": {
-   "score": "0-0",
-   "now": "won",
-   "ts": "2026-12-05T14:07:16Z"
+   "score": "0-2",
+   "now": "lost",
+   "ts": "2026-12-05T14:43:10Z"
   }
  },
  {
@@ -70945,13 +70945,13 @@
   "stake_kelly": 5.62,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.54572,
-  "clv": 0.01503,
+  "close_p": 0.53104,
+  "clv": -0.01226,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 1.832
+  "close_odds": 1.883
  },
  {
   "key": "c392b1fa1b32963c5daf3a415a0dfc2a|1X2|H|",
@@ -71553,13 +71553,13 @@
   "stake_kelly": 2.34,
   "tier": 2,
   "confirmed": null,
-  "close_p": 0.31176,
-  "clv": 0.04128,
+  "close_p": 0.31976,
+  "clv": 0.068,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 3.208
+  "close_odds": 3.127
  },
  {
   "key": "97ee81eed3e7940af47b6c7947eeb7fd|1X2|H||v2",
@@ -72477,15 +72477,15 @@
   "clv": -0.00183,
   "result": null,
   "pnl": null,
-  "score": "0-0",
+  "score": "1-0",
   "primary": true,
   "close_odds": 1.423,
   "close_final": true,
   "close_lead_min": 5.1,
   "live": {
-   "score": "0-0",
-   "now": "lost",
-   "ts": "2026-12-05T14:07:16Z"
+   "score": "1-0",
+   "now": "won",
+   "ts": "2026-12-05T14:43:10Z"
   }
  },
  {
@@ -72590,15 +72590,15 @@
   "clv": -0.00183,
   "result": null,
   "pnl": null,
-  "score": "0-0",
+  "score": "1-0",
   "strategy": "v2",
   "close_odds": 1.423,
   "close_final": true,
   "close_lead_min": 5.1,
   "live": {
-   "score": "0-0",
-   "now": "lost",
-   "ts": "2026-12-05T14:07:16Z"
+   "score": "1-0",
+   "now": "won",
+   "ts": "2026-12-05T14:43:10Z"
   }
  },
  {
@@ -73283,13 +73283,13 @@
   "stake_kelly": 7.0,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.54572,
-  "clv": 0.01503,
+  "close_p": 0.53104,
+  "clv": -0.01226,
   "result": null,
   "pnl": null,
   "score": null,
   "strategy": "v2",
-  "close_odds": 1.832
+  "close_odds": 1.883
  },
  {
   "key": "cd71180a378c01105112f52d2764b922|TOT|U|3.5|v2",
@@ -73591,13 +73591,13 @@
   "stake_kelly": 7.0,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.54572,
-  "clv": 0.01503,
+  "close_p": 0.53104,
+  "clv": -0.01226,
   "result": null,
   "pnl": null,
   "score": null,
   "strategy": "qc",
-  "close_odds": 1.832,
+  "close_odds": 1.883,
   "alerted": true
  },
  {
@@ -75163,15 +75163,15 @@
   "clv": 0.02605,
   "result": null,
   "pnl": null,
-  "score": "0-0",
+  "score": "1-0",
   "strategy": "v2",
   "close_odds": 1.462,
   "close_final": true,
   "close_lead_min": 5.1,
   "live": {
-   "score": "0-0",
+   "score": "1-0",
    "now": "lost",
-   "ts": "2026-12-05T14:07:16Z"
+   "ts": "2026-12-05T14:43:10Z"
   }
  },
  {
@@ -75202,16 +75202,16 @@
   "clv": 0.02605,
   "result": null,
   "pnl": null,
-  "score": "0-0",
+  "score": "1-0",
   "strategy": "qc",
   "close_odds": 1.462,
   "alerted": true,
   "close_final": true,
   "close_lead_min": 5.1,
   "live": {
-   "score": "0-0",
+   "score": "1-0",
    "now": "lost",
-   "ts": "2026-12-05T14:07:16Z"
+   "ts": "2026-12-05T14:43:10Z"
   }
  },
  {
@@ -75635,5 +75635,37 @@
   "score": null,
   "primary": false,
   "close_odds": 3.348
+ },
+ {
+  "key": "6cbde05289c15c4d196f0654a5a9dbf6|1X2|A|",
+  "placed_ts": "2026-12-05T14:43:02Z",
+  "status": "open",
+  "event_id": "6cbde05289c15c4d196f0654a5a9dbf6",
+  "league": "SP2",
+  "commence": "2026-12-05T15:15:00Z",
+  "home": "Sabadell FC",
+  "away": "SD Eibar",
+  "market": "1X2",
+  "sel": "A",
+  "point": null,
+  "label": "SD Eibar",
+  "book": "betanysports",
+  "book_name": "Betanysports",
+  "odds": 3.1,
+  "fair_odds": 3.011,
+  "p": 0.3322,
+  "edge": 0.0297,
+  "edge_bfx": 0.0096,
+  "kelly": 0.00353,
+  "stake_kelly": 3.53,
+  "tier": 2,
+  "confirmed": true,
+  "close_p": 0.33216,
+  "clv": 0.02968,
+  "result": null,
+  "pnl": null,
+  "score": null,
+  "primary": false,
+  "close_odds": 3.011
  }
 ]

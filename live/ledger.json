@@ -68890,7 +68890,9 @@
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 2.148
+  "close_odds": 2.148,
+  "close_final": true,
+  "close_lead_min": 35.4
  },
  {
   "key": "11e1b8546651036ec5c70eb8e91bb622|1X2|H|",
@@ -69389,7 +69391,9 @@
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 3.22
+  "close_odds": 3.22,
+  "close_final": true,
+  "close_lead_min": 35.4
  },
  {
   "key": "d3690d45037eb1c883632582907881c9|1X2|A|",
@@ -69523,7 +69527,9 @@
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 1.864
+  "close_odds": 1.864,
+  "close_final": true,
+  "close_lead_min": 35.4
  },
  {
   "key": "fead8c029f933d58e55e0bd36236e87e|1X2|D|",
@@ -69766,7 +69772,9 @@
   "pnl": null,
   "score": null,
   "primary": false,
-  "close_odds": 3.523
+  "close_odds": 3.523,
+  "close_final": true,
+  "close_lead_min": 35.4
  },
  {
   "key": "fa3db722f03c13fb73e6042d689e9c23|1X2|D|",
@@ -69798,7 +69806,9 @@
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 3.726
+  "close_odds": 3.726,
+  "close_final": true,
+  "close_lead_min": 35.4
  },
  {
   "key": "5eabefc221c0e7ede765b7a7aef6c59c|1X2|H|",
@@ -74722,7 +74732,9 @@
   "pnl": null,
   "score": null,
   "primary": false,
-  "close_odds": 3.235
+  "close_odds": 3.235,
+  "close_final": true,
+  "close_lead_min": 35.4
  },
  {
   "key": "58d8fa7cef8324ecf05ca1999b626968|1X2|H|",
@@ -76521,7 +76533,9 @@
   "pnl": null,
   "score": null,
   "strategy": "v2",
-  "close_odds": 1.193
+  "close_odds": 1.193,
+  "close_final": true,
+  "close_lead_min": 35.4
  },
  {
   "key": "a6378d2226c38068085412dcfe6ed2c9|1X2|H||qc",
@@ -76554,7 +76568,9 @@
   "score": null,
   "strategy": "qc",
   "close_odds": 1.193,
-  "alerted": true
+  "alerted": true,
+  "close_final": true,
+  "close_lead_min": 35.4
  },
  {
   "key": "a6378d2226c38068085412dcfe6ed2c9|1X2|H|",
@@ -76586,6 +76602,8 @@
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 1.193
+  "close_odds": 1.193,
+  "close_final": true,
+  "close_lead_min": 35.4
  }
 ]

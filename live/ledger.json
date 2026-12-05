@@ -67326,7 +67326,7 @@
   "live": {
    "score": "1-0",
    "now": "lost",
-   "ts": "2026-12-05T14:43:10Z"
+   "ts": "2026-12-05T15:18:53Z"
   }
  },
  {
@@ -69651,7 +69651,7 @@
   "live": {
    "score": "0-2",
    "now": "lost",
-   "ts": "2026-12-05T14:43:10Z"
+   "ts": "2026-12-05T15:18:53Z"
   }
  },
  {
@@ -70994,7 +70994,9 @@
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 1.883
+  "close_odds": 1.883,
+  "close_final": true,
+  "close_lead_min": 32.0
  },
  {
   "key": "c392b1fa1b32963c5daf3a415a0dfc2a|1X2|H|",
@@ -71611,7 +71613,9 @@
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 3.127
+  "close_odds": 3.127,
+  "close_final": true,
+  "close_lead_min": 32.0
  },
  {
   "key": "97ee81eed3e7940af47b6c7947eeb7fd|1X2|H||v2",
@@ -72536,7 +72540,7 @@
   "live": {
    "score": "1-0",
    "now": "won",
-   "ts": "2026-12-05T14:43:10Z"
+   "ts": "2026-12-05T15:18:53Z"
   }
  },
  {
@@ -72645,7 +72649,7 @@
   "live": {
    "score": "1-0",
    "now": "won",
-   "ts": "2026-12-05T14:43:10Z"
+   "ts": "2026-12-05T15:18:53Z"
   }
  },
  {
@@ -73366,7 +73370,9 @@
   "pnl": null,
   "score": null,
   "strategy": "v2",
-  "close_odds": 1.883
+  "close_odds": 1.883,
+  "close_final": true,
+  "close_lead_min": 32.0
  },
  {
   "key": "cd71180a378c01105112f52d2764b922|TOT|U|3.5|v2",
@@ -73678,7 +73684,9 @@
   "score": null,
   "strategy": "qc",
   "close_odds": 1.883,
-  "alerted": true
+  "alerted": true,
+  "close_final": true,
+  "close_lead_min": 32.0
  },
  {
   "key": "cd71180a378c01105112f52d2764b922|TOT|U|3.5|qc",
@@ -75284,7 +75292,7 @@
   "live": {
    "score": "1-0",
    "now": "lost",
-   "ts": "2026-12-05T14:43:10Z"
+   "ts": "2026-12-05T15:18:53Z"
   }
  },
  {
@@ -75324,7 +75332,7 @@
   "live": {
    "score": "1-0",
    "now": "lost",
-   "ts": "2026-12-05T14:43:10Z"
+   "ts": "2026-12-05T15:18:53Z"
   }
  },
  {
@@ -75828,6 +75836,8 @@
   "pnl": null,
   "score": null,
   "primary": false,
-  "close_odds": 3.011
+  "close_odds": 3.011,
+  "close_final": true,
+  "close_lead_min": 32.0
  }
 ]

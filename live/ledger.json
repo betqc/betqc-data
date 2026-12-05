@@ -67650,13 +67650,13 @@
   "stake_kelly": 1.41,
   "tier": 3,
   "confirmed": null,
-  "close_p": 0.27532,
-  "clv": 0.03245,
+  "close_p": 0.27043,
+  "clv": 0.01412,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 3.632
+  "close_odds": 3.698
  },
  {
   "key": "836ad618789e171f7357649ce8e62b49|1X2|H||v2",
@@ -69577,13 +69577,13 @@
   "stake_kelly": 6.78,
   "tier": 3,
   "confirmed": null,
-  "close_p": 0.39297,
-  "clv": -0.03723,
+  "close_p": 0.39176,
+  "clv": -0.04019,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 2.545
+  "close_odds": 2.553
  },
  {
   "key": "a07d1c516bad77e1089d3950962abd1b|1X2|H|",
@@ -69965,15 +69965,15 @@
   "clv": -0.00598,
   "result": null,
   "pnl": null,
-  "score": "1-0",
+  "score": "2-0",
   "primary": true,
   "close_odds": 1.982,
   "close_final": true,
   "close_lead_min": 32.0,
   "live": {
-   "score": "1-0",
+   "score": "2-0",
    "now": "won",
-   "ts": "2026-12-05T11:44:46Z"
+   "ts": "2026-12-05T12:21:06Z"
   }
  },
  {
@@ -72083,13 +72083,13 @@
   "stake_kelly": 4.35,
   "tier": 3,
   "confirmed": null,
-  "close_p": 0.40522,
-  "clv": -0.14904,
+  "close_p": 0.40871,
+  "clv": -0.14172,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 2.468
+  "close_odds": 2.447
  },
  {
   "key": "24d5861f7f820bd4e070deaaa063fac9|1X2|H|",
@@ -72342,13 +72342,13 @@
   "stake_kelly": 1.66,
   "tier": 3,
   "confirmed": null,
-  "close_p": 0.21454,
-  "clv": -0.05604,
+  "close_p": 0.19722,
+  "clv": -0.13222,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 4.661
+  "close_odds": 5.07
  },
  {
   "key": "6f5b4f94df499e2ddc648192989202ff|1X2|H|",
@@ -72438,13 +72438,13 @@
   "stake_kelly": 4.35,
   "tier": 3,
   "confirmed": null,
-  "close_p": 0.40522,
-  "clv": -0.14904,
+  "close_p": 0.40871,
+  "clv": -0.14172,
   "result": null,
   "pnl": null,
   "score": null,
   "strategy": "v2",
-  "close_odds": 2.468
+  "close_odds": 2.447
  },
  {
   "key": "6f5b4f94df499e2ddc648192989202ff|1X2|H||v2",
@@ -72502,13 +72502,13 @@
   "stake_kelly": 2.68,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.42085,
-  "clv": 0.05212,
+  "close_p": 0.40318,
+  "clv": 0.00796,
   "result": null,
   "pnl": null,
   "score": null,
   "strategy": "v2",
-  "close_odds": 2.376
+  "close_odds": 2.48
  },
  {
   "key": "04d179c8e39e54b01cb2a4477a92b5f5|1X2|D|",
@@ -72566,13 +72566,13 @@
   "stake_kelly": 2.68,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.42085,
-  "clv": 0.05212,
+  "close_p": 0.40318,
+  "clv": 0.00796,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 2.376
+  "close_odds": 2.48
  },
  {
   "key": "5089643216359c9456d425930e6c57d9|1X2|H||v2",
@@ -73019,13 +73019,13 @@
   "stake_kelly": 7.67,
   "tier": 2,
   "confirmed": null,
-  "close_p": 0.47328,
-  "clv": 0.03649,
+  "close_p": 0.47058,
+  "clv": 0.03058,
   "result": null,
   "pnl": null,
   "score": null,
   "strategy": "v2",
-  "close_odds": 2.113
+  "close_odds": 2.125
  },
  {
   "key": "bfd4403d5e49ce329c226c94d1bae155|TOT|U|3.5|v2",
@@ -73307,13 +73307,13 @@
   "stake_kelly": 7.67,
   "tier": 2,
   "confirmed": null,
-  "close_p": 0.47328,
-  "clv": 0.03649,
+  "close_p": 0.47058,
+  "clv": 0.03058,
   "result": null,
   "pnl": null,
   "score": null,
   "strategy": "qc",
-  "close_odds": 2.113,
+  "close_odds": 2.125,
   "alerted": true
  },
  {
@@ -73569,13 +73569,13 @@
   "stake_kelly": 7.67,
   "tier": 2,
   "confirmed": null,
-  "close_p": 0.47328,
-  "clv": 0.03649,
+  "close_p": 0.47058,
+  "clv": 0.03058,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 2.113
+  "close_odds": 2.125
  },
  {
   "key": "bfd4403d5e49ce329c226c94d1bae155|TOT|U|3.5",
@@ -74763,15 +74763,15 @@
   "clv": 0.03943,
   "result": null,
   "pnl": null,
-  "score": "1-0",
+  "score": "2-0",
   "strategy": "v2",
   "close_odds": 1.982,
   "close_final": true,
   "close_lead_min": 32.0,
   "live": {
-   "score": "1-0",
+   "score": "2-0",
    "now": "won",
-   "ts": "2026-12-05T11:44:46Z"
+   "ts": "2026-12-05T12:21:06Z"
   }
  },
  {
@@ -74802,16 +74802,112 @@
   "clv": 0.03943,
   "result": null,
   "pnl": null,
-  "score": "1-0",
+  "score": "2-0",
   "strategy": "qc",
   "close_odds": 1.982,
   "alerted": true,
   "close_final": true,
   "close_lead_min": 32.0,
   "live": {
-   "score": "1-0",
+   "score": "2-0",
    "now": "won",
-   "ts": "2026-12-05T11:44:46Z"
+   "ts": "2026-12-05T12:21:06Z"
   }
+ },
+ {
+  "key": "970dc7eb2831c85aeb9150785deffc39|1X2|A||v2",
+  "placed_ts": "2026-12-05T12:20:55Z",
+  "status": "open",
+  "event_id": "970dc7eb2831c85aeb9150785deffc39",
+  "league": "D3",
+  "commence": "2026-12-05T13:00:00Z",
+  "home": "SV Meppen",
+  "away": "Rot-Weiss Essen",
+  "market": "1X2",
+  "sel": "A",
+  "point": null,
+  "label": "Rot-Weiss Essen",
+  "book": "unibet_se",
+  "book_name": "Unibet SE",
+  "odds": 1.8,
+  "fair_odds": 1.759,
+  "p": 0.5685,
+  "edge": 0.0234,
+  "edge_bfx": null,
+  "kelly": 0.0073,
+  "stake_kelly": 7.3,
+  "tier": 3,
+  "confirmed": null,
+  "close_p": 0.56854,
+  "clv": 0.02337,
+  "result": null,
+  "pnl": null,
+  "score": null,
+  "strategy": "v2",
+  "close_odds": 1.759
+ },
+ {
+  "key": "9db945fb9b6d02d00118e0556979887d|1X2|A|",
+  "placed_ts": "2026-12-05T12:20:55Z",
+  "status": "open",
+  "event_id": "9db945fb9b6d02d00118e0556979887d",
+  "league": "T1",
+  "commence": "2026-12-05T13:00:00Z",
+  "home": "Amed SK",
+  "away": "Alanyaspor",
+  "market": "1X2",
+  "sel": "A",
+  "point": null,
+  "label": "Alanyaspor",
+  "book": "unibet_nl",
+  "book_name": "Unibet NL",
+  "odds": 6.1,
+  "fair_odds": 5.846,
+  "p": 0.1711,
+  "edge": 0.0435,
+  "edge_bfx": -0.002,
+  "kelly": 0.00213,
+  "stake_kelly": 2.13,
+  "tier": 1,
+  "confirmed": false,
+  "close_p": 0.17106,
+  "clv": 0.04346,
+  "result": null,
+  "pnl": null,
+  "score": null,
+  "primary": true,
+  "close_odds": 5.846
+ },
+ {
+  "key": "970dc7eb2831c85aeb9150785deffc39|1X2|A|",
+  "placed_ts": "2026-12-05T12:20:55Z",
+  "status": "open",
+  "event_id": "970dc7eb2831c85aeb9150785deffc39",
+  "league": "D3",
+  "commence": "2026-12-05T13:00:00Z",
+  "home": "SV Meppen",
+  "away": "Rot-Weiss Essen",
+  "market": "1X2",
+  "sel": "A",
+  "point": null,
+  "label": "Rot-Weiss Essen",
+  "book": "unibet_se",
+  "book_name": "Unibet SE",
+  "odds": 1.8,
+  "fair_odds": 1.759,
+  "p": 0.5685,
+  "edge": 0.0234,
+  "edge_bfx": null,
+  "kelly": 0.0073,
+  "stake_kelly": 7.3,
+  "tier": 3,
+  "confirmed": null,
+  "close_p": 0.56854,
+  "clv": 0.02337,
+  "result": null,
+  "pnl": null,
+  "score": null,
+  "primary": true,
+  "close_odds": 1.759
  }
 ]

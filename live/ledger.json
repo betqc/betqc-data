@@ -77066,7 +77066,7 @@
  {
   "key": "d031199c52a485591fd4607c42c8ac62|1X2|A|",
   "placed_ts": "2026-12-06T02:09:01Z",
-  "status": "open",
+  "status": "settled",
   "event_id": "d031199c52a485591fd4607c42c8ac62",
   "league": "D2",
   "commence": "2026-12-06T12:30:00Z",
@@ -77089,18 +77089,14 @@
   "confirmed": true,
   "close_p": 0.25291,
   "clv": 0.10014,
-  "result": null,
-  "pnl": null,
+  "result": "won",
+  "pnl": 3.35,
   "score": "0-3",
   "primary": true,
   "close_odds": 3.954,
   "close_final": true,
   "close_lead_min": 14.3,
-  "live": {
-   "score": "0-3",
-   "now": "won",
-   "ts": "2026-12-06T13:49:44Z"
-  }
+  "settled_ts": "2026-12-06T14:24:39Z"
  },
  {
   "key": "851775bfe5ff3050c930241ee4188562|1X2|H|",
@@ -77427,15 +77423,15 @@
   "clv": 0.07487,
   "result": null,
   "pnl": null,
-  "score": "0-1",
+  "score": "2-1",
   "strategy": "v2",
   "close_odds": 1.907,
   "close_final": true,
   "close_lead_min": 14.3,
   "live": {
-   "score": "0-1",
-   "now": "lost",
-   "ts": "2026-12-06T13:49:44Z"
+   "score": "2-1",
+   "now": "won",
+   "ts": "2026-12-06T14:24:39Z"
   }
  },
  {
@@ -77881,15 +77877,15 @@
   "clv": 0.07487,
   "result": null,
   "pnl": null,
-  "score": "0-1",
+  "score": "2-1",
   "primary": true,
   "close_odds": 1.907,
   "close_final": true,
   "close_lead_min": 14.3,
   "live": {
-   "score": "0-1",
-   "now": "lost",
-   "ts": "2026-12-06T13:49:44Z"
+   "score": "2-1",
+   "now": "won",
+   "ts": "2026-12-06T14:24:39Z"
   }
  },
  {
@@ -79472,7 +79468,7 @@
   "live": {
    "score": "0-0",
    "now": "lost",
-   "ts": "2026-12-06T13:49:44Z"
+   "ts": "2026-12-06T14:24:39Z"
   }
  },
  {
@@ -79512,7 +79508,7 @@
   "live": {
    "score": "0-0",
    "now": "lost",
-   "ts": "2026-12-06T13:49:44Z"
+   "ts": "2026-12-06T14:24:39Z"
   }
  },
  {
@@ -79551,7 +79547,7 @@
   "live": {
    "score": "0-0",
    "now": "lost",
-   "ts": "2026-12-06T13:49:44Z"
+   "ts": "2026-12-06T14:24:39Z"
   }
  },
  {
@@ -79625,5 +79621,37 @@
   "strategy": "qc",
   "close_odds": 1.658,
   "alerted": true
+ },
+ {
+  "key": "b8bd370241e98224412e6eb0e59f2a18|1X2|A|",
+  "placed_ts": "2026-12-06T14:23:44Z",
+  "status": "open",
+  "event_id": "b8bd370241e98224412e6eb0e59f2a18",
+  "league": "DEN",
+  "commence": "2026-12-06T15:00:00Z",
+  "home": "Brondby IF",
+  "away": "OB Odense BK",
+  "market": "1X2",
+  "sel": "A",
+  "point": null,
+  "label": "OB Odense BK",
+  "book": "betanysports",
+  "book_name": "Betanysports",
+  "odds": 4.35,
+  "fair_odds": 4.243,
+  "p": 0.2357,
+  "edge": 0.0251,
+  "edge_bfx": -0.0012,
+  "kelly": 0.00188,
+  "stake_kelly": 1.88,
+  "tier": 1,
+  "confirmed": false,
+  "close_p": 0.23567,
+  "clv": 0.02515,
+  "result": null,
+  "pnl": null,
+  "score": null,
+  "primary": true,
+  "close_odds": 4.243
  }
 ]

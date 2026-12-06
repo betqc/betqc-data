@@ -70528,13 +70528,13 @@
   "stake_kelly": 5.43,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.33865,
-  "clv": 0.07013,
+  "close_p": 0.33412,
+  "clv": 0.0558,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 2.953
+  "close_odds": 2.993
  },
  {
   "key": "12aa2cd1113967f2437ae258f8bf5700|1X2|A|",
@@ -70560,13 +70560,13 @@
   "stake_kelly": 6.38,
   "tier": 2,
   "confirmed": null,
-  "close_p": 0.38242,
-  "clv": 0.05165,
+  "close_p": 0.38985,
+  "clv": 0.07209,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 2.615
+  "close_odds": 2.565
  },
  {
   "key": "cd691e8b28d5b604d02299341205b52c|1X2|A|",
@@ -70707,7 +70707,7 @@
   "live": {
    "score": "0-0",
    "now": "lost",
-   "ts": "2026-12-06T16:20:14Z"
+   "ts": "2026-12-06T16:54:42Z"
   }
  },
  {
@@ -75174,13 +75174,13 @@
   "stake_kelly": 2.39,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.31407,
-  "clv": 0.03642,
+  "close_p": 0.31325,
+  "clv": 0.03372,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": false,
-  "close_odds": 3.184
+  "close_odds": 3.192
  },
  {
   "key": "d373d60fe72e51ecaa6790c5a0581a61|1X2|H|",
@@ -75206,13 +75206,13 @@
   "stake_kelly": 20.41,
   "tier": 1,
   "confirmed": null,
-  "close_p": 0.83567,
-  "clv": 0.00281,
+  "close_p": 0.84292,
+  "clv": 0.0115,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 1.197
+  "close_odds": 1.186
  },
  {
   "key": "56c8e2a62c106a6753d1216205dfe5c9|1X2|H||v2",
@@ -76914,15 +76914,15 @@
   "clv": -0.16829,
   "result": null,
   "pnl": null,
-  "score": "0-0",
+  "score": "2-0",
   "primary": true,
   "close_odds": 3.066,
   "close_final": true,
   "close_lead_min": 3.0,
   "live": {
-   "score": "0-0",
+   "score": "2-0",
    "now": "lost",
-   "ts": "2026-12-06T16:20:14Z"
+   "ts": "2026-12-06T16:54:42Z"
   }
  },
  {
@@ -77802,13 +77802,13 @@
   "stake_kelly": 3.0,
   "tier": 2,
   "confirmed": false,
-  "close_p": 0.34997,
-  "clv": -0.0026,
+  "close_p": 0.34445,
+  "clv": -0.01832,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": false,
-  "close_odds": 2.857
+  "close_odds": 2.903
  },
  {
   "key": "e6ead961d2200d2a81bb31c2e3e4b09b|1X2|D|",
@@ -78065,13 +78065,13 @@
   "stake_kelly": 7.66,
   "tier": 2,
   "confirmed": true,
-  "close_p": 0.46385,
-  "clv": 0.04366,
+  "close_p": 0.45708,
+  "clv": 0.02844,
   "result": null,
   "pnl": null,
   "score": null,
   "strategy": "v2",
-  "close_odds": 2.156
+  "close_odds": 2.188
  },
  {
   "key": "24d5861f7f820bd4e070deaaa063fac9|1X2|H||v2",
@@ -78375,13 +78375,13 @@
   "stake_kelly": 7.66,
   "tier": 2,
   "confirmed": true,
-  "close_p": 0.46385,
-  "clv": 0.04366,
+  "close_p": 0.45708,
+  "clv": 0.02844,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 2.156
+  "close_odds": 2.188
  },
  {
   "key": "f2dd7693c18a19082161e17075dd3004|1X2|A|",
@@ -78818,7 +78818,7 @@
   "live": {
    "score": "0-0",
    "now": "lost",
-   "ts": "2026-12-06T16:20:14Z"
+   "ts": "2026-12-06T16:54:42Z"
   }
  },
  {
@@ -78967,7 +78967,7 @@
   "live": {
    "score": "0-0",
    "now": "lost",
-   "ts": "2026-12-06T16:20:14Z"
+   "ts": "2026-12-06T16:54:42Z"
   }
  },
  {
@@ -79736,15 +79736,15 @@
   "clv": 0.02562,
   "result": null,
   "pnl": null,
-  "score": "0-0",
+  "score": "2-0",
   "primary": false,
   "close_odds": 4.046,
   "close_final": true,
   "close_lead_min": 3.0,
   "live": {
-   "score": "0-0",
-   "now": "won",
-   "ts": "2026-12-06T16:20:14Z"
+   "score": "2-0",
+   "now": "lost",
+   "ts": "2026-12-06T16:54:42Z"
   }
  },
  {
@@ -79861,7 +79861,7 @@
   "live": {
    "score": "0-0",
    "now": "lost",
-   "ts": "2026-12-06T16:20:14Z"
+   "ts": "2026-12-06T16:54:42Z"
   }
  },
  {
@@ -79901,7 +79901,7 @@
   "live": {
    "score": "0-0",
    "now": "lost",
-   "ts": "2026-12-06T16:20:14Z"
+   "ts": "2026-12-06T16:54:42Z"
   }
  },
  {
@@ -79979,7 +79979,7 @@
   "live": {
    "score": "0-0",
    "now": "lost",
-   "ts": "2026-12-06T16:20:14Z"
+   "ts": "2026-12-06T16:54:42Z"
   }
  },
  {
@@ -80018,7 +80018,39 @@
   "live": {
    "score": "2-0",
    "now": "won",
-   "ts": "2026-12-06T16:20:14Z"
+   "ts": "2026-12-06T16:54:42Z"
   }
+ },
+ {
+  "key": "cccdc7b6f0b0138755bca9c234b10b8c|1X2|H|",
+  "placed_ts": "2026-12-06T16:54:39Z",
+  "status": "open",
+  "event_id": "cccdc7b6f0b0138755bca9c234b10b8c",
+  "league": "DEN",
+  "commence": "2026-12-06T17:00:00Z",
+  "home": "AC Horsens",
+  "away": "FC Copenhagen",
+  "market": "1X2",
+  "sel": "H",
+  "point": null,
+  "label": "AC Horsens",
+  "book": "tipico_de",
+  "book_name": "Tipico",
+  "odds": 6.5,
+  "fair_odds": 6.403,
+  "p": 0.1562,
+  "edge": 0.0151,
+  "edge_bfx": -0.03,
+  "kelly": 0.00069,
+  "stake_kelly": 0.69,
+  "tier": 1,
+  "confirmed": false,
+  "close_p": 0.15617,
+  "clv": 0.01511,
+  "result": null,
+  "pnl": null,
+  "score": null,
+  "primary": true,
+  "close_odds": 6.403
  }
 ]

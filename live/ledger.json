@@ -70646,7 +70646,7 @@
  {
   "key": "68818e5f8db8ba9590e7afd67bf92cf5|1X2|D|",
   "placed_ts": "2026-12-04T08:58:33Z",
-  "status": "open",
+  "status": "settled",
   "event_id": "68818e5f8db8ba9590e7afd67bf92cf5",
   "league": "P1",
   "commence": "2026-12-06T20:30:00Z",
@@ -70669,18 +70669,14 @@
   "confirmed": null,
   "close_p": 0.30468,
   "clv": 0.0603,
-  "result": null,
-  "pnl": null,
-  "score": "2-1",
+  "result": "lost",
+  "pnl": -1.0,
+  "score": "3-1",
   "primary": true,
   "close_odds": 3.282,
   "close_final": true,
   "close_lead_min": 32.2,
-  "live": {
-   "score": "2-1",
-   "now": "lost",
-   "ts": "2026-12-06T22:15:49Z"
-  }
+  "settled_ts": "2026-12-06T22:27:13Z"
  },
  {
   "key": "35347d6aca65a5dbf782aa6683704aae|1X2|A|",

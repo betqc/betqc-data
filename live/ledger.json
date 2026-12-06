@@ -69479,15 +69479,15 @@
   "clv": 0.08395,
   "result": null,
   "pnl": null,
-  "score": "1-0",
+  "score": "1-1",
   "primary": true,
   "close_odds": 4.89,
   "close_final": true,
   "close_lead_min": 31.3,
   "live": {
-   "score": "1-0",
+   "score": "1-1",
    "now": "lost",
-   "ts": "2026-12-06T13:14:56Z"
+   "ts": "2026-12-06T13:49:44Z"
   }
  },
  {
@@ -77053,15 +77053,15 @@
   "clv": 0.10014,
   "result": null,
   "pnl": null,
-  "score": "0-2",
+  "score": "0-3",
   "primary": true,
   "close_odds": 3.954,
   "close_final": true,
   "close_lead_min": 14.3,
   "live": {
-   "score": "0-2",
+   "score": "0-3",
    "now": "won",
-   "ts": "2026-12-06T13:14:56Z"
+   "ts": "2026-12-06T13:49:44Z"
   }
  },
  {
@@ -77390,7 +77390,7 @@
   "live": {
    "score": "0-1",
    "now": "lost",
-   "ts": "2026-12-06T13:14:56Z"
+   "ts": "2026-12-06T13:49:44Z"
   }
  },
  {
@@ -77823,7 +77823,7 @@
   "live": {
    "score": "0-1",
    "now": "lost",
-   "ts": "2026-12-06T13:14:56Z"
+   "ts": "2026-12-06T13:49:44Z"
   }
  },
  {
@@ -79328,9 +79328,16 @@
   "clv": 0.04996,
   "result": null,
   "pnl": null,
-  "score": null,
+  "score": "0-0",
   "strategy": "v2",
-  "close_odds": 2.619
+  "close_odds": 2.619,
+  "close_final": true,
+  "close_lead_min": 31.0,
+  "live": {
+   "score": "0-0",
+   "now": "lost",
+   "ts": "2026-12-06T13:49:44Z"
+  }
  },
  {
   "key": "ea57912172b687a3373f920773ea7d71|1X2|H||qc",
@@ -79360,10 +79367,17 @@
   "clv": 0.04996,
   "result": null,
   "pnl": null,
-  "score": null,
+  "score": "0-0",
   "strategy": "qc",
   "close_odds": 2.619,
-  "alerted": true
+  "alerted": true,
+  "close_final": true,
+  "close_lead_min": 31.0,
+  "live": {
+   "score": "0-0",
+   "now": "lost",
+   "ts": "2026-12-06T13:49:44Z"
+  }
  },
  {
   "key": "ea57912172b687a3373f920773ea7d71|1X2|H|",
@@ -79393,9 +79407,16 @@
   "clv": 0.04996,
   "result": null,
   "pnl": null,
-  "score": null,
+  "score": "0-0",
   "primary": true,
-  "close_odds": 2.619
+  "close_odds": 2.619,
+  "close_final": true,
+  "close_lead_min": 31.0,
+  "live": {
+   "score": "0-0",
+   "now": "lost",
+   "ts": "2026-12-06T13:49:44Z"
+  }
  },
  {
   "key": "03d3eb8ee08e3e9461a2e03a98755145|1X2|A|",

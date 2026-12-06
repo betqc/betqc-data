@@ -77944,13 +77944,13 @@
   "stake_kelly": 3.38,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.4521,
-  "clv": 0.00818,
+  "close_p": 0.52521,
+  "clv": 0.17122,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 2.212
+  "close_odds": 1.904
  },
  {
   "key": "2c07c0c3ca22cd045e140f4054b91323|TOT|U|3|v2",
@@ -80214,5 +80214,37 @@
    "now": "lost",
    "ts": "2026-12-06T23:23:47Z"
   }
+ },
+ {
+  "key": "2f5dbee524f4b57f556d1f8f755f9fb5|1X2|H|",
+  "placed_ts": "2026-12-06T23:36:11Z",
+  "status": "open",
+  "event_id": "2f5dbee524f4b57f556d1f8f755f9fb5",
+  "league": "NBA",
+  "commence": "2026-12-07T00:10:00Z",
+  "home": "Minnesota Timberwolves",
+  "away": "Los Angeles Clippers",
+  "market": "1X2",
+  "sel": "H",
+  "point": null,
+  "label": "Minnesota Timberwolves",
+  "book": "nordicbet",
+  "book_name": "NordicBet",
+  "odds": 1.46,
+  "fair_odds": 1.432,
+  "p": 0.6984,
+  "edge": 0.0197,
+  "edge_bfx": -0.0272,
+  "kelly": 0.0107,
+  "stake_kelly": 10.7,
+  "tier": 1,
+  "confirmed": false,
+  "close_p": 0.69841,
+  "clv": 0.01968,
+  "result": null,
+  "pnl": null,
+  "score": null,
+  "primary": true,
+  "close_odds": 1.432
  }
 ]

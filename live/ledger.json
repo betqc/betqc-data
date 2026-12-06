@@ -69487,7 +69487,7 @@
   "live": {
    "score": "1-0",
    "now": "lost",
-   "ts": "2026-12-06T12:39:24Z"
+   "ts": "2026-12-06T13:14:56Z"
   }
  },
  {
@@ -77061,15 +77061,15 @@
   "clv": 0.10014,
   "result": null,
   "pnl": null,
-  "score": "0-0",
+  "score": "0-2",
   "primary": true,
   "close_odds": 3.954,
   "close_final": true,
   "close_lead_min": 14.3,
   "live": {
-   "score": "0-0",
-   "now": "lost",
-   "ts": "2026-12-06T12:39:24Z"
+   "score": "0-2",
+   "now": "won",
+   "ts": "2026-12-06T13:14:56Z"
   }
  },
  {
@@ -77390,15 +77390,15 @@
   "clv": 0.07487,
   "result": null,
   "pnl": null,
-  "score": "0-0",
+  "score": "0-1",
   "strategy": "v2",
   "close_odds": 1.907,
   "close_final": true,
   "close_lead_min": 14.3,
   "live": {
-   "score": "0-0",
+   "score": "0-1",
    "now": "lost",
-   "ts": "2026-12-06T12:39:24Z"
+   "ts": "2026-12-06T13:14:56Z"
   }
  },
  {
@@ -77823,15 +77823,15 @@
   "clv": 0.07487,
   "result": null,
   "pnl": null,
-  "score": "0-0",
+  "score": "0-1",
   "primary": true,
   "close_odds": 1.907,
   "close_final": true,
   "close_lead_min": 14.3,
   "live": {
-   "score": "0-0",
+   "score": "0-1",
    "now": "lost",
-   "ts": "2026-12-06T12:39:24Z"
+   "ts": "2026-12-06T13:14:56Z"
   }
  },
  {
@@ -79319,5 +79319,102 @@
    "now": "lost",
    "ts": "2026-12-06T13:03:09Z"
   }
+ },
+ {
+  "key": "ea57912172b687a3373f920773ea7d71|1X2|H||v2",
+  "placed_ts": "2026-12-06T13:14:01Z",
+  "status": "open",
+  "event_id": "ea57912172b687a3373f920773ea7d71",
+  "league": "POL",
+  "commence": "2026-12-06T13:45:00Z",
+  "home": "Pogoń Szczecin",
+  "away": "Górnik Zabrze",
+  "market": "1X2",
+  "sel": "H",
+  "point": null,
+  "label": "Pogoń Szczecin",
+  "book": "miseojeu",
+  "book_name": "Mise-o-jeu",
+  "odds": 2.75,
+  "fair_odds": 2.619,
+  "p": 0.3818,
+  "edge": 0.05,
+  "edge_bfx": 0.0469,
+  "kelly": 0.00714,
+  "stake_kelly": 7.14,
+  "tier": 1,
+  "confirmed": true,
+  "close_p": 0.3818,
+  "clv": 0.04996,
+  "result": null,
+  "pnl": null,
+  "score": null,
+  "strategy": "v2",
+  "close_odds": 2.619
+ },
+ {
+  "key": "ea57912172b687a3373f920773ea7d71|1X2|H||qc",
+  "placed_ts": "2026-12-06T13:14:01Z",
+  "status": "open",
+  "event_id": "ea57912172b687a3373f920773ea7d71",
+  "league": "POL",
+  "commence": "2026-12-06T13:45:00Z",
+  "home": "Pogoń Szczecin",
+  "away": "Górnik Zabrze",
+  "market": "1X2",
+  "sel": "H",
+  "point": null,
+  "label": "Pogoń Szczecin",
+  "book": "miseojeu",
+  "book_name": "Mise-o-jeu",
+  "odds": 2.75,
+  "fair_odds": 2.619,
+  "p": 0.3818,
+  "edge": 0.05,
+  "edge_bfx": 0.0469,
+  "kelly": 0.00714,
+  "stake_kelly": 7.14,
+  "tier": 1,
+  "confirmed": true,
+  "close_p": 0.3818,
+  "clv": 0.04996,
+  "result": null,
+  "pnl": null,
+  "score": null,
+  "strategy": "qc",
+  "close_odds": 2.619,
+  "alerted": true
+ },
+ {
+  "key": "ea57912172b687a3373f920773ea7d71|1X2|H|",
+  "placed_ts": "2026-12-06T13:14:01Z",
+  "status": "open",
+  "event_id": "ea57912172b687a3373f920773ea7d71",
+  "league": "POL",
+  "commence": "2026-12-06T13:45:00Z",
+  "home": "Pogoń Szczecin",
+  "away": "Górnik Zabrze",
+  "market": "1X2",
+  "sel": "H",
+  "point": null,
+  "label": "Pogoń Szczecin",
+  "book": "miseojeu",
+  "book_name": "Mise-o-jeu",
+  "odds": 2.75,
+  "fair_odds": 2.619,
+  "p": 0.3818,
+  "edge": 0.05,
+  "edge_bfx": 0.0469,
+  "kelly": 0.00714,
+  "stake_kelly": 7.14,
+  "tier": 1,
+  "confirmed": true,
+  "close_p": 0.3818,
+  "clv": 0.04996,
+  "result": null,
+  "pnl": null,
+  "score": null,
+  "primary": true,
+  "close_odds": 2.619
  }
 ]

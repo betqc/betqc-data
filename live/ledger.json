@@ -72176,13 +72176,13 @@
   "stake_kelly": 2.03,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.19944,
-  "clv": 0.11688,
+  "close_p": 0.19668,
+  "clv": 0.10139,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 5.014
+  "close_odds": 5.084
  },
  {
   "key": "dce7c3c907eb304c1884dc9f87ecda2f|1X2|H|",
@@ -72208,13 +72208,13 @@
   "stake_kelly": 12.58,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.67013,
-  "clv": 0.0119,
+  "close_p": 0.66508,
+  "clv": 0.00427,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 1.492
+  "close_odds": 1.504
  },
  {
   "key": "388c70bbc3bc49af4a2245b4caebd730|1X2|D|",
@@ -76936,13 +76936,13 @@
   "stake_kelly": 3.18,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.41925,
-  "clv": -0.04411,
+  "close_p": 0.42282,
+  "clv": -0.03597,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 2.385
+  "close_odds": 2.365
  },
  {
   "key": "2f13c5da1a2d2a94e4ceb59feca66992|1X2|H|",
@@ -79112,13 +79112,13 @@
   "stake_kelly": 2.0,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.28009,
-  "clv": 0.03631,
+  "close_p": 0.28416,
+  "clv": 0.0514,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": false,
-  "close_odds": 3.57
+  "close_odds": 3.519
  },
  {
   "key": "c9c3058395e023c35505d79c505f7c23|1X2|H|",
@@ -80268,13 +80268,13 @@
   "stake_kelly": 2.38,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.30067,
-  "clv": 0.03429,
+  "close_p": 0.29302,
+  "clv": 0.00798,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": false,
-  "close_odds": 3.326
+  "close_odds": 3.413
  },
  {
   "key": "30e99708798a975dc6d3c7ae8f72062f|1X2|H|",
@@ -80691,5 +80691,37 @@
   "score": null,
   "primary": true,
   "close_odds": 2.307
+ },
+ {
+  "key": "dce7c3c907eb304c1884dc9f87ecda2f|1X2|D|",
+  "placed_ts": "2026-12-07T08:41:00Z",
+  "status": "open",
+  "event_id": "dce7c3c907eb304c1884dc9f87ecda2f",
+  "league": "SP1",
+  "commence": "2026-12-07T20:00:00Z",
+  "home": "Sevilla",
+  "away": "Málaga",
+  "market": "1X2",
+  "sel": "D",
+  "point": null,
+  "label": "Nul",
+  "book": "unibet_se",
+  "book_name": "Unibet SE",
+  "odds": 4.9,
+  "fair_odds": 4.792,
+  "p": 0.2087,
+  "edge": 0.0225,
+  "edge_bfx": 0.0103,
+  "kelly": 0.00144,
+  "stake_kelly": 1.44,
+  "tier": 1,
+  "confirmed": true,
+  "close_p": 0.20866,
+  "clv": 0.02246,
+  "result": null,
+  "pnl": null,
+  "score": null,
+  "primary": false,
+  "close_odds": 4.792
  }
 ]

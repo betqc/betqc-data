@@ -72176,13 +72176,13 @@
   "stake_kelly": 2.03,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.19385,
-  "clv": 0.08553,
+  "close_p": 0.19317,
+  "clv": 0.08178,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 5.159
+  "close_odds": 5.177
  },
  {
   "key": "dce7c3c907eb304c1884dc9f87ecda2f|1X2|H|",
@@ -72208,13 +72208,13 @@
   "stake_kelly": 12.58,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.66976,
-  "clv": 0.01134,
+  "close_p": 0.67039,
+  "clv": 0.01228,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 1.493
+  "close_odds": 1.492
  },
  {
   "key": "388c70bbc3bc49af4a2245b4caebd730|1X2|D|",
@@ -72555,13 +72555,13 @@
   "stake_kelly": 2.93,
   "tier": 1,
   "confirmed": null,
-  "close_p": 0.44714,
-  "clv": 0.01948,
+  "close_p": 0.4426,
+  "clv": 0.00913,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 2.236
+  "close_odds": 2.259
  },
  {
   "key": "fcb8e619f1cfcf14e46880bce71d954c|1X2|H|",
@@ -76936,13 +76936,13 @@
   "stake_kelly": 3.18,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.44613,
-  "clv": 0.01719,
+  "close_p": 0.4245,
+  "clv": -0.03215,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 2.241
+  "close_odds": 2.356
  },
  {
   "key": "2f13c5da1a2d2a94e4ceb59feca66992|1X2|H|",
@@ -77349,13 +77349,13 @@
   "stake_kelly": 30.0,
   "tier": 1,
   "confirmed": null,
-  "close_p": 0.89868,
-  "clv": 0.02449,
+  "close_p": 0.89162,
+  "clv": 0.01645,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 1.113
+  "close_odds": 1.122
  },
  {
   "key": "7c5bfc26c8bcf7406d9ef8aa7dda19f1|TOT|U|2.5|v2",
@@ -77950,7 +77950,9 @@
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 1.904
+  "close_odds": 1.904,
+  "close_final": true,
+  "close_lead_min": 33.9
  },
  {
   "key": "2c07c0c3ca22cd045e140f4054b91323|TOT|U|3|v2",
@@ -79106,13 +79108,13 @@
   "stake_kelly": 2.0,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.27611,
-  "clv": 0.02162,
+  "close_p": 0.27806,
+  "clv": 0.02882,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": false,
-  "close_odds": 3.622
+  "close_odds": 3.596
  },
  {
   "key": "c9c3058395e023c35505d79c505f7c23|1X2|H|",
@@ -80245,6 +80247,40 @@
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 1.432
+  "close_odds": 1.432,
+  "close_final": true,
+  "close_lead_min": 33.9
+ },
+ {
+  "key": "b179b898dfd55412a2e75dfe42752adc|1X2|A|",
+  "placed_ts": "2026-12-07T00:09:34Z",
+  "status": "open",
+  "event_id": "b179b898dfd55412a2e75dfe42752adc",
+  "league": "I1",
+  "commence": "2026-12-07T17:30:00Z",
+  "home": "Venezia",
+  "away": "Sassuolo",
+  "market": "1X2",
+  "sel": "A",
+  "point": null,
+  "label": "Sassuolo",
+  "book": "onexbet",
+  "book_name": "1xBet",
+  "odds": 3.44,
+  "fair_odds": 3.362,
+  "p": 0.2974,
+  "edge": 0.0232,
+  "edge_bfx": 0.0047,
+  "kelly": 0.00238,
+  "stake_kelly": 2.38,
+  "tier": 1,
+  "confirmed": true,
+  "close_p": 0.29744,
+  "clv": 0.0232,
+  "result": null,
+  "pnl": null,
+  "score": null,
+  "primary": false,
+  "close_odds": 3.362
  }
 ]

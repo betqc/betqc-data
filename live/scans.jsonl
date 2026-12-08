@@ -3131,3 +3131,5 @@
 {"mode": "recalc", "new_bets": 1, "settled": 0, "credits_remaining": 16443, "credits_used": 4, "ts": "2026-12-08T19:26:58Z"}
 {"scan_ts": "2026-12-08T19:38:09Z", "horizon_h": 1.1666666666666665, "leagues": {"E1": "8 matchs"}, "rows": 805, "credits_remaining": 16441, "credits_used_scan": 2, "mode": "near"}
 {"mode": "recalc", "new_bets": 0, "settled": 6, "credits_remaining": 16437, "credits_used": 4, "ts": "2026-12-08T19:50:13Z"}
+{"scan_ts": "2026-12-08T20:00:55Z", "horizon_h": 24, "leagues": {"UCL": "15 matchs", "SP2": "3 matchs"}, "rows": 1867, "credits_remaining": 16433, "credits_used_scan": 4, "mode": "near+mid"}
+{"mode": "recalc", "new_bets": 3, "settled": 3, "credits_remaining": 16429, "credits_used": 4, "ts": "2026-12-08T20:00:56Z"}

@@ -76648,13 +76648,13 @@
   "stake_kelly": 6.52,
   "tier": 2,
   "confirmed": null,
-  "close_p": 0.1999,
-  "clv": -0.0005,
+  "close_p": 0.19938,
+  "clv": -0.00311,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 5.002
+  "close_odds": 5.016
  },
  {
   "key": "77532da89d3808d31296c0cb40c1e936|1X2|A|",
@@ -76715,13 +76715,13 @@
   "stake_kelly": 10.1,
   "tier": 2,
   "confirmed": null,
-  "close_p": 0.45737,
-  "clv": 0.05196,
+  "close_p": 0.45697,
+  "clv": 0.05103,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 2.186
+  "close_odds": 2.188
  },
  {
   "key": "afc6d69dfe736e86d3cab235f91c2c27|1X2|A|",
@@ -76747,13 +76747,13 @@
   "stake_kelly": 3.18,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.28045,
-  "clv": -0.03806,
+  "close_p": 0.28152,
+  "clv": -0.03437,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 3.566
+  "close_odds": 3.552
  },
  {
   "key": "275521b30cc4a1ffe23c19a8eb9788de|1X2|H|",
@@ -76811,13 +76811,13 @@
   "stake_kelly": 8.4,
   "tier": 2,
   "confirmed": null,
-  "close_p": 0.59303,
-  "clv": 0.04372,
+  "close_p": 0.59682,
+  "clv": 0.0504,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 1.686
+  "close_odds": 1.676
  },
  {
   "key": "2f13c5da1a2d2a94e4ceb59feca66992|1X2|A|",
@@ -76843,13 +76843,13 @@
   "stake_kelly": 2.15,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.29126,
-  "clv": 0.04852,
+  "close_p": 0.28542,
+  "clv": 0.02753,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 3.433
+  "close_odds": 3.504
  },
  {
   "key": "e6ead961d2200d2a81bb31c2e3e4b09b|1X2|H|",
@@ -76980,13 +76980,13 @@
   "stake_kelly": 4.1,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.49205,
-  "clv": -0.03067,
+  "close_p": 0.49934,
+  "clv": -0.0163,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": false,
-  "close_odds": 2.032
+  "close_odds": 2.003
  },
  {
   "key": "be2b45def43d95fa2344420b4290e22c|1X2|H|",
@@ -80510,8 +80510,8 @@
   "stake_kelly": 30.0,
   "tier": 1,
   "confirmed": null,
-  "close_p": 0.86863,
-  "clv": 0.02498,
+  "close_p": 0.86918,
+  "clv": 0.02563,
   "result": null,
   "pnl": null,
   "score": null,
@@ -80542,13 +80542,13 @@
   "stake_kelly": 1.96,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.26805,
-  "clv": 0.04539,
+  "close_p": 0.2686,
+  "clv": 0.04753,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 3.731
+  "close_odds": 3.723
  },
  {
   "key": "85c1782488b30523109ebc391efbd6b0|1X2|H|",
@@ -80574,13 +80574,13 @@
   "stake_kelly": 3.51,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.43043,
-  "clv": 0.1062,
+  "close_p": 0.42835,
+  "clv": 0.10085,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 2.323
+  "close_odds": 2.335
  },
  {
   "key": "2135c982bba3ab1c80689ae647fdd117|1X2|H|",
@@ -81380,13 +81380,13 @@
   "stake_kelly": 4.44,
   "tier": 1,
   "confirmed": false,
-  "close_p": 0.49689,
-  "clv": 0.01863,
+  "close_p": 0.49453,
+  "clv": 0.01379,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": false,
-  "close_odds": 2.012
+  "close_odds": 2.022
  },
  {
   "key": "5b4e1e4f77c3839a764c7143d4b87b00|1X2|D|",
@@ -81412,13 +81412,13 @@
   "stake_kelly": 1.96,
   "tier": 2,
   "confirmed": true,
-  "close_p": 0.30851,
-  "clv": 0.01807,
+  "close_p": 0.31024,
+  "clv": 0.0238,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 3.241
+  "close_odds": 3.223
  },
  {
   "key": "02ef18ded1d7ed2c53c83802f1b260a4|1X2|A|",
@@ -81515,5 +81515,37 @@
   "score": null,
   "primary": true,
   "close_odds": 2.56
+ },
+ {
+  "key": "d227a4aed470de9d15141e0e5fd3191e|1X2|A|",
+  "placed_ts": "2026-12-08T02:49:52Z",
+  "status": "open",
+  "event_id": "d227a4aed470de9d15141e0e5fd3191e",
+  "league": "NBA",
+  "commence": "2026-12-09T00:10:00Z",
+  "home": "Atlanta Hawks",
+  "away": "Boston Celtics",
+  "market": "1X2",
+  "sel": "A",
+  "point": null,
+  "label": "Boston Celtics",
+  "book": "unibet_nl",
+  "book_name": "Unibet NL",
+  "odds": 1.56,
+  "fair_odds": 1.521,
+  "p": 0.6575,
+  "edge": 0.0257,
+  "edge_bfx": 0.0152,
+  "kelly": 0.01146,
+  "stake_kelly": 11.46,
+  "tier": 1,
+  "confirmed": true,
+  "close_p": 0.65747,
+  "clv": 0.02566,
+  "result": null,
+  "pnl": null,
+  "score": null,
+  "primary": true,
+  "close_odds": 1.521
  }
 ]

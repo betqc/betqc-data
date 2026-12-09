@@ -84469,7 +84469,7 @@
  {
   "key": "f7673435cdb3937617979d5c19766268|1X2|D|",
   "placed_ts": "2026-12-09T15:11:53Z",
-  "status": "open",
+  "status": "settled",
   "event_id": "f7673435cdb3937617979d5c19766268",
   "league": "I2",
   "commence": "2026-12-09T19:00:00Z",
@@ -84492,23 +84492,19 @@
   "confirmed": true,
   "close_p": 0.31543,
   "clv": 0.00937,
-  "result": null,
-  "pnl": null,
+  "result": "lost",
+  "pnl": -1.0,
   "score": "0-2",
   "primary": true,
   "close_odds": 3.17,
   "close_final": true,
   "close_lead_min": 32.9,
-  "live": {
-   "score": "0-2",
-   "now": "lost",
-   "ts": "2026-12-09T20:31:15Z"
-  }
+  "settled_ts": "2026-12-09T21:05:00Z"
  },
  {
   "key": "506b207669844dfdb9c24db7921e4c55|1X2|H||v2",
   "placed_ts": "2026-12-09T17:18:17Z",
-  "status": "open",
+  "status": "settled",
   "event_id": "506b207669844dfdb9c24db7921e4c55",
   "league": "I2",
   "commence": "2026-12-09T19:00:00Z",
@@ -84531,23 +84527,19 @@
   "confirmed": true,
   "close_p": 0.57032,
   "clv": 0.02657,
-  "result": null,
-  "pnl": null,
-  "score": "2-1",
+  "result": "lost",
+  "pnl": -1.0,
+  "score": "2-2",
   "strategy": "v2",
   "close_odds": 1.753,
   "close_final": true,
   "close_lead_min": 32.9,
-  "live": {
-   "score": "2-1",
-   "now": "won",
-   "ts": "2026-12-09T20:31:15Z"
-  }
+  "settled_ts": "2026-12-09T21:05:00Z"
  },
  {
   "key": "506b207669844dfdb9c24db7921e4c55|1X2|H|",
   "placed_ts": "2026-12-09T17:18:17Z",
-  "status": "open",
+  "status": "settled",
   "event_id": "506b207669844dfdb9c24db7921e4c55",
   "league": "I2",
   "commence": "2026-12-09T19:00:00Z",
@@ -84570,18 +84562,14 @@
   "confirmed": true,
   "close_p": 0.57032,
   "clv": 0.02657,
-  "result": null,
-  "pnl": null,
-  "score": "2-1",
+  "result": "lost",
+  "pnl": -1.0,
+  "score": "2-2",
   "primary": true,
   "close_odds": 1.753,
   "close_final": true,
   "close_lead_min": 32.9,
-  "live": {
-   "score": "2-1",
-   "now": "won",
-   "ts": "2026-12-09T20:31:15Z"
-  }
+  "settled_ts": "2026-12-09T21:05:00Z"
  },
  {
   "key": "02ef18ded1d7ed2c53c83802f1b260a4|1X2|D|",

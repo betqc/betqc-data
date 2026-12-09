@@ -82838,7 +82838,7 @@
  {
   "key": "ff2137dfd6aad32ac9b777e5ae5fafad|1X2|A||v2",
   "placed_ts": "2026-12-09T00:06:19Z",
-  "status": "open",
+  "status": "settled",
   "event_id": "ff2137dfd6aad32ac9b777e5ae5fafad",
   "league": "NHL",
   "commence": "2026-12-09T00:10:00Z",
@@ -82861,23 +82861,19 @@
   "confirmed": null,
   "close_p": 0.38325,
   "clv": 0.0156,
-  "result": null,
-  "pnl": null,
+  "result": "lost",
+  "pnl": -1.0,
   "score": "6-1",
   "strategy": "v2",
   "close_odds": 2.609,
   "close_final": true,
   "close_lead_min": 3.7,
-  "live": {
-   "score": "6-1",
-   "now": "lost",
-   "ts": "2026-12-09T02:35:08Z"
-  }
+  "settled_ts": "2026-12-09T02:46:33Z"
  },
  {
   "key": "ff2137dfd6aad32ac9b777e5ae5fafad|1X2|A|",
   "placed_ts": "2026-12-09T00:06:19Z",
-  "status": "open",
+  "status": "settled",
   "event_id": "ff2137dfd6aad32ac9b777e5ae5fafad",
   "league": "NHL",
   "commence": "2026-12-09T00:10:00Z",
@@ -82900,18 +82896,14 @@
   "confirmed": null,
   "close_p": 0.38325,
   "clv": 0.0156,
-  "result": null,
-  "pnl": null,
+  "result": "lost",
+  "pnl": -1.0,
   "score": "6-1",
   "primary": true,
   "close_odds": 2.609,
   "close_final": true,
   "close_lead_min": 3.7,
-  "live": {
-   "score": "6-1",
-   "now": "lost",
-   "ts": "2026-12-09T02:35:08Z"
-  }
+  "settled_ts": "2026-12-09T02:46:33Z"
  },
  {
   "key": "30e99708798a975dc6d3c7ae8f72062f|1X2|A|",

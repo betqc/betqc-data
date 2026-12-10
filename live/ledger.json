@@ -80976,13 +80976,13 @@
   "stake_kelly": 2.61,
   "tier": 1,
   "confirmed": null,
-  "close_p": 0.15075,
-  "clv": 0.1306,
+  "close_p": 0.15,
+  "clv": 0.12502,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 6.634
+  "close_odds": 6.667
  },
  {
   "key": "e0e928315b7daa85f25d40219a120598|1X2|D|",
@@ -81107,13 +81107,13 @@
   "stake_kelly": 8.24,
   "tier": 1,
   "confirmed": null,
-  "close_p": 0.5489,
-  "clv": 0.00449,
+  "close_p": 0.54587,
+  "clv": -0.00106,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 1.822
+  "close_odds": 1.832
  },
  {
   "key": "e0e928315b7daa85f25d40219a120598|1X2|H|",
@@ -81308,13 +81308,13 @@
   "stake_kelly": 1.91,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.26966,
-  "clv": 0.02469,
+  "close_p": 0.27004,
+  "clv": 0.02614,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 3.708
+  "close_odds": 3.703
  },
  {
   "key": "7a3ee787c3b9e721e3198a75f1c73f6c|1X2|H|",
@@ -81340,13 +81340,13 @@
   "stake_kelly": 1.28,
   "tier": 1,
   "confirmed": null,
-  "close_p": 0.20457,
-  "clv": 0.04332,
+  "close_p": 0.20383,
+  "clv": 0.03952,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 4.888
+  "close_odds": 4.906
  },
  {
   "key": "47d21aa0e127c074ea66dd811163731b|1X2|A|",
@@ -82276,13 +82276,13 @@
   "stake_kelly": 7.5,
   "tier": 1,
   "confirmed": null,
-  "close_p": 0.54443,
-  "clv": 0.00719,
+  "close_p": 0.53581,
+  "clv": -0.00874,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 1.837
+  "close_odds": 1.866
  },
  {
   "key": "3bda297b51104eabf24efdd5e7760345|1X2|H|",
@@ -83941,13 +83941,13 @@
   "stake_kelly": 3.08,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.33122,
-  "clv": 0.07647,
+  "close_p": 0.33044,
+  "clv": 0.07395,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": false,
-  "close_odds": 3.019
+  "close_odds": 3.026
  },
  {
   "key": "d4ac366d8f949adc772695474ea5487e|1X2|A|",
@@ -84267,13 +84267,13 @@
   "stake_kelly": 7.43,
   "tier": 1,
   "confirmed": null,
-  "close_p": 0.66818,
-  "clv": 0.029,
+  "close_p": 0.66747,
+  "clv": 0.0279,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 1.497
+  "close_odds": 1.498
  },
  {
   "key": "c63e99c5fe231bbeeff4a66dd5d34d1b|1X2|H|",

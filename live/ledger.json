@@ -83024,7 +83024,7 @@
  {
   "key": "b33fa812848bb6e14c4524862fbeb6c0|1X2|H|",
   "placed_ts": "2026-12-09T01:04:35Z",
-  "status": "open",
+  "status": "settled",
   "event_id": "b33fa812848bb6e14c4524862fbeb6c0",
   "league": "E1",
   "commence": "2026-12-11T20:00:00Z",
@@ -83047,18 +83047,14 @@
   "confirmed": true,
   "close_p": 0.34212,
   "clv": 0.00924,
-  "result": null,
-  "pnl": null,
+  "result": "won",
+  "pnl": 1.95,
   "score": "1-0",
   "primary": true,
   "close_odds": 2.923,
   "close_final": true,
   "close_lead_min": 0.4,
-  "live": {
-   "score": "1-0",
-   "now": "won",
-   "ts": "2026-12-11T21:20:29Z"
-  }
+  "settled_ts": "2026-12-11T21:55:48Z"
  },
  {
   "key": "09aa4e210af3ea2998add303d84af93f|1X2|A|",
@@ -84241,7 +84237,7 @@
   "live": {
    "score": "0-0",
    "now": "lost",
-   "ts": "2026-12-11T21:20:29Z"
+   "ts": "2026-12-11T21:55:48Z"
   }
  },
  {
@@ -88408,7 +88404,7 @@
   "live": {
    "score": "0-0",
    "now": "lost",
-   "ts": "2026-12-11T21:20:29Z"
+   "ts": "2026-12-11T21:55:48Z"
   }
  },
  {
@@ -89258,7 +89254,7 @@
  {
   "key": "b33fa812848bb6e14c4524862fbeb6c0|1X2|D|",
   "placed_ts": "2026-12-11T05:33:31Z",
-  "status": "open",
+  "status": "settled",
   "event_id": "b33fa812848bb6e14c4524862fbeb6c0",
   "league": "E1",
   "commence": "2026-12-11T20:00:00Z",
@@ -89281,18 +89277,14 @@
   "confirmed": false,
   "close_p": 0.30557,
   "clv": 0.05423,
-  "result": null,
-  "pnl": null,
+  "result": "lost",
+  "pnl": -1.0,
   "score": "1-0",
   "primary": false,
   "close_odds": 3.273,
   "close_final": true,
   "close_lead_min": 0.4,
-  "live": {
-   "score": "1-0",
-   "now": "lost",
-   "ts": "2026-12-11T21:20:29Z"
-  }
+  "settled_ts": "2026-12-11T21:55:48Z"
  },
  {
   "key": "49e1158c46629f14d4db6d6320091bd6|1X2|H|",
@@ -90197,7 +90189,7 @@
   "live": {
    "score": "0-0",
    "now": "won",
-   "ts": "2026-12-11T21:20:29Z"
+   "ts": "2026-12-11T21:55:48Z"
   }
  },
  {
@@ -90237,7 +90229,7 @@
   "live": {
    "score": "0-0",
    "now": "won",
-   "ts": "2026-12-11T21:20:29Z"
+   "ts": "2026-12-11T21:55:48Z"
   }
  },
  {
@@ -90276,7 +90268,7 @@
   "live": {
    "score": "0-0",
    "now": "won",
-   "ts": "2026-12-11T21:20:29Z"
+   "ts": "2026-12-11T21:55:48Z"
   }
  }
 ]

@@ -83081,9 +83081,16 @@
   "clv": 0.14928,
   "result": null,
   "pnl": null,
-  "score": null,
+  "score": "0-0",
   "primary": true,
-  "close_odds": 4.264
+  "close_odds": 4.264,
+  "close_final": true,
+  "close_lead_min": 31.8,
+  "live": {
+   "score": "0-0",
+   "now": "lost",
+   "ts": "2026-12-11T19:34:46Z"
+  }
  },
  {
   "key": "ab9da3feb6c3e1d49af4ae487f2bc0fc|1X2|D|",
@@ -84263,7 +84270,7 @@
   "live": {
    "score": "0-0",
    "now": "won",
-   "ts": "2026-12-11T19:00:23Z"
+   "ts": "2026-12-11T19:34:46Z"
   }
  },
  {
@@ -89203,7 +89210,7 @@
   "live": {
    "score": "0-0",
    "now": "lost",
-   "ts": "2026-12-11T19:00:23Z"
+   "ts": "2026-12-11T19:34:46Z"
   }
  },
  {
@@ -89306,7 +89313,7 @@
   "live": {
    "score": "0-0",
    "now": "lost",
-   "ts": "2026-12-11T19:00:23Z"
+   "ts": "2026-12-11T19:34:46Z"
   }
  },
  {
@@ -89345,7 +89352,7 @@
   "live": {
    "score": "0-0",
    "now": "lost",
-   "ts": "2026-12-11T19:00:23Z"
+   "ts": "2026-12-11T19:34:46Z"
   }
  },
  {
@@ -89415,9 +89422,16 @@
   "clv": 0.03295,
   "result": null,
   "pnl": null,
-  "score": null,
+  "score": "0-0",
   "strategy": "v2",
-  "close_odds": 2.285
+  "close_odds": 2.285,
+  "close_final": true,
+  "close_lead_min": 31.8,
+  "live": {
+   "score": "0-0",
+   "now": "lost",
+   "ts": "2026-12-11T19:34:46Z"
+  }
  },
  {
   "key": "77f96f65315e93132266a8a8e0fd3401|1X2|A||qc",
@@ -89487,10 +89501,17 @@
   "clv": 0.03295,
   "result": null,
   "pnl": null,
-  "score": null,
+  "score": "0-0",
   "strategy": "qc",
   "close_odds": 2.285,
-  "alerted": true
+  "alerted": true,
+  "close_final": true,
+  "close_lead_min": 31.8,
+  "live": {
+   "score": "0-0",
+   "now": "lost",
+   "ts": "2026-12-11T19:34:46Z"
+  }
  },
  {
   "key": "dd58d91fd38ea068041fc37be366c5eb|1X2|H|",
@@ -89520,9 +89541,16 @@
   "clv": 0.03295,
   "result": null,
   "pnl": null,
-  "score": null,
+  "score": "0-0",
   "primary": true,
-  "close_odds": 2.285
+  "close_odds": 2.285,
+  "close_final": true,
+  "close_lead_min": 31.8,
+  "live": {
+   "score": "0-0",
+   "now": "lost",
+   "ts": "2026-12-11T19:34:46Z"
+  }
  },
  {
   "key": "1b63a3566be0565c98f62582f98a34e3|TOT|U|3|v2",

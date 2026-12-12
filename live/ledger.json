@@ -85641,13 +85641,13 @@
   "stake_kelly": 15.94,
   "tier": 1,
   "confirmed": null,
-  "close_p": 0.65716,
-  "clv": -0.0537,
+  "close_p": 0.67987,
+  "clv": -0.02098,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 1.522
+  "close_odds": 1.471
  },
  {
   "key": "2b8890e5bd604e0c0a81a306d2e26db5|1X2|D|",
@@ -85775,13 +85775,13 @@
   "stake_kelly": 2.11,
   "tier": 1,
   "confirmed": null,
-  "close_p": 0.27843,
-  "clv": 0.04413,
+  "close_p": 0.2766,
+  "clv": 0.03726,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 3.592
+  "close_odds": 3.615
  },
  {
   "key": "af5bdb03790af0c0ac0bb4ea88bedc79|1X2|H|",
@@ -86058,15 +86058,15 @@
   "clv": 0.04725,
   "result": null,
   "pnl": null,
-  "score": "1-1",
+  "score": "2-2",
   "primary": true,
   "close_odds": 2.254,
   "close_final": true,
   "close_lead_min": 31.3,
   "live": {
-   "score": "1-1",
+   "score": "2-2",
    "now": "lost",
-   "ts": "2026-12-12T18:46:46Z"
+   "ts": "2026-12-12T19:22:07Z"
   }
  },
  {
@@ -86763,13 +86763,13 @@
   "stake_kelly": 2.21,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.16465,
-  "clv": 0.21838,
+  "close_p": 0.14316,
+  "clv": 0.05942,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": false,
-  "close_odds": 6.074
+  "close_odds": 6.985
  },
  {
   "key": "8905149fcbbe7b0fe6a708ea21e34f91|1X2|H|",
@@ -87134,15 +87134,15 @@
   "clv": 0.0694,
   "result": null,
   "pnl": null,
-  "score": "1-1",
+  "score": "3-3",
   "primary": true,
   "close_odds": 5.19,
   "close_final": true,
   "close_lead_min": 31.3,
   "live": {
-   "score": "1-1",
+   "score": "3-3",
    "now": "lost",
-   "ts": "2026-12-12T18:46:46Z"
+   "ts": "2026-12-12T19:22:07Z"
   }
  },
  {
@@ -90243,9 +90243,16 @@
   "clv": -0.0312,
   "result": null,
   "pnl": null,
-  "score": null,
+  "score": "0-0",
   "primary": true,
-  "close_odds": 2.085
+  "close_odds": 2.085,
+  "close_final": true,
+  "close_lead_min": 28.4,
+  "live": {
+   "score": "0-0",
+   "now": "won",
+   "ts": "2026-12-12T19:22:07Z"
+  }
  },
  {
   "key": "04006bf5491b1c28063fcc8f2dfeda90|1X2|D|",
@@ -90622,13 +90629,13 @@
   "stake_kelly": 4.09,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.39486,
-  "clv": -0.0484,
+  "close_p": 0.40134,
+  "clv": -0.03277,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": false,
-  "close_odds": 2.533
+  "close_odds": 2.492
  },
  {
   "key": "e7d99229906cb5415e41b96f3e1319bc|1X2|A|",
@@ -91835,13 +91842,13 @@
   "stake_kelly": 3.81,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.32671,
-  "clv": 0.06181,
+  "close_p": 0.32206,
+  "clv": 0.04668,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": false,
-  "close_odds": 3.061
+  "close_odds": 3.105
  },
  {
   "key": "a8e014bd2e0d084e5f8aacd32f7e046f|TOT|O|2.5",
@@ -92589,15 +92596,15 @@
   "clv": 0.01373,
   "result": null,
   "pnl": null,
-  "score": "1-1",
+  "score": "3-3",
   "strategy": "v2",
   "close_odds": 1.914,
   "close_final": true,
   "close_lead_min": 31.3,
   "live": {
-   "score": "1-1",
-   "now": "won",
-   "ts": "2026-12-12T18:46:46Z"
+   "score": "3-3",
+   "now": "lost",
+   "ts": "2026-12-12T19:22:07Z"
   }
  },
  {
@@ -92804,15 +92811,15 @@
   "clv": 0.0241,
   "result": null,
   "pnl": null,
-  "score": "1-1",
+  "score": "2-2",
   "strategy": "v2",
   "close_odds": 1.894,
   "close_final": true,
   "close_lead_min": 31.3,
   "live": {
-   "score": "1-1",
-   "now": "lost",
-   "ts": "2026-12-12T18:46:46Z"
+   "score": "2-2",
+   "now": "won",
+   "ts": "2026-12-12T19:22:07Z"
   }
  },
  {
@@ -93023,16 +93030,16 @@
   "clv": 0.0241,
   "result": null,
   "pnl": null,
-  "score": "1-1",
+  "score": "2-2",
   "strategy": "qc",
   "close_odds": 1.894,
   "alerted": true,
   "close_final": true,
   "close_lead_min": 31.3,
   "live": {
-   "score": "1-1",
-   "now": "lost",
-   "ts": "2026-12-12T18:46:46Z"
+   "score": "2-2",
+   "now": "won",
+   "ts": "2026-12-12T19:22:07Z"
   }
  },
  {
@@ -93098,15 +93105,15 @@
   "clv": 0.01373,
   "result": null,
   "pnl": null,
-  "score": "1-1",
+  "score": "3-3",
   "primary": true,
   "close_odds": 1.914,
   "close_final": true,
   "close_lead_min": 31.3,
   "live": {
-   "score": "1-1",
-   "now": "won",
-   "ts": "2026-12-12T18:46:46Z"
+   "score": "3-3",
+   "now": "lost",
+   "ts": "2026-12-12T19:22:07Z"
   }
  },
  {
@@ -93137,15 +93144,15 @@
   "clv": 0.01594,
   "result": null,
   "pnl": null,
-  "score": "0-0",
+  "score": "1-0",
   "primary": true,
   "close_odds": 5.118,
   "close_final": true,
   "close_lead_min": 35.1,
   "live": {
-   "score": "0-0",
+   "score": "1-0",
    "now": "lost",
-   "ts": "2026-12-12T18:46:46Z"
+   "ts": "2026-12-12T19:22:07Z"
   }
  },
  {
@@ -93243,15 +93250,15 @@
   "clv": 0.00715,
   "result": null,
   "pnl": null,
-  "score": "1-1",
+  "score": "3-3",
   "primary": false,
   "close_odds": 4.597,
   "close_final": true,
   "close_lead_min": 31.3,
   "live": {
-   "score": "1-1",
+   "score": "3-3",
    "now": "won",
-   "ts": "2026-12-12T18:46:46Z"
+   "ts": "2026-12-12T19:22:07Z"
   }
  },
  {
@@ -93384,15 +93391,15 @@
   "clv": 0.0241,
   "result": null,
   "pnl": null,
-  "score": "1-1",
+  "score": "2-2",
   "primary": true,
   "close_odds": 1.894,
   "close_final": true,
   "close_lead_min": 31.3,
   "live": {
-   "score": "1-1",
-   "now": "lost",
-   "ts": "2026-12-12T18:46:46Z"
+   "score": "2-2",
+   "now": "won",
+   "ts": "2026-12-12T19:22:07Z"
   }
  },
  {
@@ -93998,5 +94005,70 @@
   "score": null,
   "primary": false,
   "close_odds": 2.949
+ },
+ {
+  "key": "52a005e23716872fc40b6471bdfcc80f|1X2|H||v2",
+  "placed_ts": "2026-12-12T19:22:02Z",
+  "status": "open",
+  "event_id": "52a005e23716872fc40b6471bdfcc80f",
+  "league": "SP1",
+  "commence": "2026-12-12T20:00:00Z",
+  "home": "Real Betis",
+  "away": "Real Racing Club de Santander",
+  "market": "1X2",
+  "sel": "H",
+  "point": null,
+  "label": "Real Betis",
+  "book": "onexbet",
+  "book_name": "1xBet",
+  "odds": 1.5,
+  "fair_odds": 1.471,
+  "p": 0.6799,
+  "edge": 0.0198,
+  "edge_bfx": 0.0224,
+  "kelly": 0.00991,
+  "stake_kelly": 9.91,
+  "tier": 1,
+  "confirmed": true,
+  "close_p": 0.67987,
+  "clv": 0.01981,
+  "result": null,
+  "pnl": null,
+  "score": null,
+  "strategy": "v2",
+  "close_odds": 1.471
+ },
+ {
+  "key": "52a005e23716872fc40b6471bdfcc80f|1X2|H||qc",
+  "placed_ts": "2026-12-12T19:22:02Z",
+  "status": "open",
+  "event_id": "52a005e23716872fc40b6471bdfcc80f",
+  "league": "SP1",
+  "commence": "2026-12-12T20:00:00Z",
+  "home": "Real Betis",
+  "away": "Real Racing Club de Santander",
+  "market": "1X2",
+  "sel": "H",
+  "point": null,
+  "label": "Real Betis",
+  "book": "onexbet",
+  "book_name": "1xBet",
+  "odds": 1.5,
+  "fair_odds": 1.471,
+  "p": 0.6799,
+  "edge": 0.0198,
+  "edge_bfx": 0.0224,
+  "kelly": 0.00991,
+  "stake_kelly": 9.91,
+  "tier": 1,
+  "confirmed": true,
+  "close_p": 0.67987,
+  "clv": 0.01981,
+  "result": null,
+  "pnl": null,
+  "score": null,
+  "strategy": "qc",
+  "close_odds": 1.471,
+  "alerted": true
  }
 ]

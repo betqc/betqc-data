@@ -89588,15 +89588,15 @@
   "clv": -0.06865,
   "result": null,
   "pnl": null,
-  "score": "53-40",
+  "score": "71-64",
   "primary": true,
   "close_odds": 2.362,
   "close_final": true,
   "close_lead_min": 29.9,
   "live": {
-   "score": "53-40",
+   "score": "71-64",
    "now": "won",
-   "ts": "2026-12-12T02:30:19Z"
+   "ts": "2026-12-12T03:08:28Z"
   }
  },
  {
@@ -91155,5 +91155,37 @@
   "strategy": "qc",
   "close_odds": 2.0,
   "alerted": true
+ },
+ {
+  "key": "1b89827a3cf02bb936ffca2019f40430|TOT|U|2.5|v2",
+  "placed_ts": "2026-12-12T03:08:17Z",
+  "status": "open",
+  "event_id": "1b89827a3cf02bb936ffca2019f40430",
+  "league": "SC0",
+  "commence": "2026-12-12T15:00:00Z",
+  "home": "Falkirk F.C.",
+  "away": "Aberdeen",
+  "market": "TOT",
+  "sel": "U",
+  "point": 2.5,
+  "label": "Moins de 2,5",
+  "book": "unibet_nl",
+  "book_name": "Unibet NL",
+  "odds": 2.08,
+  "fair_odds": 2.028,
+  "p": 0.4932,
+  "edge": 0.0259,
+  "edge_bfx": null,
+  "kelly": 0.00599,
+  "stake_kelly": 5.99,
+  "tier": 1,
+  "confirmed": null,
+  "close_p": 0.49321,
+  "clv": 0.02589,
+  "result": null,
+  "pnl": null,
+  "score": null,
+  "strategy": "v2",
+  "close_odds": 2.028
  }
 ]

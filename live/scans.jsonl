@@ -3419,3 +3419,5 @@
 {"scan_ts": "2026-12-12T19:22:00Z", "horizon_h": 1.1666666666666665, "leagues": {"SP1": "1 matchs", "SP2": "1 matchs", "N1": "1 matchs"}, "rows": 291, "credits_remaining": 14480, "credits_used_scan": 6, "mode": "near"}
 {"mode": "recalc", "new_bets": 2, "settled": 0, "credits_remaining": 14472, "credits_used": 8, "ts": "2026-12-12T19:22:02Z"}
 {"mode": "recalc", "new_bets": 0, "settled": 8, "credits_remaining": 14460, "credits_used": 12, "ts": "2026-12-12T19:32:48Z"}
+{"scan_ts": "2026-12-12T19:43:33Z", "horizon_h": 1.1666666666666665, "leagues": {"I1": "aucun match dans l'horizon", "F1": "1 matchs", "B1": "aucun match dans l'horizon"}, "rows": 94, "credits_remaining": 14458, "credits_used_scan": 2, "mode": "near"}
+{"mode": "recalc", "new_bets": 0, "settled": 5, "credits_remaining": 14452, "credits_used": 6, "ts": "2026-12-12T19:43:34Z"}

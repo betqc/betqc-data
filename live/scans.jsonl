@@ -3348,3 +3348,4 @@
 {"mode": "recalc", "new_bets": 7, "settled": 0, "credits_remaining": null, "credits_used": 0, "ts": "2026-12-12T07:31:52Z"}
 {"mode": "recalc", "new_bets": 2, "settled": 0, "credits_remaining": null, "credits_used": 0, "ts": "2026-12-12T07:45:34Z"}
 {"scan_ts": "2026-12-12T08:53:01Z", "horizon_h": 24, "leagues": {"NHL": "13 matchs, 13 en 3 issues"}, "rows": 1013, "credits_remaining": 14955, "credits_used_scan": 13, "mode": "mid"}
+{"scan_ts": "2026-12-12T09:52:44Z", "horizon_h": 1.1666666666666665, "leagues": {"T1": "1 matchs"}, "rows": 102, "credits_remaining": 14953, "credits_used_scan": 2, "mode": "near"}

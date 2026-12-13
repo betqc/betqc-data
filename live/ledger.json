@@ -89212,7 +89212,7 @@
  {
   "key": "dba24353ff38d17b5b91f4394c6fbec9|1X2|H|",
   "placed_ts": "2026-12-11T01:13:32Z",
-  "status": "open",
+  "status": "settled",
   "event_id": "dba24353ff38d17b5b91f4394c6fbec9",
   "league": "D1",
   "commence": "2026-12-13T14:30:00Z",
@@ -89235,18 +89235,14 @@
   "confirmed": true,
   "close_p": 0.37804,
   "clv": -0.05491,
-  "result": null,
-  "pnl": null,
+  "result": "lost",
+  "pnl": -1.0,
   "score": "1-4",
   "primary": true,
   "close_odds": 2.645,
   "close_final": true,
   "close_lead_min": 19.0,
-  "live": {
-   "score": "1-4",
-   "now": "lost",
-   "ts": "2026-12-13T16:17:19Z"
-  }
+  "settled_ts": "2026-12-13T16:28:52Z"
  },
  {
   "key": "f6f4ca507cfce97686f1805091e6e4d2|1X2|A|",
@@ -89272,13 +89268,13 @@
   "stake_kelly": 7.78,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.57079,
-  "clv": -0.05819,
+  "close_p": 0.57437,
+  "clv": -0.05228,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 1.752
+  "close_odds": 1.741
  },
  {
   "key": "2c8e89da011b4cea07b855999e1af51d|1X2|H|",
@@ -96565,13 +96561,13 @@
   "stake_kelly": 1.62,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.2488,
-  "clv": 0.02006,
+  "close_p": 0.25028,
+  "clv": 0.02615,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": false,
-  "close_odds": 4.019
+  "close_odds": 3.996
  },
  {
   "key": "ad23131e87eabaccf5cc629e9f93d8e3|1X2|H|",
@@ -96643,7 +96639,7 @@
  {
   "key": "dba24353ff38d17b5b91f4394c6fbec9|TOT|U|2.5|v2",
   "placed_ts": "2026-12-13T14:11:01Z",
-  "status": "open",
+  "status": "settled",
   "event_id": "dba24353ff38d17b5b91f4394c6fbec9",
   "league": "D1",
   "commence": "2026-12-13T14:30:00Z",
@@ -96666,23 +96662,19 @@
   "confirmed": null,
   "close_p": 0.54085,
   "clv": 0.0168,
-  "result": null,
-  "pnl": null,
+  "result": "lost",
+  "pnl": -1.0,
   "score": "1-4",
   "strategy": "v2",
   "close_odds": 1.849,
   "close_final": true,
   "close_lead_min": 19.0,
-  "live": {
-   "score": "1-4",
-   "now": "lost",
-   "ts": "2026-12-13T16:17:19Z"
-  }
+  "settled_ts": "2026-12-13T16:28:52Z"
  },
  {
   "key": "dba24353ff38d17b5b91f4394c6fbec9|TOT|U|2.5|qc",
   "placed_ts": "2026-12-13T14:11:01Z",
-  "status": "open",
+  "status": "settled",
   "event_id": "dba24353ff38d17b5b91f4394c6fbec9",
   "league": "D1",
   "commence": "2026-12-13T14:30:00Z",
@@ -96705,24 +96697,20 @@
   "confirmed": null,
   "close_p": 0.54085,
   "clv": 0.0168,
-  "result": null,
-  "pnl": null,
+  "result": "lost",
+  "pnl": -1.0,
   "score": "1-4",
   "strategy": "qc",
   "close_odds": 1.849,
   "alerted": true,
   "close_final": true,
   "close_lead_min": 19.0,
-  "live": {
-   "score": "1-4",
-   "now": "lost",
-   "ts": "2026-12-13T16:17:19Z"
-  }
+  "settled_ts": "2026-12-13T16:28:52Z"
  },
  {
   "key": "dba24353ff38d17b5b91f4394c6fbec9|1X2|D|",
   "placed_ts": "2026-12-13T14:11:01Z",
-  "status": "open",
+  "status": "settled",
   "event_id": "dba24353ff38d17b5b91f4394c6fbec9",
   "league": "D1",
   "commence": "2026-12-13T14:30:00Z",
@@ -96745,23 +96733,19 @@
   "confirmed": true,
   "close_p": 0.29329,
   "clv": 0.02653,
-  "result": null,
-  "pnl": null,
+  "result": "lost",
+  "pnl": -1.0,
   "score": "1-4",
   "primary": false,
   "close_odds": 3.41,
   "close_final": true,
   "close_lead_min": 19.0,
-  "live": {
-   "score": "1-4",
-   "now": "lost",
-   "ts": "2026-12-13T16:17:19Z"
-  }
+  "settled_ts": "2026-12-13T16:28:52Z"
  },
  {
   "key": "dba24353ff38d17b5b91f4394c6fbec9|TOT|U|2.5",
   "placed_ts": "2026-12-13T14:11:01Z",
-  "status": "open",
+  "status": "settled",
   "event_id": "dba24353ff38d17b5b91f4394c6fbec9",
   "league": "D1",
   "commence": "2026-12-13T14:30:00Z",
@@ -96784,18 +96768,14 @@
   "confirmed": null,
   "close_p": 0.54085,
   "clv": 0.0168,
-  "result": null,
-  "pnl": null,
+  "result": "lost",
+  "pnl": -1.0,
   "score": "1-4",
   "primary": true,
   "close_odds": 1.849,
   "close_final": true,
   "close_lead_min": 19.0,
-  "live": {
-   "score": "1-4",
-   "now": "lost",
-   "ts": "2026-12-13T16:17:19Z"
-  }
+  "settled_ts": "2026-12-13T16:28:52Z"
  },
  {
   "key": "fa2083aa036ed501e5e8290041f38046|1X2|D|",
@@ -97135,5 +97115,70 @@
   "score": null,
   "primary": false,
   "close_odds": 4.376
+ },
+ {
+  "key": "f6f4ca507cfce97686f1805091e6e4d2|1X2|A||v2",
+  "placed_ts": "2026-12-13T16:28:09Z",
+  "status": "open",
+  "event_id": "f6f4ca507cfce97686f1805091e6e4d2",
+  "league": "I1",
+  "commence": "2026-12-13T17:00:00Z",
+  "home": "Parma",
+  "away": "Fiorentina",
+  "market": "1X2",
+  "sel": "A",
+  "point": null,
+  "label": "Fiorentina",
+  "book": "onexbet",
+  "book_name": "1xBet",
+  "odds": 1.8,
+  "fair_odds": 1.741,
+  "p": 0.5744,
+  "edge": 0.0339,
+  "edge_bfx": 0.0269,
+  "kelly": 0.01059,
+  "stake_kelly": 10.59,
+  "tier": 1,
+  "confirmed": true,
+  "close_p": 0.57437,
+  "clv": 0.03387,
+  "result": null,
+  "pnl": null,
+  "score": null,
+  "strategy": "v2",
+  "close_odds": 1.741
+ },
+ {
+  "key": "f6f4ca507cfce97686f1805091e6e4d2|1X2|A||qc",
+  "placed_ts": "2026-12-13T16:28:09Z",
+  "status": "open",
+  "event_id": "f6f4ca507cfce97686f1805091e6e4d2",
+  "league": "I1",
+  "commence": "2026-12-13T17:00:00Z",
+  "home": "Parma",
+  "away": "Fiorentina",
+  "market": "1X2",
+  "sel": "A",
+  "point": null,
+  "label": "Fiorentina",
+  "book": "onexbet",
+  "book_name": "1xBet",
+  "odds": 1.8,
+  "fair_odds": 1.741,
+  "p": 0.5744,
+  "edge": 0.0339,
+  "edge_bfx": 0.0269,
+  "kelly": 0.01059,
+  "stake_kelly": 10.59,
+  "tier": 1,
+  "confirmed": true,
+  "close_p": 0.57437,
+  "clv": 0.03387,
+  "result": null,
+  "pnl": null,
+  "score": null,
+  "strategy": "qc",
+  "close_odds": 1.741,
+  "alerted": true
  }
 ]

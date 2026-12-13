@@ -87126,15 +87126,15 @@
   "clv": 0.05388,
   "result": null,
   "pnl": null,
-  "score": "1-0",
+  "score": "2-0",
   "primary": true,
   "close_odds": 1.993,
   "close_final": true,
   "close_lead_min": 31.8,
   "live": {
-   "score": "1-0",
+   "score": "2-0",
    "now": "won",
-   "ts": "2026-12-13T13:38:47Z"
+   "ts": "2026-12-13T14:12:02Z"
   }
  },
  {
@@ -88781,15 +88781,15 @@
   "clv": -0.01872,
   "result": null,
   "pnl": null,
-  "score": "1-0",
+  "score": "3-0",
   "primary": true,
   "close_odds": 3.822,
   "close_final": true,
   "close_lead_min": 4.5,
   "live": {
-   "score": "1-0",
+   "score": "3-0",
    "now": "won",
-   "ts": "2026-12-13T13:38:47Z"
+   "ts": "2026-12-13T14:12:02Z"
   }
  },
  {
@@ -88991,7 +88991,7 @@
   "live": {
    "score": "0-0",
    "now": "lost",
-   "ts": "2026-12-13T13:38:47Z"
+   "ts": "2026-12-13T14:12:02Z"
   }
  },
  {
@@ -89133,7 +89133,7 @@
   "live": {
    "score": "1-1",
    "now": "lost",
-   "ts": "2026-12-13T13:38:47Z"
+   "ts": "2026-12-13T14:12:02Z"
   }
  },
  {
@@ -89224,13 +89224,13 @@
   "stake_kelly": 3.4,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.38251,
-  "clv": -0.04373,
+  "close_p": 0.37804,
+  "clv": -0.05491,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 2.614
+  "close_odds": 2.645
  },
  {
   "key": "f6f4ca507cfce97686f1805091e6e4d2|1X2|A|",
@@ -90855,15 +90855,15 @@
   "clv": 0.04373,
   "result": null,
   "pnl": null,
-  "score": "1-0",
+  "score": "3-0",
   "primary": false,
   "close_odds": 2.012,
   "close_final": true,
   "close_lead_min": 4.5,
   "live": {
-   "score": "1-0",
+   "score": "3-0",
    "now": "lost",
-   "ts": "2026-12-13T13:38:47Z"
+   "ts": "2026-12-13T14:12:02Z"
   }
  },
  {
@@ -94435,7 +94435,7 @@
   "live": {
    "score": "0-0",
    "now": "lost",
-   "ts": "2026-12-13T13:38:47Z"
+   "ts": "2026-12-13T14:12:02Z"
   }
  },
  {
@@ -94538,7 +94538,7 @@
   "live": {
    "score": "0-0",
    "now": "lost",
-   "ts": "2026-12-13T13:38:47Z"
+   "ts": "2026-12-13T14:12:02Z"
   }
  },
  {
@@ -94824,7 +94824,7 @@
   "live": {
    "score": "0-0",
    "now": "lost",
-   "ts": "2026-12-13T13:38:47Z"
+   "ts": "2026-12-13T14:12:02Z"
   }
  },
  {
@@ -94863,7 +94863,7 @@
   "live": {
    "score": "1-1",
    "now": "lost",
-   "ts": "2026-12-13T13:38:47Z"
+   "ts": "2026-12-13T14:12:02Z"
   }
  },
  {
@@ -95486,15 +95486,15 @@
   "clv": 0.05388,
   "result": null,
   "pnl": null,
-  "score": "1-0",
+  "score": "2-0",
   "strategy": "v2",
   "close_odds": 1.993,
   "close_final": true,
   "close_lead_min": 31.8,
   "live": {
-   "score": "1-0",
+   "score": "2-0",
    "now": "won",
-   "ts": "2026-12-13T13:38:47Z"
+   "ts": "2026-12-13T14:12:02Z"
   }
  },
  {
@@ -95525,15 +95525,15 @@
   "clv": 0.03111,
   "result": null,
   "pnl": null,
-  "score": "2-1",
+  "score": "2-2",
   "strategy": "v2",
   "close_odds": 1.406,
   "close_final": true,
   "close_lead_min": 31.8,
   "live": {
-   "score": "2-1",
-   "now": "won",
-   "ts": "2026-12-13T13:38:47Z"
+   "score": "2-2",
+   "now": "lost",
+   "ts": "2026-12-13T14:12:02Z"
   }
  },
  {
@@ -95597,16 +95597,16 @@
   "clv": 0.03111,
   "result": null,
   "pnl": null,
-  "score": "2-1",
+  "score": "2-2",
   "strategy": "qc",
   "close_odds": 1.406,
   "alerted": true,
   "close_final": true,
   "close_lead_min": 31.8,
   "live": {
-   "score": "2-1",
-   "now": "won",
-   "ts": "2026-12-13T13:38:47Z"
+   "score": "2-2",
+   "now": "lost",
+   "ts": "2026-12-13T14:12:02Z"
   }
  },
  {
@@ -95785,15 +95785,15 @@
   "clv": 0.03111,
   "result": null,
   "pnl": null,
-  "score": "2-1",
+  "score": "2-2",
   "primary": true,
   "close_odds": 1.406,
   "close_final": true,
   "close_lead_min": 31.8,
   "live": {
-   "score": "2-1",
-   "now": "won",
-   "ts": "2026-12-13T13:38:47Z"
+   "score": "2-2",
+   "now": "lost",
+   "ts": "2026-12-13T14:12:02Z"
   }
  },
  {
@@ -95953,15 +95953,15 @@
   "clv": 0.02499,
   "result": null,
   "pnl": null,
-  "score": "1-0",
+  "score": "1-1",
   "strategy": "v2",
   "close_odds": 1.844,
   "close_final": true,
   "close_lead_min": 31.8,
   "live": {
-   "score": "1-0",
-   "now": "won",
-   "ts": "2026-12-13T13:38:47Z"
+   "score": "1-1",
+   "now": "lost",
+   "ts": "2026-12-13T14:12:02Z"
   }
  },
  {
@@ -95992,16 +95992,16 @@
   "clv": 0.02499,
   "result": null,
   "pnl": null,
-  "score": "1-0",
+  "score": "1-1",
   "strategy": "qc",
   "close_odds": 1.844,
   "alerted": true,
   "close_final": true,
   "close_lead_min": 31.8,
   "live": {
-   "score": "1-0",
-   "now": "won",
-   "ts": "2026-12-13T13:38:47Z"
+   "score": "1-1",
+   "now": "lost",
+   "ts": "2026-12-13T14:12:02Z"
   }
  },
  {
@@ -96032,15 +96032,15 @@
   "clv": 0.02499,
   "result": null,
   "pnl": null,
-  "score": "1-0",
+  "score": "1-1",
   "primary": true,
   "close_odds": 1.844,
   "close_final": true,
   "close_lead_min": 31.8,
   "live": {
-   "score": "1-0",
-   "now": "won",
-   "ts": "2026-12-13T13:38:47Z"
+   "score": "1-1",
+   "now": "lost",
+   "ts": "2026-12-13T14:12:02Z"
   }
  },
  {
@@ -96079,7 +96079,7 @@
   "live": {
    "score": "1-0",
    "now": "lost",
-   "ts": "2026-12-13T13:38:47Z"
+   "ts": "2026-12-13T14:12:02Z"
   }
  },
  {
@@ -96189,15 +96189,15 @@
   "clv": 0.02557,
   "result": null,
   "pnl": null,
-  "score": "1-0",
+  "score": "3-0",
   "primary": false,
   "close_odds": 4.144,
   "close_final": true,
   "close_lead_min": 4.5,
   "live": {
-   "score": "1-0",
+   "score": "3-0",
    "now": "lost",
-   "ts": "2026-12-13T13:38:47Z"
+   "ts": "2026-12-13T14:12:02Z"
   }
  },
  {
@@ -96593,5 +96593,134 @@
    "now": "lost",
    "ts": "2026-12-13T14:00:20Z"
   }
+ },
+ {
+  "key": "dba24353ff38d17b5b91f4394c6fbec9|TOT|U|2.5|v2",
+  "placed_ts": "2026-12-13T14:11:01Z",
+  "status": "open",
+  "event_id": "dba24353ff38d17b5b91f4394c6fbec9",
+  "league": "D1",
+  "commence": "2026-12-13T14:30:00Z",
+  "home": "FSV Mainz 05",
+  "away": "SC Freiburg",
+  "market": "TOT",
+  "sel": "U",
+  "point": 2.5,
+  "label": "Moins de 2,5",
+  "book": "onexbet",
+  "book_name": "1xBet",
+  "odds": 1.88,
+  "fair_odds": 1.849,
+  "p": 0.5408,
+  "edge": 0.0168,
+  "edge_bfx": null,
+  "kelly": 0.00477,
+  "stake_kelly": 4.77,
+  "tier": 1,
+  "confirmed": null,
+  "close_p": 0.54085,
+  "clv": 0.0168,
+  "result": null,
+  "pnl": null,
+  "score": null,
+  "strategy": "v2",
+  "close_odds": 1.849
+ },
+ {
+  "key": "dba24353ff38d17b5b91f4394c6fbec9|TOT|U|2.5|qc",
+  "placed_ts": "2026-12-13T14:11:01Z",
+  "status": "open",
+  "event_id": "dba24353ff38d17b5b91f4394c6fbec9",
+  "league": "D1",
+  "commence": "2026-12-13T14:30:00Z",
+  "home": "FSV Mainz 05",
+  "away": "SC Freiburg",
+  "market": "TOT",
+  "sel": "U",
+  "point": 2.5,
+  "label": "Moins de 2,5",
+  "book": "onexbet",
+  "book_name": "1xBet",
+  "odds": 1.88,
+  "fair_odds": 1.849,
+  "p": 0.5408,
+  "edge": 0.0168,
+  "edge_bfx": null,
+  "kelly": 0.00477,
+  "stake_kelly": 4.77,
+  "tier": 1,
+  "confirmed": null,
+  "close_p": 0.54085,
+  "clv": 0.0168,
+  "result": null,
+  "pnl": null,
+  "score": null,
+  "strategy": "qc",
+  "close_odds": 1.849,
+  "alerted": true
+ },
+ {
+  "key": "dba24353ff38d17b5b91f4394c6fbec9|1X2|D|",
+  "placed_ts": "2026-12-13T14:11:01Z",
+  "status": "open",
+  "event_id": "dba24353ff38d17b5b91f4394c6fbec9",
+  "league": "D1",
+  "commence": "2026-12-13T14:30:00Z",
+  "home": "FSV Mainz 05",
+  "away": "SC Freiburg",
+  "market": "1X2",
+  "sel": "D",
+  "point": null,
+  "label": "Nul",
+  "book": "unibet_se",
+  "book_name": "Unibet SE",
+  "odds": 3.5,
+  "fair_odds": 3.41,
+  "p": 0.2933,
+  "edge": 0.0265,
+  "edge_bfx": 0.0249,
+  "kelly": 0.00265,
+  "stake_kelly": 2.65,
+  "tier": 1,
+  "confirmed": true,
+  "close_p": 0.29329,
+  "clv": 0.02653,
+  "result": null,
+  "pnl": null,
+  "score": null,
+  "primary": false,
+  "close_odds": 3.41
+ },
+ {
+  "key": "dba24353ff38d17b5b91f4394c6fbec9|TOT|U|2.5",
+  "placed_ts": "2026-12-13T14:11:01Z",
+  "status": "open",
+  "event_id": "dba24353ff38d17b5b91f4394c6fbec9",
+  "league": "D1",
+  "commence": "2026-12-13T14:30:00Z",
+  "home": "FSV Mainz 05",
+  "away": "SC Freiburg",
+  "market": "TOT",
+  "sel": "U",
+  "point": 2.5,
+  "label": "Moins de 2,5",
+  "book": "onexbet",
+  "book_name": "1xBet",
+  "odds": 1.88,
+  "fair_odds": 1.849,
+  "p": 0.5408,
+  "edge": 0.0168,
+  "edge_bfx": null,
+  "kelly": 0.00477,
+  "stake_kelly": 4.77,
+  "tier": 1,
+  "confirmed": null,
+  "close_p": 0.54085,
+  "clv": 0.0168,
+  "result": null,
+  "pnl": null,
+  "score": null,
+  "primary": true,
+  "close_odds": 1.849
  }
 ]

@@ -91769,7 +91769,7 @@
  {
   "key": "8a13fda6e93d0296138ec932e27ce4c7|1X2|H|",
   "placed_ts": "2026-12-12T05:20:38Z",
-  "status": "open",
+  "status": "settled",
   "event_id": "8a13fda6e93d0296138ec932e27ce4c7",
   "league": "NBA",
   "commence": "2026-12-13T02:10:00Z",
@@ -91792,18 +91792,14 @@
   "confirmed": true,
   "close_p": 0.49737,
   "clv": 0.10417,
-  "result": null,
-  "pnl": null,
-  "score": "97-120",
+  "result": "lost",
+  "pnl": -1.0,
+  "score": "119-131",
   "primary": true,
   "close_odds": 2.011,
   "close_final": true,
   "close_lead_min": 5.1,
-  "live": {
-   "score": "97-120",
-   "now": "lost",
-   "ts": "2026-12-13T04:11:27Z"
-  }
+  "settled_ts": "2026-12-13T04:46:23Z"
  },
  {
   "key": "5da56b67b7caaf55e9303389e0848d24|TOT|U|2.5",
@@ -94637,7 +94633,7 @@
  {
   "key": "8a13fda6e93d0296138ec932e27ce4c7|1X2|H||v2",
   "placed_ts": "2026-12-13T01:20:00Z",
-  "status": "open",
+  "status": "settled",
   "event_id": "8a13fda6e93d0296138ec932e27ce4c7",
   "league": "NBA",
   "commence": "2026-12-13T02:10:00Z",
@@ -94660,18 +94656,14 @@
   "confirmed": true,
   "close_p": 0.49737,
   "clv": 0.03453,
-  "result": null,
-  "pnl": null,
-  "score": "97-120",
+  "result": "lost",
+  "pnl": -1.0,
+  "score": "119-131",
   "strategy": "v2",
   "close_odds": 2.011,
   "close_final": true,
   "close_lead_min": 5.1,
-  "live": {
-   "score": "97-120",
-   "now": "lost",
-   "ts": "2026-12-13T04:11:27Z"
-  }
+  "settled_ts": "2026-12-13T04:46:23Z"
  },
  {
   "key": "e3e887e9ac188830d5c0bdd0748355e7|1X2|A||v2",
@@ -94761,13 +94753,13 @@
   "stake_kelly": 7.27,
   "tier": 1,
   "confirmed": null,
-  "close_p": 0.1928,
-  "clv": 0.14332,
+  "close_p": 0.20036,
+  "clv": 0.18815,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 5.187
+  "close_odds": 4.991
  },
  {
   "key": "9894c1bf23b5220a008da04d44014051|1X2|A|",
@@ -94993,5 +94985,37 @@
   "strategy": "qc",
   "close_odds": 2.642,
   "alerted": true
+ },
+ {
+  "key": "668bd6ef9185b18eeb7e2c05a9e32f55|1X2|A|",
+  "placed_ts": "2026-12-13T04:46:19Z",
+  "status": "open",
+  "event_id": "668bd6ef9185b18eeb7e2c05a9e32f55",
+  "league": "NBA",
+  "commence": "2026-12-13T23:10:00Z",
+  "home": "Chicago Bulls",
+  "away": "Houston Rockets",
+  "market": "1X2",
+  "sel": "A",
+  "point": null,
+  "label": "Houston Rockets",
+  "book": "unibet_nl",
+  "book_name": "Unibet NL",
+  "odds": 1.29,
+  "fair_odds": 1.251,
+  "p": 0.7996,
+  "edge": 0.0315,
+  "edge_bfx": null,
+  "kelly": 0.02718,
+  "stake_kelly": 27.18,
+  "tier": 1,
+  "confirmed": null,
+  "close_p": 0.79964,
+  "clv": 0.03153,
+  "result": null,
+  "pnl": null,
+  "score": null,
+  "primary": false,
+  "close_odds": 1.251
  }
 ]

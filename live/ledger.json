@@ -91790,13 +91790,13 @@
   "stake_kelly": 7.93,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.47987,
-  "clv": 0.0653,
+  "close_p": 0.49211,
+  "clv": 0.09249,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 2.084
+  "close_odds": 2.032
  },
  {
   "key": "5da56b67b7caaf55e9303389e0848d24|TOT|U|2.5",
@@ -94443,15 +94443,15 @@
   "clv": 0.02531,
   "result": null,
   "pnl": null,
-  "score": "2-12",
+  "score": "31-44",
   "strategy": "v2",
   "close_odds": 2.146,
   "close_final": true,
   "close_lead_min": 28.6,
   "live": {
-   "score": "2-12",
+   "score": "31-44",
    "now": "won",
-   "ts": "2026-12-13T00:45:58Z"
+   "ts": "2026-12-13T01:20:03Z"
   }
  },
  {
@@ -94482,16 +94482,16 @@
   "clv": 0.02531,
   "result": null,
   "pnl": null,
-  "score": "2-12",
+  "score": "31-44",
   "strategy": "qc",
   "close_odds": 2.146,
   "alerted": true,
   "close_final": true,
   "close_lead_min": 28.6,
   "live": {
-   "score": "2-12",
+   "score": "31-44",
    "now": "won",
-   "ts": "2026-12-13T00:45:58Z"
+   "ts": "2026-12-13T01:20:03Z"
   }
  },
  {
@@ -94522,15 +94522,15 @@
   "clv": 0.02531,
   "result": null,
   "pnl": null,
-  "score": "2-12",
+  "score": "31-44",
   "primary": true,
   "close_odds": 2.146,
   "close_final": true,
   "close_lead_min": 28.6,
   "live": {
-   "score": "2-12",
+   "score": "31-44",
    "now": "won",
-   "ts": "2026-12-13T00:45:58Z"
+   "ts": "2026-12-13T01:20:03Z"
   }
  },
  {
@@ -94629,5 +94629,37 @@
   "score": null,
   "primary": true,
   "close_odds": 2.118
+ },
+ {
+  "key": "8a13fda6e93d0296138ec932e27ce4c7|1X2|H||v2",
+  "placed_ts": "2026-12-13T01:20:00Z",
+  "status": "open",
+  "event_id": "8a13fda6e93d0296138ec932e27ce4c7",
+  "league": "NBA",
+  "commence": "2026-12-13T02:10:00Z",
+  "home": "Phoenix Suns",
+  "away": "Minnesota Timberwolves",
+  "market": "1X2",
+  "sel": "H",
+  "point": null,
+  "label": "Phoenix Suns",
+  "book": "unibet_nl",
+  "book_name": "Unibet NL",
+  "odds": 2.08,
+  "fair_odds": 2.032,
+  "p": 0.4921,
+  "edge": 0.0236,
+  "edge_bfx": 0.0153,
+  "kelly": 0.00546,
+  "stake_kelly": 5.46,
+  "tier": 1,
+  "confirmed": true,
+  "close_p": 0.49211,
+  "clv": 0.0236,
+  "result": null,
+  "pnl": null,
+  "score": null,
+  "strategy": "v2",
+  "close_odds": 2.032
  }
 ]

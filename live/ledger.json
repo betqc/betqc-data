@@ -95465,9 +95465,16 @@
   "clv": -0.00477,
   "result": null,
   "pnl": null,
-  "score": null,
+  "score": "0-0",
   "primary": true,
-  "close_odds": 3.768
+  "close_odds": 3.768,
+  "close_final": true,
+  "close_lead_min": 30.1,
+  "live": {
+   "score": "0-0",
+   "now": "won",
+   "ts": "2026-12-13T10:33:47Z"
+  }
  },
  {
   "key": "2b94f19e44408b4d119ebfc3e7311542|1X2|H|",

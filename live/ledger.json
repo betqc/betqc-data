@@ -90885,7 +90885,7 @@
  {
   "key": "69e8360e54f526b39c6a48eb5082592d|1X2|H|",
   "placed_ts": "2026-12-12T01:15:11Z",
-  "status": "open",
+  "status": "settled",
   "event_id": "69e8360e54f526b39c6a48eb5082592d",
   "league": "I1",
   "commence": "2026-12-14T19:45:00Z",
@@ -90908,18 +90908,14 @@
   "confirmed": null,
   "close_p": 0.70001,
   "clv": 0.03602,
-  "result": null,
-  "pnl": null,
-  "score": "1-0",
+  "result": "lost",
+  "pnl": -1.0,
+  "score": "1-2",
   "primary": true,
   "close_odds": 1.429,
   "close_final": true,
   "close_lead_min": 4.2,
-  "live": {
-   "score": "1-0",
-   "now": "won",
-   "ts": "2026-12-14T21:07:50Z"
-  }
+  "settled_ts": "2026-12-14T21:40:58Z"
  },
  {
   "key": "b16e0c6ab2e156fd65b3d09740a82282|1X2|H|",
@@ -90992,7 +90988,7 @@
   "live": {
    "score": "1-0",
    "now": "lost",
-   "ts": "2026-12-14T21:07:50Z"
+   "ts": "2026-12-14T21:40:58Z"
   }
  },
  {
@@ -91031,7 +91027,7 @@
   "live": {
    "score": "2-0",
    "now": "won",
-   "ts": "2026-12-14T21:07:50Z"
+   "ts": "2026-12-14T21:40:58Z"
   }
  },
  {
@@ -91247,7 +91243,7 @@
  {
   "key": "eb91e627fd6bc10792ca57add554bf33|1X2|A|",
   "placed_ts": "2026-12-12T01:15:11Z",
-  "status": "open",
+  "status": "settled",
   "event_id": "eb91e627fd6bc10792ca57add554bf33",
   "league": "F2",
   "commence": "2026-12-14T19:45:00Z",
@@ -91270,18 +91266,14 @@
   "confirmed": null,
   "close_p": 0.49243,
   "clv": 0.04395,
-  "result": null,
-  "pnl": null,
+  "result": "lost",
+  "pnl": -1.0,
   "score": "0-0",
   "primary": true,
   "close_odds": 2.031,
   "close_final": true,
   "close_lead_min": 4.2,
-  "live": {
-   "score": "0-0",
-   "now": "lost",
-   "ts": "2026-12-14T21:29:03Z"
-  }
+  "settled_ts": "2026-12-14T21:40:58Z"
  },
  {
   "key": "4ca33aecfb8b326b3972b8d72f3ee179|1X2|H|",
@@ -96557,7 +96549,7 @@
   "live": {
    "score": "2-0",
    "now": "won",
-   "ts": "2026-12-14T21:07:50Z"
+   "ts": "2026-12-14T21:40:58Z"
   }
  },
  {
@@ -97755,7 +97747,7 @@
   "live": {
    "score": "2-0",
    "now": "lost",
-   "ts": "2026-12-14T21:07:50Z"
+   "ts": "2026-12-14T21:40:58Z"
   }
  },
  {
@@ -97964,7 +97956,7 @@
   "live": {
    "score": "3-3",
    "now": "lost",
-   "ts": "2026-12-14T21:29:03Z"
+   "ts": "2026-12-14T21:40:58Z"
   }
  },
  {
@@ -98003,7 +97995,7 @@
   "live": {
    "score": "3-3",
    "now": "lost",
-   "ts": "2026-12-14T21:29:03Z"
+   "ts": "2026-12-14T21:40:58Z"
   }
  },
  {
@@ -98042,7 +98034,7 @@
   "live": {
    "score": "1-0",
    "now": "lost",
-   "ts": "2026-12-14T21:07:50Z"
+   "ts": "2026-12-14T21:40:58Z"
   }
  },
  {
@@ -98082,7 +98074,7 @@
   "live": {
    "score": "1-0",
    "now": "lost",
-   "ts": "2026-12-14T21:07:50Z"
+   "ts": "2026-12-14T21:40:58Z"
   }
  },
  {
@@ -98121,7 +98113,7 @@
   "live": {
    "score": "1-0",
    "now": "lost",
-   "ts": "2026-12-14T21:07:50Z"
+   "ts": "2026-12-14T21:40:58Z"
   }
  }
 ]

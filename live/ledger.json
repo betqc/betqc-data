@@ -90906,13 +90906,13 @@
   "stake_kelly": 17.46,
   "tier": 1,
   "confirmed": null,
-  "close_p": 0.70822,
-  "clv": 0.04816,
+  "close_p": 0.70385,
+  "clv": 0.0417,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 1.412
+  "close_odds": 1.421
  },
  {
   "key": "b16e0c6ab2e156fd65b3d09740a82282|1X2|H|",
@@ -91005,13 +91005,13 @@
   "stake_kelly": 1.56,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.21022,
-  "clv": 0.03008,
+  "close_p": 0.20999,
+  "clv": 0.02895,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 4.757
+  "close_odds": 4.762
  },
  {
   "key": "1efafb04a9afe0fb75523624bb41704d|1X2|H|",
@@ -91072,13 +91072,13 @@
   "stake_kelly": 1.63,
   "tier": 1,
   "confirmed": null,
-  "close_p": 0.22746,
-  "clv": -0.0037,
+  "close_p": 0.22709,
+  "clv": -0.00534,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 4.396
+  "close_odds": 4.404
  },
  {
   "key": "eff2ab2479ee721c1adb512cfe297f9a|1X2|D|",
@@ -91104,13 +91104,13 @@
   "stake_kelly": 2.22,
   "tier": 2,
   "confirmed": null,
-  "close_p": 0.29269,
-  "clv": 0.01855,
+  "close_p": 0.29631,
+  "clv": 0.03117,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 3.417
+  "close_odds": 3.375
  },
  {
   "key": "cc3975b3d9d8404c0fbb1c83200486d5|1X2|D|",
@@ -96511,13 +96511,13 @@
   "stake_kelly": 5.69,
   "tier": 1,
   "confirmed": null,
-  "close_p": 0.4973,
-  "clv": -0.02528,
+  "close_p": 0.5,
+  "clv": -0.02,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 2.011
+  "close_odds": 2.0
  },
  {
   "key": "f6f4ca507cfce97686f1805091e6e4d2|1X2|D|",
@@ -97635,12 +97635,44 @@
   "stake_kelly": 6.33,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.47866,
-  "clv": 0.02911,
+  "close_p": 0.48256,
+  "clv": 0.03751,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 2.089
+  "close_odds": 2.072
+ },
+ {
+  "key": "8d9df539be577e09b30caf4c40cf429b|1X2|H|",
+  "placed_ts": "2026-12-14T03:40:11Z",
+  "status": "open",
+  "event_id": "8d9df539be577e09b30caf4c40cf429b",
+  "league": "T1",
+  "commence": "2026-12-14T17:00:00Z",
+  "home": "Gazişehir Gaziantep",
+  "away": "Besiktas JK",
+  "market": "1X2",
+  "sel": "H",
+  "point": null,
+  "label": "Gazişehir Gaziantep",
+  "book": "tipico_de",
+  "book_name": "Tipico",
+  "odds": 6.0,
+  "fair_odds": 5.878,
+  "p": 0.1701,
+  "edge": 0.0207,
+  "edge_bfx": null,
+  "kelly": 0.00103,
+  "stake_kelly": 1.03,
+  "tier": 1,
+  "confirmed": null,
+  "close_p": 0.17011,
+  "clv": 0.02067,
+  "result": null,
+  "pnl": null,
+  "score": null,
+  "primary": true,
+  "close_odds": 5.878
  }
 ]

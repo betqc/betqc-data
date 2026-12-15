@@ -98096,7 +98096,7 @@
  {
   "key": "ed41f375a2f17a48806f9238016f5ff9|1X2|A||v2",
   "placed_ts": "2026-12-15T00:41:01Z",
-  "status": "open",
+  "status": "settled",
   "event_id": "ed41f375a2f17a48806f9238016f5ff9",
   "league": "NBA",
   "commence": "2026-12-15T01:40:00Z",
@@ -98119,23 +98119,19 @@
   "confirmed": true,
   "close_p": 0.49211,
   "clv": 0.05805,
-  "result": null,
-  "pnl": null,
-  "score": "91-98",
+  "result": "won",
+  "pnl": 1.15,
+  "score": "107-113",
   "strategy": "v2",
   "close_odds": 2.032,
   "close_final": true,
   "close_lead_min": 26.0,
-  "live": {
-   "score": "91-98",
-   "now": "won",
-   "ts": "2026-12-15T03:50:03Z"
-  }
+  "settled_ts": "2026-12-15T04:11:29Z"
  },
  {
   "key": "ed41f375a2f17a48806f9238016f5ff9|1X2|A|",
   "placed_ts": "2026-12-15T00:41:01Z",
-  "status": "open",
+  "status": "settled",
   "event_id": "ed41f375a2f17a48806f9238016f5ff9",
   "league": "NBA",
   "commence": "2026-12-15T01:40:00Z",
@@ -98158,18 +98154,14 @@
   "confirmed": true,
   "close_p": 0.49211,
   "clv": 0.05805,
-  "result": null,
-  "pnl": null,
-  "score": "91-98",
+  "result": "won",
+  "pnl": 1.15,
+  "score": "107-113",
   "primary": true,
   "close_odds": 2.032,
   "close_final": true,
   "close_lead_min": 26.0,
-  "live": {
-   "score": "91-98",
-   "now": "won",
-   "ts": "2026-12-15T03:50:03Z"
-  }
+  "settled_ts": "2026-12-15T04:11:29Z"
  },
  {
   "key": "18b48d840f42cf5c005542fcfa5aa5d3|1X2|A||v2",
@@ -98199,15 +98191,15 @@
   "clv": -0.00315,
   "result": null,
   "pnl": null,
-  "score": "97-79",
+  "score": "117-97",
   "strategy": "v2",
   "close_odds": 2.077,
   "close_final": true,
   "close_lead_min": 23.1,
   "live": {
-   "score": "97-79",
+   "score": "117-97",
    "now": "lost",
-   "ts": "2026-12-15T03:50:03Z"
+   "ts": "2026-12-15T04:11:29Z"
   }
  },
  {
@@ -98238,15 +98230,15 @@
   "clv": -0.00315,
   "result": null,
   "pnl": null,
-  "score": "97-79",
+  "score": "117-97",
   "primary": true,
   "close_odds": 2.077,
   "close_final": true,
   "close_lead_min": 23.1,
   "live": {
-   "score": "97-79",
+   "score": "117-97",
    "now": "lost",
-   "ts": "2026-12-15T03:50:03Z"
+   "ts": "2026-12-15T04:11:29Z"
   }
  }
 ]

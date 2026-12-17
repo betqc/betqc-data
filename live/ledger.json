@@ -100147,7 +100147,7 @@
  {
   "key": "f8821ff1f7b5f6b0db786c525cd06754|1X2|H|",
   "placed_ts": "2026-12-17T18:22:28Z",
-  "status": "open",
+  "status": "settled",
   "event_id": "f8821ff1f7b5f6b0db786c525cd06754",
   "league": "POL",
   "commence": "2026-12-17T19:00:00Z",
@@ -100170,17 +100170,13 @@
   "confirmed": true,
   "close_p": 0.26684,
   "clv": 0.05401,
-  "result": null,
-  "pnl": null,
-  "score": "0-1",
+  "result": "lost",
+  "pnl": -1.0,
+  "score": "1-1",
   "primary": true,
   "close_odds": 3.748,
   "close_final": true,
   "close_lead_min": 37.6,
-  "live": {
-   "score": "0-1",
-   "now": "lost",
-   "ts": "2026-12-17T20:20:22Z"
-  }
+  "settled_ts": "2026-12-17T20:55:13Z"
  }
 ]

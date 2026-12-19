@@ -100950,15 +100950,15 @@
   "clv": 0.09396,
   "result": null,
   "pnl": null,
-  "score": "54-41",
+  "score": "89-61",
   "primary": true,
   "close_odds": 5.978,
   "close_final": true,
   "close_lead_min": 31.7,
   "live": {
-   "score": "54-41",
+   "score": "89-61",
    "now": "lost",
-   "ts": "2026-12-19T01:31:39Z"
+   "ts": "2026-12-19T02:05:59Z"
   }
  },
  {
@@ -101024,15 +101024,15 @@
   "clv": 0.06358,
   "result": null,
   "pnl": null,
-  "score": "19-25",
+  "score": "52-47",
   "primary": true,
   "close_odds": 4.635,
   "close_final": true,
   "close_lead_min": 1.7,
   "live": {
-   "score": "19-25",
-   "now": "won",
-   "ts": "2026-12-19T01:31:39Z"
+   "score": "52-47",
+   "now": "lost",
+   "ts": "2026-12-19T02:05:59Z"
   }
  },
  {
@@ -101487,15 +101487,15 @@
   "clv": -0.07379,
   "result": null,
   "pnl": null,
-  "score": "22-24",
+  "score": "45-60",
   "primary": true,
   "close_odds": 3.423,
   "close_final": true,
   "close_lead_min": 26.5,
   "live": {
-   "score": "22-24",
+   "score": "45-60",
    "now": "lost",
-   "ts": "2026-12-19T01:31:39Z"
+   "ts": "2026-12-19T02:05:59Z"
   }
  },
  {
@@ -101561,15 +101561,15 @@
   "clv": -0.04986,
   "result": null,
   "pnl": null,
-  "score": "52-43",
+  "score": "62-63",
   "strategy": "v2",
   "close_odds": 1.705,
   "close_final": true,
   "close_lead_min": 31.7,
   "live": {
-   "score": "52-43",
-   "now": "lost",
-   "ts": "2026-12-19T01:31:39Z"
+   "score": "62-63",
+   "now": "won",
+   "ts": "2026-12-19T02:05:59Z"
   }
  },
  {
@@ -101600,15 +101600,15 @@
   "clv": 0.04707,
   "result": null,
   "pnl": null,
-  "score": "71-67",
+  "score": "110-100",
   "strategy": "v2",
   "close_odds": 2.483,
   "close_final": true,
   "close_lead_min": 36.0,
   "live": {
-   "score": "71-67",
+   "score": "110-100",
    "now": "won",
-   "ts": "2026-12-19T01:31:39Z"
+   "ts": "2026-12-19T02:05:59Z"
   }
  },
  {
@@ -101767,15 +101767,15 @@
   "clv": -0.04986,
   "result": null,
   "pnl": null,
-  "score": "52-43",
+  "score": "62-63",
   "primary": true,
   "close_odds": 1.705,
   "close_final": true,
   "close_lead_min": 31.7,
   "live": {
-   "score": "52-43",
-   "now": "lost",
-   "ts": "2026-12-19T01:31:39Z"
+   "score": "62-63",
+   "now": "won",
+   "ts": "2026-12-19T02:05:59Z"
   }
  },
  {
@@ -101870,15 +101870,15 @@
   "clv": 0.04707,
   "result": null,
   "pnl": null,
-  "score": "71-67",
+  "score": "110-100",
   "primary": true,
   "close_odds": 2.483,
   "close_final": true,
   "close_lead_min": 36.0,
   "live": {
-   "score": "71-67",
+   "score": "110-100",
    "now": "won",
-   "ts": "2026-12-19T01:31:39Z"
+   "ts": "2026-12-19T02:05:59Z"
   }
  },
  {
@@ -102107,15 +102107,15 @@
   "clv": 0.01415,
   "result": null,
   "pnl": null,
-  "score": "5-19",
+  "score": "39-61",
   "strategy": "v2",
   "close_odds": 1.509,
   "close_final": true,
   "close_lead_min": 26.5,
   "live": {
-   "score": "5-19",
+   "score": "39-61",
    "now": "won",
-   "ts": "2026-12-19T01:31:39Z"
+   "ts": "2026-12-19T02:05:59Z"
   }
  },
  {
@@ -102210,15 +102210,15 @@
   "clv": 0.01415,
   "result": null,
   "pnl": null,
-  "score": "5-19",
+  "score": "39-61",
   "primary": true,
   "close_odds": 1.509,
   "close_final": true,
   "close_lead_min": 26.5,
   "live": {
-   "score": "5-19",
+   "score": "39-61",
    "now": "won",
-   "ts": "2026-12-19T01:31:39Z"
+   "ts": "2026-12-19T02:05:59Z"
   }
  },
  {
@@ -102381,5 +102381,37 @@
   "strategy": "qc",
   "close_odds": 1.544,
   "alerted": true
+ },
+ {
+  "key": "c1eac13401d6f10ac009eff853faf412|1X2|H||v2",
+  "placed_ts": "2026-12-19T02:05:10Z",
+  "status": "open",
+  "event_id": "c1eac13401d6f10ac009eff853faf412",
+  "league": "I2",
+  "commence": "2026-12-19T14:00:00Z",
+  "home": "Carrarese",
+  "away": "Avellino",
+  "market": "1X2",
+  "sel": "H",
+  "point": null,
+  "label": "Carrarese",
+  "book": "codere_it",
+  "book_name": "Codere",
+  "odds": 2.25,
+  "fair_odds": 2.177,
+  "p": 0.4594,
+  "edge": 0.0336,
+  "edge_bfx": null,
+  "kelly": 0.00672,
+  "stake_kelly": 6.72,
+  "tier": 2,
+  "confirmed": null,
+  "close_p": 0.45938,
+  "clv": 0.03361,
+  "result": null,
+  "pnl": null,
+  "score": null,
+  "strategy": "v2",
+  "close_odds": 2.177
  }
 ]

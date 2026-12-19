@@ -99067,7 +99067,9 @@
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 4.229
+  "close_odds": 4.229,
+  "close_final": true,
+  "close_lead_min": 34.0
  },
  {
   "key": "3e1b08cd98612c721defb58a375b1920|1X2|H|",
@@ -102424,7 +102426,9 @@
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 2.397
+  "close_odds": 2.397,
+  "close_final": true,
+  "close_lead_min": 0.8
  },
  {
   "key": "4e063d889e9d5d8bc623315204500961|1X2|H|",
@@ -103421,7 +103425,9 @@
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 1.16
+  "close_odds": 1.16,
+  "close_final": true,
+  "close_lead_min": 0.8
  },
  {
   "key": "b857ec611e5bcede079ed808e01ddc22|1X2|H|",
@@ -104050,7 +104056,9 @@
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 1.908
+  "close_odds": 1.908,
+  "close_final": true,
+  "close_lead_min": 0.8
  },
  {
   "key": "76c434b093cf6163bba4f0ae684cf239|1X2|H|",
@@ -104117,7 +104125,9 @@
   "pnl": null,
   "score": null,
   "strategy": "v2",
-  "close_odds": 1.908
+  "close_odds": 1.908,
+  "close_final": true,
+  "close_lead_min": 0.8
  },
  {
   "key": "c12d606772a0fb6a8391f1fb99b89f91|1X2|H||v2",
@@ -104149,7 +104159,9 @@
   "pnl": null,
   "score": null,
   "strategy": "v2",
-  "close_odds": 1.16
+  "close_odds": 1.16,
+  "close_final": true,
+  "close_lead_min": 0.8
  },
  {
   "key": "c12d606772a0fb6a8391f1fb99b89f91|TOT|U|4.5|qc",
@@ -104182,7 +104194,9 @@
   "score": null,
   "strategy": "qc",
   "close_odds": 1.908,
-  "alerted": true
+  "alerted": true,
+  "close_final": true,
+  "close_lead_min": 0.8
  },
  {
   "key": "c12d606772a0fb6a8391f1fb99b89f91|1X2|H||qc",
@@ -104215,7 +104229,9 @@
   "score": null,
   "strategy": "qc",
   "close_odds": 1.16,
-  "alerted": true
+  "alerted": true,
+  "close_final": true,
+  "close_lead_min": 0.8
  },
  {
   "key": "b2f32707c4c710e7e6990083eb43f6c4|1X2|H||v2",
@@ -104981,7 +104997,9 @@
   "pnl": null,
   "score": null,
   "primary": false,
-  "close_odds": 3.2
+  "close_odds": 3.2,
+  "close_final": true,
+  "close_lead_min": 0.8
  },
  {
   "key": "4803af2228ffc2b4511612e2caea5f11|1X2|A|",

@@ -98836,13 +98836,13 @@
   "stake_kelly": 2.96,
   "tier": 2,
   "confirmed": null,
-  "close_p": 0.34585,
-  "clv": 0.07213,
+  "close_p": 0.39141,
+  "clv": 0.21337,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 2.891
+  "close_odds": 2.555
  },
  {
   "key": "35a3e963cb6e430287abe6e6e2f8cb37|1X2|H|",
@@ -99020,13 +99020,13 @@
   "stake_kelly": 2.79,
   "tier": 2,
   "confirmed": null,
-  "close_p": 0.40652,
-  "clv": 0.01631,
+  "close_p": 0.39162,
+  "clv": -0.02094,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 2.46
+  "close_odds": 2.553
  },
  {
   "key": "02ace7616ffddd2ba9e6334067f28600|1X2|A|",
@@ -100671,13 +100671,13 @@
   "stake_kelly": 1.82,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.2109,
-  "clv": -0.07202,
+  "close_p": 0.18718,
+  "clv": -0.17642,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 4.741
+  "close_odds": 5.343
  },
  {
   "key": "c1eac13401d6f10ac009eff853faf412|1X2|D|",
@@ -100703,13 +100703,13 @@
   "stake_kelly": 2.24,
   "tier": 2,
   "confirmed": null,
-  "close_p": 0.29818,
-  "clv": -0.00109,
+  "close_p": 0.29682,
+  "clv": -0.00567,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 3.354
+  "close_odds": 3.369
  },
  {
   "key": "f39ad3b2d7ee539f8c661ce41b931a29|TOT|O|3.5",
@@ -102232,13 +102232,13 @@
   "stake_kelly": 6.72,
   "tier": 2,
   "confirmed": null,
-  "close_p": 0.45479,
-  "clv": 0.02328,
+  "close_p": 0.45656,
+  "clv": 0.02726,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": false,
-  "close_odds": 2.199
+  "close_odds": 2.19
  },
  {
   "key": "289f751f39fdc169b7f561f73c13c116|1X2|A|",
@@ -102481,13 +102481,13 @@
   "stake_kelly": 6.72,
   "tier": 2,
   "confirmed": null,
-  "close_p": 0.45479,
-  "clv": 0.02328,
+  "close_p": 0.45656,
+  "clv": 0.02726,
   "result": null,
   "pnl": null,
   "score": null,
   "strategy": "v2",
-  "close_odds": 2.199
+  "close_odds": 2.19
  },
  {
   "key": "bab6fbb8177710d49f5fc7187ebc1dea|1X2|A|",
@@ -103132,13 +103132,13 @@
   "stake_kelly": 6.26,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.52666,
-  "clv": 0.01119,
+  "close_p": 0.55184,
+  "clv": 0.05954,
   "result": null,
   "pnl": null,
   "score": null,
   "strategy": "v2",
-  "close_odds": 1.899
+  "close_odds": 1.812
  },
  {
   "key": "963131def7259a44820e61116b525312|1X2|A||v2",
@@ -103164,13 +103164,13 @@
   "stake_kelly": 2.6,
   "tier": 2,
   "confirmed": true,
-  "close_p": 0.34585,
-  "clv": 0.02025,
+  "close_p": 0.39141,
+  "clv": 0.15465,
   "result": null,
   "pnl": null,
   "score": null,
   "strategy": "v2",
-  "close_odds": 2.891
+  "close_odds": 2.555
  },
  {
   "key": "b857ec611e5bcede079ed808e01ddc22|1X2|H||qc",
@@ -103196,13 +103196,13 @@
   "stake_kelly": 6.26,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.52666,
-  "clv": 0.01119,
+  "close_p": 0.55184,
+  "clv": 0.05954,
   "result": null,
   "pnl": null,
   "score": null,
   "strategy": "qc",
-  "close_odds": 1.899,
+  "close_odds": 1.812,
   "alerted": true
  },
  {
@@ -103332,13 +103332,13 @@
   "stake_kelly": 6.26,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.52666,
-  "clv": 0.01119,
+  "close_p": 0.55184,
+  "clv": 0.05954,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": false,
-  "close_odds": 1.899
+  "close_odds": 1.812
  },
  {
   "key": "66284619d2539becc21eabc92bcfdc67|1X2|D|",
@@ -104387,5 +104387,69 @@
    "now": "won",
    "ts": "2026-12-19T13:11:02Z"
   }
+ },
+ {
+  "key": "b857ec611e5bcede079ed808e01ddc22|TOT|U|2.5|v2",
+  "placed_ts": "2026-12-19T13:21:50Z",
+  "status": "open",
+  "event_id": "b857ec611e5bcede079ed808e01ddc22",
+  "league": "I1",
+  "commence": "2026-12-19T14:00:00Z",
+  "home": "Sassuolo",
+  "away": "Parma",
+  "market": "TOT",
+  "sel": "U",
+  "point": 2.5,
+  "label": "Moins de 2,5",
+  "book": "unibet_se",
+  "book_name": "Unibet SE",
+  "odds": 2.04,
+  "fair_odds": 2.0,
+  "p": 0.5,
+  "edge": 0.02,
+  "edge_bfx": null,
+  "kelly": 0.00481,
+  "stake_kelly": 4.81,
+  "tier": 1,
+  "confirmed": null,
+  "close_p": 0.5,
+  "clv": 0.02,
+  "result": null,
+  "pnl": null,
+  "score": null,
+  "strategy": "v2",
+  "close_odds": 2.0
+ },
+ {
+  "key": "b857ec611e5bcede079ed808e01ddc22|TOT|U|2.5",
+  "placed_ts": "2026-12-19T13:21:50Z",
+  "status": "open",
+  "event_id": "b857ec611e5bcede079ed808e01ddc22",
+  "league": "I1",
+  "commence": "2026-12-19T14:00:00Z",
+  "home": "Sassuolo",
+  "away": "Parma",
+  "market": "TOT",
+  "sel": "U",
+  "point": 2.5,
+  "label": "Moins de 2,5",
+  "book": "unibet_se",
+  "book_name": "Unibet SE",
+  "odds": 2.04,
+  "fair_odds": 2.0,
+  "p": 0.5,
+  "edge": 0.02,
+  "edge_bfx": null,
+  "kelly": 0.00481,
+  "stake_kelly": 4.81,
+  "tier": 1,
+  "confirmed": null,
+  "close_p": 0.5,
+  "clv": 0.02,
+  "result": null,
+  "pnl": null,
+  "score": null,
+  "primary": true,
+  "close_odds": 2.0
  }
 ]

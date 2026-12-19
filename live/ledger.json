@@ -102418,13 +102418,13 @@
   "stake_kelly": 3.59,
   "tier": 1,
   "confirmed": false,
-  "close_p": 0.40666,
-  "clv": -0.07282,
+  "close_p": 0.41726,
+  "clv": -0.04866,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 2.459
+  "close_odds": 2.397
  },
  {
   "key": "4e063d889e9d5d8bc623315204500961|1X2|H|",
@@ -103777,7 +103777,7 @@
  {
   "key": "76c434b093cf6163bba4f0ae684cf239|1X2|H||v2",
   "placed_ts": "2026-12-19T06:45:59Z",
-  "status": "open",
+  "status": "settled",
   "event_id": "76c434b093cf6163bba4f0ae684cf239",
   "league": "G1",
   "commence": "2026-12-19T18:00:00Z",
@@ -103800,18 +103800,14 @@
   "confirmed": null,
   "close_p": 0.49261,
   "clv": 0.08374,
-  "result": null,
-  "pnl": null,
-  "score": "1-1",
+  "result": "won",
+  "pnl": 1.2,
+  "score": "2-1",
   "strategy": "v2",
   "close_odds": 2.03,
   "close_final": true,
   "close_lead_min": 31.4,
-  "live": {
-   "score": "1-1",
-   "now": "lost",
-   "ts": "2026-12-19T19:48:30Z"
-  }
+  "settled_ts": "2026-12-19T19:59:20Z"
  },
  {
   "key": "031ed5df797e224f00ff459e454c7013|TOT|O|3|qc",
@@ -104059,7 +104055,7 @@
  {
   "key": "76c434b093cf6163bba4f0ae684cf239|1X2|H|",
   "placed_ts": "2026-12-19T06:45:59Z",
-  "status": "open",
+  "status": "settled",
   "event_id": "76c434b093cf6163bba4f0ae684cf239",
   "league": "G1",
   "commence": "2026-12-19T18:00:00Z",
@@ -104082,18 +104078,14 @@
   "confirmed": null,
   "close_p": 0.49261,
   "clv": 0.08374,
-  "result": null,
-  "pnl": null,
-  "score": "1-1",
+  "result": "won",
+  "pnl": 1.2,
+  "score": "2-1",
   "primary": true,
   "close_odds": 2.03,
   "close_final": true,
   "close_lead_min": 31.4,
-  "live": {
-   "score": "1-1",
-   "now": "lost",
-   "ts": "2026-12-19T19:48:30Z"
-  }
+  "settled_ts": "2026-12-19T19:59:20Z"
  },
  {
   "key": "c12d606772a0fb6a8391f1fb99b89f91|TOT|U|4.5|v2",
@@ -104983,13 +104975,13 @@
   "stake_kelly": 7.57,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.33126,
-  "clv": 0.01034,
+  "close_p": 0.31248,
+  "clv": -0.04694,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": false,
-  "close_odds": 3.019
+  "close_odds": 3.2
  },
  {
   "key": "4803af2228ffc2b4511612e2caea5f11|1X2|A|",
@@ -105555,5 +105547,37 @@
    "now": "lost",
    "ts": "2026-12-19T19:48:30Z"
   }
+ },
+ {
+  "key": "17eac1300540c6ee370a04dc0f45d6e0|1X2|D|",
+  "placed_ts": "2026-12-19T19:59:17Z",
+  "status": "open",
+  "event_id": "17eac1300540c6ee370a04dc0f45d6e0",
+  "league": "N1",
+  "commence": "2026-12-19T20:05:00Z",
+  "home": "FC Utrecht",
+  "away": "Heerenveen",
+  "market": "1X2",
+  "sel": "D",
+  "point": null,
+  "label": "Nul",
+  "book": "onexbet",
+  "book_name": "1xBet",
+  "odds": 3.76,
+  "fair_odds": 3.7,
+  "p": 0.2703,
+  "edge": 0.0162,
+  "edge_bfx": 0.0111,
+  "kelly": 0.00147,
+  "stake_kelly": 1.47,
+  "tier": 1,
+  "confirmed": true,
+  "close_p": 0.27027,
+  "clv": 0.0162,
+  "result": null,
+  "pnl": null,
+  "score": null,
+  "primary": false,
+  "close_odds": 3.7
  }
 ]

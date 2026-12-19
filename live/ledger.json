@@ -99142,7 +99142,7 @@
  {
   "key": "f0f30a5f5ac0b01b1d2fdea1c2ab38b7|1X2|A|",
   "placed_ts": "2026-12-17T02:05:30Z",
-  "status": "open",
+  "status": "settled",
   "event_id": "f0f30a5f5ac0b01b1d2fdea1c2ab38b7",
   "league": "N1",
   "commence": "2026-12-19T17:45:00Z",
@@ -99165,18 +99165,14 @@
   "confirmed": null,
   "close_p": 0.4097,
   "clv": 0.12668,
-  "result": null,
-  "pnl": null,
-  "score": "1-1",
+  "result": "won",
+  "pnl": 1.75,
+  "score": "1-2",
   "primary": true,
   "close_odds": 2.441,
   "close_final": true,
   "close_lead_min": 5.6,
-  "live": {
-   "score": "1-1",
-   "now": "lost",
-   "ts": "2026-12-19T19:13:38Z"
-  }
+  "settled_ts": "2026-12-19T19:48:30Z"
  },
  {
   "key": "716a71781cfd2a2fe8c573ce066ec64a|1X2|A|",
@@ -99525,9 +99521,16 @@
   "clv": -0.06384,
   "result": null,
   "pnl": null,
-  "score": null,
+  "score": "0-0",
   "primary": true,
-  "close_odds": 2.126
+  "close_odds": 2.126,
+  "close_final": true,
+  "close_lead_min": 31.5,
+  "live": {
+   "score": "0-0",
+   "now": "lost",
+   "ts": "2026-12-19T19:48:30Z"
+  }
  },
  {
   "key": "b2f32707c4c710e7e6990083eb43f6c4|1X2|A|",
@@ -99600,7 +99603,7 @@
   "live": {
    "score": "0-2",
    "now": "won",
-   "ts": "2026-12-19T19:13:38Z"
+   "ts": "2026-12-19T19:48:30Z"
   }
  },
  {
@@ -99969,9 +99972,16 @@
   "clv": 0.10506,
   "result": null,
   "pnl": null,
-  "score": null,
+  "score": "0-0",
   "primary": false,
-  "close_odds": 3.982
+  "close_odds": 3.982,
+  "close_final": true,
+  "close_lead_min": 31.5,
+  "live": {
+   "score": "0-0",
+   "now": "lost",
+   "ts": "2026-12-19T19:48:30Z"
+  }
  },
  {
   "key": "d68263f80e37846c3f4acd72ba4ce01f|1X2|H|",
@@ -100174,9 +100184,16 @@
   "clv": 0.05799,
   "result": null,
   "pnl": null,
-  "score": null,
+  "score": "0-0",
   "primary": false,
-  "close_odds": 3.592
+  "close_odds": 3.592,
+  "close_final": true,
+  "close_lead_min": 31.5,
+  "live": {
+   "score": "0-0",
+   "now": "won",
+   "ts": "2026-12-19T19:48:30Z"
+  }
  },
  {
   "key": "66284619d2539becc21eabc92bcfdc67|TOT|U|2.5",
@@ -103655,7 +103672,7 @@
  {
   "key": "f0f30a5f5ac0b01b1d2fdea1c2ab38b7|1X2|A||v2",
   "placed_ts": "2026-12-19T05:49:10Z",
-  "status": "open",
+  "status": "settled",
   "event_id": "f0f30a5f5ac0b01b1d2fdea1c2ab38b7",
   "league": "N1",
   "commence": "2026-12-19T17:45:00Z",
@@ -103678,18 +103695,14 @@
   "confirmed": true,
   "close_p": 0.4097,
   "clv": 0.1062,
-  "result": null,
-  "pnl": null,
-  "score": "1-1",
+  "result": "won",
+  "pnl": 1.7,
+  "score": "1-2",
   "strategy": "v2",
   "close_odds": 2.441,
   "close_final": true,
   "close_lead_min": 5.6,
-  "live": {
-   "score": "1-1",
-   "now": "lost",
-   "ts": "2026-12-19T19:13:38Z"
-  }
+  "settled_ts": "2026-12-19T19:48:30Z"
  },
  {
   "key": "031ed5df797e224f00ff459e454c7013|TOT|O|3|v2",
@@ -103797,7 +103810,7 @@
   "live": {
    "score": "1-1",
    "now": "lost",
-   "ts": "2026-12-19T19:13:38Z"
+   "ts": "2026-12-19T19:48:30Z"
   }
  },
  {
@@ -104079,7 +104092,7 @@
   "live": {
    "score": "1-1",
    "now": "lost",
-   "ts": "2026-12-19T19:13:38Z"
+   "ts": "2026-12-19T19:48:30Z"
   }
  },
  {
@@ -105387,7 +105400,7 @@
   "live": {
    "score": "0-2",
    "now": "lost",
-   "ts": "2026-12-19T19:13:38Z"
+   "ts": "2026-12-19T19:48:30Z"
   }
  },
  {
@@ -105461,7 +105474,7 @@
   "live": {
    "score": "0-2",
    "now": "won",
-   "ts": "2026-12-19T19:13:38Z"
+   "ts": "2026-12-19T19:48:30Z"
   }
  },
  {
@@ -105492,9 +105505,16 @@
   "clv": 0.02084,
   "result": null,
   "pnl": null,
-  "score": null,
+  "score": "0-0",
   "strategy": "v2",
-  "close_odds": 2.126
+  "close_odds": 2.126,
+  "close_final": true,
+  "close_lead_min": 31.5,
+  "live": {
+   "score": "0-0",
+   "now": "lost",
+   "ts": "2026-12-19T19:48:30Z"
+  }
  },
  {
   "key": "609b2e14389497dc5d19d823b8afba64|1X2|H||qc",
@@ -105524,9 +105544,16 @@
   "clv": 0.02084,
   "result": null,
   "pnl": null,
-  "score": null,
+  "score": "0-0",
   "strategy": "qc",
   "close_odds": 2.126,
-  "alerted": true
+  "alerted": true,
+  "close_final": true,
+  "close_lead_min": 31.5,
+  "live": {
+   "score": "0-0",
+   "now": "lost",
+   "ts": "2026-12-19T19:48:30Z"
+  }
  }
 ]

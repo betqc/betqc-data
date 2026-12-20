@@ -99423,7 +99423,7 @@
   "live": {
    "score": "1-0",
    "now": "lost",
-   "ts": "2026-12-20T04:14:43Z"
+   "ts": "2026-12-20T04:26:09Z"
   }
  },
  {
@@ -106087,5 +106087,37 @@
   "strategy": "qc",
   "close_odds": 1.86,
   "alerted": true
+ },
+ {
+  "key": "a4ffd16f2876f9a4652014db1ab35f54|1X2|H||v2",
+  "placed_ts": "2026-12-20T04:25:25Z",
+  "status": "open",
+  "event_id": "a4ffd16f2876f9a4652014db1ab35f54",
+  "league": "I2",
+  "commence": "2026-12-20T16:15:00Z",
+  "home": "Palermo",
+  "away": "Virtus Entella",
+  "market": "1X2",
+  "sel": "H",
+  "point": null,
+  "label": "Palermo",
+  "book": "unibet_se",
+  "book_name": "Unibet SE",
+  "odds": 1.47,
+  "fair_odds": 1.447,
+  "p": 0.6912,
+  "edge": 0.0161,
+  "edge_bfx": null,
+  "kelly": 0.00854,
+  "stake_kelly": 8.54,
+  "tier": 2,
+  "confirmed": null,
+  "close_p": 0.69119,
+  "clv": 0.01605,
+  "result": null,
+  "pnl": null,
+  "score": null,
+  "strategy": "v2",
+  "close_odds": 1.447
  }
 ]

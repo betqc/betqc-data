@@ -99423,7 +99423,7 @@
   "live": {
    "score": "1-0",
    "now": "lost",
-   "ts": "2026-12-20T01:29:13Z"
+   "ts": "2026-12-20T01:39:42Z"
   }
  },
  {
@@ -105766,5 +105766,37 @@
   "score": null,
   "primary": false,
   "close_odds": 3.194
+ },
+ {
+  "key": "9900b61fc793825ddc8148f9efeb34ea|1X2|H||v2",
+  "placed_ts": "2026-12-20T01:39:40Z",
+  "status": "open",
+  "event_id": "9900b61fc793825ddc8148f9efeb34ea",
+  "league": "N1",
+  "commence": "2026-12-20T13:30:00Z",
+  "home": "Feyenoord",
+  "away": "FC Twente Enschede",
+  "market": "1X2",
+  "sel": "H",
+  "point": null,
+  "label": "Feyenoord",
+  "book": "unibet_nl",
+  "book_name": "Unibet NL",
+  "odds": 2.15,
+  "fair_odds": 2.094,
+  "p": 0.4775,
+  "edge": 0.0267,
+  "edge_bfx": 0.013,
+  "kelly": 0.00581,
+  "stake_kelly": 5.81,
+  "tier": 1,
+  "confirmed": true,
+  "close_p": 0.47755,
+  "clv": 0.02673,
+  "result": null,
+  "pnl": null,
+  "score": null,
+  "strategy": "v2",
+  "close_odds": 2.094
  }
 ]

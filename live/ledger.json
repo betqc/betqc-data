@@ -99707,7 +99707,7 @@
   "live": {
    "score": "1-0",
    "now": "lost",
-   "ts": "2026-12-20T15:45:42Z"
+   "ts": "2026-12-20T15:56:27Z"
   }
  },
  {
@@ -101839,7 +101839,7 @@
  {
   "key": "3696f180e157affafd42bcf81e2e1f5f|1X2|D|",
   "placed_ts": "2026-12-18T14:23:09Z",
-  "status": "open",
+  "status": "settled",
   "event_id": "3696f180e157affafd42bcf81e2e1f5f",
   "league": "I1",
   "commence": "2026-12-20T14:00:00Z",
@@ -101862,18 +101862,14 @@
   "confirmed": true,
   "close_p": 0.29414,
   "clv": 0.06477,
-  "result": null,
-  "pnl": null,
+  "result": "lost",
+  "pnl": -1.0,
   "score": "1-2",
   "primary": true,
   "close_odds": 3.4,
   "close_final": true,
   "close_lead_min": 30.1,
-  "live": {
-   "score": "1-2",
-   "now": "lost",
-   "ts": "2026-12-20T15:45:42Z"
-  }
+  "settled_ts": "2026-12-20T15:56:27Z"
  },
  {
   "key": "e00b62b544ba4129ded230c9b0070d16|1X2|H|",
@@ -101911,7 +101907,7 @@
   "live": {
    "score": "1-0",
    "now": "won",
-   "ts": "2026-12-20T15:45:42Z"
+   "ts": "2026-12-20T15:56:27Z"
   }
  },
  {
@@ -102160,7 +102156,7 @@
   "live": {
    "score": "0-0",
    "now": "lost",
-   "ts": "2026-12-20T15:22:25Z"
+   "ts": "2026-12-20T15:56:27Z"
   }
  },
  {
@@ -102886,13 +102882,13 @@
   "stake_kelly": 1.14,
   "tier": 1,
   "confirmed": null,
-  "close_p": 0.11939,
-  "clv": -0.04491,
+  "close_p": 0.13333,
+  "clv": 0.06664,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 8.376
+  "close_odds": 7.5
  },
  {
   "key": "99bda48fd8bed04e7157ac15a1b50a9a|1X2|A|",
@@ -102994,7 +102990,7 @@
   "live": {
    "score": "0-0",
    "now": "won",
-   "ts": "2026-12-20T15:22:25Z"
+   "ts": "2026-12-20T15:56:27Z"
   }
  },
  {
@@ -103021,18 +103017,18 @@
   "stake_kelly": 1.55,
   "tier": 1,
   "confirmed": false,
-  "close_p": 0.23216,
-  "clv": -0.04813,
+  "close_p": 0.21228,
+  "clv": -0.12964,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 4.307
+  "close_odds": 4.711
  },
  {
   "key": "e659a79df5633ddadf312a6330fbc67b|1X2|H|",
   "placed_ts": "2026-12-19T02:30:00Z",
-  "status": "open",
+  "status": "settled",
   "event_id": "e659a79df5633ddadf312a6330fbc67b",
   "league": "E0",
   "commence": "2026-12-20T14:00:00Z",
@@ -103055,18 +103051,14 @@
   "confirmed": true,
   "close_p": 0.76663,
   "clv": 0.03495,
-  "result": null,
-  "pnl": null,
+  "result": "won",
+  "pnl": 0.35,
   "score": "4-0",
   "primary": true,
   "close_odds": 1.304,
   "close_final": true,
   "close_lead_min": 30.1,
-  "live": {
-   "score": "4-0",
-   "now": "won",
-   "ts": "2026-12-20T15:45:42Z"
-  }
+  "settled_ts": "2026-12-20T15:56:27Z"
  },
  {
   "key": "66284619d2539becc21eabc92bcfdc67|TOT|U|2.5|v2",
@@ -105281,7 +105273,7 @@
   "live": {
    "score": "0-0",
    "now": "lost",
-   "ts": "2026-12-20T15:22:25Z"
+   "ts": "2026-12-20T15:56:27Z"
   }
  },
  {
@@ -105320,7 +105312,7 @@
   "live": {
    "score": "0-0",
    "now": "lost",
-   "ts": "2026-12-20T15:22:25Z"
+   "ts": "2026-12-20T15:56:27Z"
   }
  },
  {
@@ -105396,7 +105388,7 @@
  {
   "key": "3696f180e157affafd42bcf81e2e1f5f|TOT|U|2.5",
   "placed_ts": "2026-12-19T14:31:41Z",
-  "status": "open",
+  "status": "settled",
   "event_id": "3696f180e157affafd42bcf81e2e1f5f",
   "league": "I1",
   "commence": "2026-12-20T14:00:00Z",
@@ -105419,18 +105411,14 @@
   "confirmed": null,
   "close_p": 0.5,
   "clv": 0.02,
-  "result": null,
-  "pnl": null,
+  "result": "lost",
+  "pnl": -1.0,
   "score": "1-2",
   "primary": true,
   "close_odds": 2.0,
   "close_final": true,
   "close_lead_min": 30.1,
-  "live": {
-   "score": "1-2",
-   "now": "lost",
-   "ts": "2026-12-20T15:45:42Z"
-  }
+  "settled_ts": "2026-12-20T15:56:27Z"
  },
  {
   "key": "3e1b08cd98612c721defb58a375b1920|1X2|D|",
@@ -105777,15 +105765,15 @@
   "clv": 0.10155,
   "result": null,
   "pnl": null,
-  "score": "1-2",
+  "score": "2-2",
   "primary": true,
   "close_odds": 3.223,
   "close_final": true,
   "close_lead_min": 30.1,
   "live": {
-   "score": "1-2",
-   "now": "lost",
-   "ts": "2026-12-20T15:45:42Z"
+   "score": "2-2",
+   "now": "won",
+   "ts": "2026-12-20T15:56:27Z"
   }
  },
  {
@@ -105927,7 +105915,7 @@
  {
   "key": "3696f180e157affafd42bcf81e2e1f5f|TOT|U|2.5|v2",
   "placed_ts": "2026-12-20T02:01:22Z",
-  "status": "open",
+  "status": "settled",
   "event_id": "3696f180e157affafd42bcf81e2e1f5f",
   "league": "I1",
   "commence": "2026-12-20T14:00:00Z",
@@ -105950,18 +105938,14 @@
   "confirmed": null,
   "close_p": 0.5,
   "clv": 0.02,
-  "result": null,
-  "pnl": null,
+  "result": "lost",
+  "pnl": -1.0,
   "score": "1-2",
   "strategy": "v2",
   "close_odds": 2.0,
   "close_final": true,
   "close_lead_min": 30.1,
-  "live": {
-   "score": "1-2",
-   "now": "lost",
-   "ts": "2026-12-20T15:45:42Z"
-  }
+  "settled_ts": "2026-12-20T15:56:27Z"
  },
  {
   "key": "f899fb2ee707e3a74b06585d50c49aab|1X2|A||v2",
@@ -106069,7 +106053,7 @@
   "live": {
    "score": "0-0",
    "now": "won",
-   "ts": "2026-12-20T15:22:25Z"
+   "ts": "2026-12-20T15:56:27Z"
   }
  },
  {
@@ -106210,7 +106194,7 @@
   "live": {
    "score": "0-0",
    "now": "won",
-   "ts": "2026-12-20T15:22:25Z"
+   "ts": "2026-12-20T15:56:27Z"
   }
  },
  {
@@ -106250,7 +106234,7 @@
   "live": {
    "score": "0-0",
    "now": "won",
-   "ts": "2026-12-20T15:22:25Z"
+   "ts": "2026-12-20T15:56:27Z"
   }
  },
  {
@@ -106313,15 +106297,15 @@
   "clv": 0.02493,
   "result": null,
   "pnl": null,
-  "score": "1-2",
+  "score": "2-2",
   "strategy": "v2",
   "close_odds": 1.834,
   "close_final": true,
   "close_lead_min": 30.1,
   "live": {
-   "score": "1-2",
+   "score": "2-2",
    "now": "lost",
-   "ts": "2026-12-20T15:45:42Z"
+   "ts": "2026-12-20T15:56:27Z"
   }
  },
  {
@@ -106352,16 +106336,16 @@
   "clv": 0.02493,
   "result": null,
   "pnl": null,
-  "score": "1-2",
+  "score": "2-2",
   "strategy": "qc",
   "close_odds": 1.834,
   "alerted": true,
   "close_final": true,
   "close_lead_min": 30.1,
   "live": {
-   "score": "1-2",
+   "score": "2-2",
    "now": "lost",
-   "ts": "2026-12-20T15:45:42Z"
+   "ts": "2026-12-20T15:56:27Z"
   }
  },
  {
@@ -106424,15 +106408,15 @@
   "clv": 0.02493,
   "result": null,
   "pnl": null,
-  "score": "1-2",
+  "score": "2-2",
   "primary": true,
   "close_odds": 1.834,
   "close_final": true,
   "close_lead_min": 30.1,
   "live": {
-   "score": "1-2",
+   "score": "2-2",
    "now": "lost",
-   "ts": "2026-12-20T15:45:42Z"
+   "ts": "2026-12-20T15:56:27Z"
   }
  },
  {
@@ -106471,7 +106455,7 @@
   "live": {
    "score": "2-1",
    "now": "lost",
-   "ts": "2026-12-20T15:45:42Z"
+   "ts": "2026-12-20T15:56:27Z"
   }
  },
  {
@@ -106510,7 +106494,7 @@
   "live": {
    "score": "0-0",
    "now": "lost",
-   "ts": "2026-12-20T15:45:42Z"
+   "ts": "2026-12-20T15:56:27Z"
   }
  },
  {
@@ -106861,7 +106845,7 @@
   "live": {
    "score": "2-1",
    "now": "lost",
-   "ts": "2026-12-20T15:45:42Z"
+   "ts": "2026-12-20T15:56:27Z"
   }
  },
  {
@@ -107017,7 +107001,7 @@
   "live": {
    "score": "0-0",
    "now": "lost",
-   "ts": "2026-12-20T15:22:25Z"
+   "ts": "2026-12-20T15:56:27Z"
   }
  },
  {
@@ -107057,7 +107041,7 @@
   "live": {
    "score": "0-0",
    "now": "lost",
-   "ts": "2026-12-20T15:22:25Z"
+   "ts": "2026-12-20T15:56:27Z"
   }
  },
  {
@@ -107160,7 +107144,7 @@
   "live": {
    "score": "0-0",
    "now": "lost",
-   "ts": "2026-12-20T15:45:42Z"
+   "ts": "2026-12-20T15:56:27Z"
   }
  },
  {
@@ -107327,7 +107311,7 @@
   "live": {
    "score": "0-0",
    "now": "lost",
-   "ts": "2026-12-20T15:45:42Z"
+   "ts": "2026-12-20T15:56:27Z"
   }
  },
  {
@@ -107428,5 +107412,69 @@
   "close_odds": 4.836,
   "close_final": true,
   "close_lead_min": 22.7
+ },
+ {
+  "key": "2e239394231e332cde58e71075761dab|1X2|A||v2",
+  "placed_ts": "2026-12-20T15:56:24Z",
+  "status": "open",
+  "event_id": "2e239394231e332cde58e71075761dab",
+  "league": "D1",
+  "commence": "2026-12-20T16:30:00Z",
+  "home": "Union Berlin",
+  "away": "TSG Hoffenheim",
+  "market": "1X2",
+  "sel": "A",
+  "point": null,
+  "label": "TSG Hoffenheim",
+  "book": "unibet_se",
+  "book_name": "Unibet SE",
+  "odds": 1.81,
+  "fair_odds": 1.758,
+  "p": 0.5689,
+  "edge": 0.0298,
+  "edge_bfx": 0.025,
+  "kelly": 0.0092,
+  "stake_kelly": 9.2,
+  "tier": 1,
+  "confirmed": true,
+  "close_p": 0.56895,
+  "clv": 0.0298,
+  "result": null,
+  "pnl": null,
+  "score": null,
+  "strategy": "v2",
+  "close_odds": 1.758
+ },
+ {
+  "key": "2e239394231e332cde58e71075761dab|1X2|A|",
+  "placed_ts": "2026-12-20T15:56:24Z",
+  "status": "open",
+  "event_id": "2e239394231e332cde58e71075761dab",
+  "league": "D1",
+  "commence": "2026-12-20T16:30:00Z",
+  "home": "Union Berlin",
+  "away": "TSG Hoffenheim",
+  "market": "1X2",
+  "sel": "A",
+  "point": null,
+  "label": "TSG Hoffenheim",
+  "book": "unibet_se",
+  "book_name": "Unibet SE",
+  "odds": 1.81,
+  "fair_odds": 1.758,
+  "p": 0.5689,
+  "edge": 0.0298,
+  "edge_bfx": 0.025,
+  "kelly": 0.0092,
+  "stake_kelly": 9.2,
+  "tier": 1,
+  "confirmed": true,
+  "close_p": 0.56895,
+  "clv": 0.0298,
+  "result": null,
+  "pnl": null,
+  "score": null,
+  "primary": false,
+  "close_odds": 1.758
  }
 ]

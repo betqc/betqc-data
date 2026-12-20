@@ -99423,7 +99423,7 @@
   "live": {
    "score": "1-0",
    "now": "lost",
-   "ts": "2026-12-20T11:48:53Z"
+   "ts": "2026-12-20T11:50:18Z"
   }
  },
  {
@@ -99727,13 +99727,13 @@
   "stake_kelly": 4.78,
   "tier": 2,
   "confirmed": null,
-  "close_p": 0.32206,
-  "clv": 0.0467,
+  "close_p": 0.31203,
+  "clv": 0.01411,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 3.105
+  "close_odds": 3.205
  },
  {
   "key": "4637f4f5a05e4894dfe3abf3f9fdfdff|1X2|A|",
@@ -99829,13 +99829,13 @@
   "stake_kelly": 5.36,
   "tier": 2,
   "confirmed": null,
-  "close_p": 0.43185,
-  "clv": 0.03644,
+  "close_p": 0.43631,
+  "clv": 0.04714,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 2.316
+  "close_odds": 2.292
  },
  {
   "key": "91ca811407fc5b82208b43efda901a3d|1X2|A|",
@@ -100100,13 +100100,13 @@
   "stake_kelly": 3.44,
   "tier": 3,
   "confirmed": null,
-  "close_p": 0.38006,
-  "clv": 0.00717,
+  "close_p": 0.37727,
+  "clv": -0.00024,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 2.631
+  "close_odds": 2.651
  },
  {
   "key": "08766679f4ad8f95c34742dba38da9df|1X2|H|",
@@ -100856,13 +100856,13 @@
   "stake_kelly": 4.21,
   "tier": 2,
   "confirmed": null,
-  "close_p": 0.47717,
-  "clv": 0.01159,
+  "close_p": 0.46903,
+  "clv": -0.00565,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 2.096
+  "close_odds": 2.132
  },
  {
   "key": "bc3e193ba924a678657051f4d6dbf258|TOT|U|2.5",
@@ -106465,5 +106465,37 @@
    "now": "won",
    "ts": "2026-12-20T11:37:11Z"
   }
+ },
+ {
+  "key": "9b7216840bd754a6b32ad6d557bca8ea|1X2|H||v2",
+  "placed_ts": "2026-12-20T11:50:16Z",
+  "status": "open",
+  "event_id": "9b7216840bd754a6b32ad6d557bca8ea",
+  "league": "D2",
+  "commence": "2026-12-20T12:30:00Z",
+  "home": "SV Darmstadt 98",
+  "away": "Greuther Fürth",
+  "market": "1X2",
+  "sel": "H",
+  "point": null,
+  "label": "SV Darmstadt 98",
+  "book": "unibet_se",
+  "book_name": "Unibet SE",
+  "odds": 2.33,
+  "fair_odds": 2.292,
+  "p": 0.4363,
+  "edge": 0.0166,
+  "edge_bfx": 0.0229,
+  "kelly": 0.00312,
+  "stake_kelly": 3.12,
+  "tier": 2,
+  "confirmed": true,
+  "close_p": 0.43631,
+  "clv": 0.0166,
+  "result": null,
+  "pnl": null,
+  "score": null,
+  "strategy": "v2",
+  "close_odds": 2.292
  }
 ]

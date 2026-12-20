@@ -99423,7 +99423,7 @@
   "live": {
    "score": "0-0",
    "now": "lost",
-   "ts": "2026-12-20T12:45:01Z"
+   "ts": "2026-12-20T12:56:33Z"
   }
  },
  {
@@ -99910,13 +99910,13 @@
   "stake_kelly": 2.52,
   "tier": 1,
   "confirmed": null,
-  "close_p": 0.27718,
-  "clv": 0.08102,
+  "close_p": 0.27458,
+  "clv": 0.07085,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 3.608
+  "close_odds": 3.642
  },
  {
   "key": "026080c40e97796947786400a5843ec9|1X2|A|",
@@ -100082,13 +100082,13 @@
   "stake_kelly": 3.41,
   "tier": 1,
   "confirmed": null,
-  "close_p": 0.35469,
-  "clv": -0.00686,
+  "close_p": 0.36685,
+  "clv": 0.02718,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 2.819
+  "close_odds": 2.726
  },
  {
   "key": "345331092fb0da864dc39ed80db6d7b6|1X2|H|",
@@ -100262,15 +100262,15 @@
   "clv": -0.02953,
   "result": null,
   "pnl": null,
-  "score": "1-0",
+  "score": "3-0",
   "primary": true,
   "close_odds": 1.556,
   "close_final": true,
   "close_lead_min": 0.7,
   "live": {
-   "score": "1-0",
+   "score": "3-0",
    "now": "won",
-   "ts": "2026-12-20T12:22:38Z"
+   "ts": "2026-12-20T12:56:33Z"
   }
  },
  {
@@ -101987,13 +101987,13 @@
   "stake_kelly": 3.52,
   "tier": 1,
   "confirmed": null,
-  "close_p": 0.46102,
-  "clv": 0.05112,
+  "close_p": 0.47018,
+  "clv": 0.07201,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 2.169
+  "close_odds": 2.127
  },
  {
   "key": "a62f407f6e1208dcff81d624346911e9|1X2|H|",
@@ -105755,15 +105755,15 @@
   "clv": 0.10145,
   "result": null,
   "pnl": null,
-  "score": "1-0",
+  "score": "3-0",
   "primary": false,
   "close_odds": 6.128,
   "close_final": true,
   "close_lead_min": 0.7,
   "live": {
-   "score": "1-0",
+   "score": "3-0",
    "now": "lost",
-   "ts": "2026-12-20T12:22:38Z"
+   "ts": "2026-12-20T12:56:33Z"
   }
  },
  {
@@ -105854,13 +105854,13 @@
   "stake_kelly": 5.81,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.46102,
-  "clv": -0.00881,
+  "close_p": 0.47018,
+  "clv": 0.01089,
   "result": null,
   "pnl": null,
   "score": null,
   "strategy": "v2",
-  "close_odds": 2.169
+  "close_odds": 2.127
  },
  {
   "key": "3696f180e157affafd42bcf81e2e1f5f|TOT|U|2.5|v2",
@@ -105918,13 +105918,13 @@
   "stake_kelly": 3.66,
   "tier": 1,
   "confirmed": null,
-  "close_p": 0.39462,
-  "clv": 0.00629,
+  "close_p": 0.39113,
+  "clv": -0.00262,
   "result": null,
   "pnl": null,
   "score": null,
   "strategy": "v2",
-  "close_odds": 2.534
+  "close_odds": 2.557
  },
  {
   "key": "f899fb2ee707e3a74b06585d50c49aab|1X2|A|",
@@ -105950,13 +105950,13 @@
   "stake_kelly": 3.66,
   "tier": 1,
   "confirmed": null,
-  "close_p": 0.39462,
-  "clv": 0.00629,
+  "close_p": 0.39113,
+  "clv": -0.00262,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": false,
-  "close_odds": 2.534
+  "close_odds": 2.557
  },
  {
   "key": "26db0f34cd9185b4ee432fa46b96cbcb|1X2|D|",
@@ -106018,15 +106018,15 @@
   "clv": 0.02886,
   "result": null,
   "pnl": null,
-  "score": "1-0",
+  "score": "3-0",
   "primary": false,
   "close_odds": 5.151,
   "close_final": true,
   "close_lead_min": 0.7,
   "live": {
-   "score": "1-0",
+   "score": "3-0",
    "now": "lost",
-   "ts": "2026-12-20T12:22:38Z"
+   "ts": "2026-12-20T12:56:33Z"
   }
  },
  {
@@ -106528,5 +106528,102 @@
    "now": "lost",
    "ts": "2026-12-20T12:33:12Z"
   }
+ },
+ {
+  "key": "cfdbc40962627b9044756e16a0cc7bb0|1X2|H||v2",
+  "placed_ts": "2026-12-20T12:55:46Z",
+  "status": "open",
+  "event_id": "cfdbc40962627b9044756e16a0cc7bb0",
+  "league": "T1",
+  "commence": "2026-12-20T13:00:00Z",
+  "home": "Samsunspor",
+  "away": "Gazişehir Gaziantep",
+  "market": "1X2",
+  "sel": "H",
+  "point": null,
+  "label": "Samsunspor",
+  "book": "miseojeu",
+  "book_name": "Mise-o-jeu",
+  "odds": 1.95,
+  "fair_odds": 1.887,
+  "p": 0.5299,
+  "edge": 0.0334,
+  "edge_bfx": 0.0054,
+  "kelly": 0.00878,
+  "stake_kelly": 8.78,
+  "tier": 1,
+  "confirmed": true,
+  "close_p": 0.52994,
+  "clv": 0.03338,
+  "result": null,
+  "pnl": null,
+  "score": null,
+  "strategy": "v2",
+  "close_odds": 1.887
+ },
+ {
+  "key": "cfdbc40962627b9044756e16a0cc7bb0|1X2|H||qc",
+  "placed_ts": "2026-12-20T12:55:46Z",
+  "status": "open",
+  "event_id": "cfdbc40962627b9044756e16a0cc7bb0",
+  "league": "T1",
+  "commence": "2026-12-20T13:00:00Z",
+  "home": "Samsunspor",
+  "away": "Gazişehir Gaziantep",
+  "market": "1X2",
+  "sel": "H",
+  "point": null,
+  "label": "Samsunspor",
+  "book": "miseojeu",
+  "book_name": "Mise-o-jeu",
+  "odds": 1.95,
+  "fair_odds": 1.887,
+  "p": 0.5299,
+  "edge": 0.0334,
+  "edge_bfx": 0.0054,
+  "kelly": 0.00878,
+  "stake_kelly": 8.78,
+  "tier": 1,
+  "confirmed": true,
+  "close_p": 0.52994,
+  "clv": 0.03338,
+  "result": null,
+  "pnl": null,
+  "score": null,
+  "strategy": "qc",
+  "close_odds": 1.887,
+  "alerted": true
+ },
+ {
+  "key": "cfdbc40962627b9044756e16a0cc7bb0|1X2|H|",
+  "placed_ts": "2026-12-20T12:55:46Z",
+  "status": "open",
+  "event_id": "cfdbc40962627b9044756e16a0cc7bb0",
+  "league": "T1",
+  "commence": "2026-12-20T13:00:00Z",
+  "home": "Samsunspor",
+  "away": "Gazişehir Gaziantep",
+  "market": "1X2",
+  "sel": "H",
+  "point": null,
+  "label": "Samsunspor",
+  "book": "miseojeu",
+  "book_name": "Mise-o-jeu",
+  "odds": 1.95,
+  "fair_odds": 1.887,
+  "p": 0.5299,
+  "edge": 0.0334,
+  "edge_bfx": 0.0054,
+  "kelly": 0.00878,
+  "stake_kelly": 8.78,
+  "tier": 1,
+  "confirmed": true,
+  "close_p": 0.52994,
+  "clv": 0.03338,
+  "result": null,
+  "pnl": null,
+  "score": null,
+  "primary": true,
+  "close_odds": 1.887
  }
 ]

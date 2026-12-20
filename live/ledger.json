@@ -99423,7 +99423,7 @@
   "live": {
    "score": "1-0",
    "now": "lost",
-   "ts": "2026-12-20T11:15:09Z"
+   "ts": "2026-12-20T11:26:10Z"
   }
  },
  {
@@ -105086,13 +105086,13 @@
   "stake_kelly": 6.61,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.47197,
-  "clv": 0.09497,
+  "close_p": 0.46979,
+  "clv": 0.08991,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 2.119
+  "close_odds": 2.129
  },
  {
   "key": "65e8c64f8035f4e3ef4e934d7df3d5ca|1X2|H|",
@@ -105600,13 +105600,13 @@
   "stake_kelly": 6.61,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.47197,
-  "clv": 0.09497,
+  "close_p": 0.46979,
+  "clv": 0.08991,
   "result": null,
   "pnl": null,
   "score": null,
   "strategy": "v2",
-  "close_odds": 2.119
+  "close_odds": 2.129
  },
  {
   "key": "14c4687a6704cdfd2e1fbec6e1830d9d|1X2|H||qc",
@@ -105632,13 +105632,13 @@
   "stake_kelly": 6.61,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.47197,
-  "clv": 0.09497,
+  "close_p": 0.46979,
+  "clv": 0.08991,
   "result": null,
   "pnl": null,
   "score": null,
   "strategy": "qc",
-  "close_odds": 2.119,
+  "close_odds": 2.129,
   "alerted": true
  },
  {
@@ -106390,5 +106390,37 @@
   "strategy": "qc",
   "close_odds": 1.214,
   "alerted": true
+ },
+ {
+  "key": "14c4687a6704cdfd2e1fbec6e1830d9d|1X2|D|",
+  "placed_ts": "2026-12-20T11:26:05Z",
+  "status": "open",
+  "event_id": "14c4687a6704cdfd2e1fbec6e1830d9d",
+  "league": "I1",
+  "commence": "2026-12-20T11:30:00Z",
+  "home": "Fiorentina",
+  "away": "Bologna",
+  "market": "1X2",
+  "sel": "D",
+  "point": null,
+  "label": "Nul",
+  "book": "coolbet",
+  "book_name": "Coolbet",
+  "odds": 3.6,
+  "fair_odds": 3.494,
+  "p": 0.2862,
+  "edge": 0.0302,
+  "edge_bfx": 0.0086,
+  "kelly": 0.00291,
+  "stake_kelly": 2.91,
+  "tier": 1,
+  "confirmed": true,
+  "close_p": 0.28617,
+  "clv": 0.03023,
+  "result": null,
+  "pnl": null,
+  "score": null,
+  "primary": false,
+  "close_odds": 3.494
  }
 ]

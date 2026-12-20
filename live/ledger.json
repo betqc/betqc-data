@@ -99423,7 +99423,7 @@
   "live": {
    "score": "1-0",
    "now": "lost",
-   "ts": "2026-12-20T01:50:53Z"
+   "ts": "2026-12-20T02:01:24Z"
   }
  },
  {
@@ -105798,5 +105798,37 @@
   "score": null,
   "strategy": "v2",
   "close_odds": 2.094
+ },
+ {
+  "key": "3696f180e157affafd42bcf81e2e1f5f|TOT|U|2.5|v2",
+  "placed_ts": "2026-12-20T02:01:22Z",
+  "status": "open",
+  "event_id": "3696f180e157affafd42bcf81e2e1f5f",
+  "league": "I1",
+  "commence": "2026-12-20T14:00:00Z",
+  "home": "Venezia",
+  "away": "Monza",
+  "market": "TOT",
+  "sel": "U",
+  "point": 2.5,
+  "label": "Moins de 2,5",
+  "book": "leovegas_se",
+  "book_name": "LeoVegas SE",
+  "odds": 2.04,
+  "fair_odds": 2.0,
+  "p": 0.5,
+  "edge": 0.02,
+  "edge_bfx": null,
+  "kelly": 0.00481,
+  "stake_kelly": 4.81,
+  "tier": 1,
+  "confirmed": null,
+  "close_p": 0.5,
+  "clv": 0.02,
+  "result": null,
+  "pnl": null,
+  "score": null,
+  "strategy": "v2",
+  "close_odds": 2.0
  }
 ]

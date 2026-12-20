@@ -100819,9 +100819,16 @@
   "clv": 0.05052,
   "result": null,
   "pnl": null,
-  "score": null,
+  "score": "0-0",
   "primary": true,
-  "close_odds": 1.875
+  "close_odds": 1.875,
+  "close_final": true,
+  "close_lead_min": 6.2,
+  "live": {
+   "score": "0-0",
+   "now": "lost",
+   "ts": "2026-12-20T20:04:43Z"
+  }
  },
  {
   "key": "f39ad3b2d7ee539f8c661ce41b931a29|1X2|A|",
@@ -100851,9 +100858,16 @@
   "clv": 0.04094,
   "result": null,
   "pnl": null,
-  "score": null,
+  "score": "0-0",
   "primary": true,
-  "close_odds": 1.22
+  "close_odds": 1.22,
+  "close_final": true,
+  "close_lead_min": 6.2,
+  "live": {
+   "score": "0-0",
+   "now": "lost",
+   "ts": "2026-12-20T20:04:43Z"
+  }
  },
  {
   "key": "9b7216840bd754a6b32ad6d557bca8ea|TOT|U|2.5",
@@ -106366,13 +106380,13 @@
   "stake_kelly": 2.53,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.25243,
-  "clv": -0.10388,
+  "close_p": 0.25603,
+  "clv": -0.09109,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 3.962
+  "close_odds": 3.906
  },
  {
   "key": "d77966ec6ba0c8de6c15541c939b1485|TOT|U|2.5",
@@ -106507,9 +106521,16 @@
   "clv": 0.01635,
   "result": null,
   "pnl": null,
-  "score": null,
+  "score": "0-0",
   "strategy": "v2",
-  "close_odds": 1.22
+  "close_odds": 1.22,
+  "close_final": true,
+  "close_lead_min": 6.2,
+  "live": {
+   "score": "0-0",
+   "now": "lost",
+   "ts": "2026-12-20T20:04:43Z"
+  }
  },
  {
   "key": "f39ad3b2d7ee539f8c661ce41b931a29|1X2|A||qc",
@@ -106539,10 +106560,17 @@
   "clv": 0.01635,
   "result": null,
   "pnl": null,
-  "score": null,
+  "score": "0-0",
   "strategy": "qc",
   "close_odds": 1.22,
-  "alerted": true
+  "alerted": true,
+  "close_final": true,
+  "close_lead_min": 6.2,
+  "live": {
+   "score": "0-0",
+   "now": "lost",
+   "ts": "2026-12-20T20:04:43Z"
+  }
  },
  {
   "key": "14c4687a6704cdfd2e1fbec6e1830d9d|1X2|D|",
@@ -107553,9 +107581,16 @@
   "clv": 0.02031,
   "result": null,
   "pnl": null,
-  "score": null,
+  "score": "0-0",
   "strategy": "v2",
-  "close_odds": 1.421
+  "close_odds": 1.421,
+  "close_final": true,
+  "close_lead_min": 6.2,
+  "live": {
+   "score": "0-0",
+   "now": "lost",
+   "ts": "2026-12-20T20:04:43Z"
+  }
  },
  {
   "key": "4ecd47d7e9602493f6177baab8226f98|1X2|H||qc",
@@ -107585,10 +107620,17 @@
   "clv": 0.02031,
   "result": null,
   "pnl": null,
-  "score": null,
+  "score": "0-0",
   "strategy": "qc",
   "close_odds": 1.421,
-  "alerted": true
+  "alerted": true,
+  "close_final": true,
+  "close_lead_min": 6.2,
+  "live": {
+   "score": "0-0",
+   "now": "lost",
+   "ts": "2026-12-20T20:04:43Z"
+  }
  },
  {
   "key": "4ecd47d7e9602493f6177baab8226f98|1X2|H|",
@@ -107618,8 +107660,79 @@
   "clv": 0.02031,
   "result": null,
   "pnl": null,
+  "score": "0-0",
+  "primary": true,
+  "close_odds": 1.421,
+  "close_final": true,
+  "close_lead_min": 6.2,
+  "live": {
+   "score": "0-0",
+   "now": "lost",
+   "ts": "2026-12-20T20:04:43Z"
+  }
+ },
+ {
+  "key": "fc1961ecd80ca6764043b43bd20d2888|1X2|H||v2",
+  "placed_ts": "2026-12-20T20:04:41Z",
+  "status": "open",
+  "event_id": "fc1961ecd80ca6764043b43bd20d2888",
+  "league": "NBA",
+  "commence": "2026-12-20T20:10:00Z",
+  "home": "Brooklyn Nets",
+  "away": "Washington Wizards",
+  "market": "1X2",
+  "sel": "H",
+  "point": null,
+  "label": "Brooklyn Nets",
+  "book": "unibet_se",
+  "book_name": "Unibet SE",
+  "odds": 1.95,
+  "fair_odds": 1.873,
+  "p": 0.5339,
+  "edge": 0.0412,
+  "edge_bfx": 0.003,
+  "kelly": 0.01084,
+  "stake_kelly": 10.84,
+  "tier": 1,
+  "confirmed": true,
+  "close_p": 0.53395,
+  "clv": 0.0412,
+  "result": null,
+  "pnl": null,
+  "score": null,
+  "strategy": "v2",
+  "close_odds": 1.873
+ },
+ {
+  "key": "fc1961ecd80ca6764043b43bd20d2888|1X2|H|",
+  "placed_ts": "2026-12-20T20:04:41Z",
+  "status": "open",
+  "event_id": "fc1961ecd80ca6764043b43bd20d2888",
+  "league": "NBA",
+  "commence": "2026-12-20T20:10:00Z",
+  "home": "Brooklyn Nets",
+  "away": "Washington Wizards",
+  "market": "1X2",
+  "sel": "H",
+  "point": null,
+  "label": "Brooklyn Nets",
+  "book": "unibet_se",
+  "book_name": "Unibet SE",
+  "odds": 1.95,
+  "fair_odds": 1.873,
+  "p": 0.5339,
+  "edge": 0.0412,
+  "edge_bfx": 0.003,
+  "kelly": 0.01084,
+  "stake_kelly": 10.84,
+  "tier": 1,
+  "confirmed": true,
+  "close_p": 0.53395,
+  "clv": 0.0412,
+  "result": null,
+  "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 1.421
+  "close_odds": 1.873
  }
 ]

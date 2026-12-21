@@ -107165,13 +107165,13 @@
   "stake_kelly": 10.44,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.63594,
-  "clv": 0.00479,
+  "close_p": 0.62809,
+  "clv": -0.00761,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 1.572
+  "close_odds": 1.592
  },
  {
   "key": "552b63b2a82982737926242c050629ef|1X2|D|",
@@ -107302,13 +107302,13 @@
   "stake_kelly": 10.44,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.63594,
-  "clv": 0.00479,
+  "close_p": 0.62809,
+  "clv": -0.00761,
   "result": null,
   "pnl": null,
   "score": null,
   "strategy": "v2",
-  "close_odds": 1.572
+  "close_odds": 1.592
  },
  {
   "key": "0f149fbe9cee55717a879f879613bbc2|1X2|A||qc",
@@ -107334,13 +107334,13 @@
   "stake_kelly": 10.44,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.63594,
-  "clv": 0.00479,
+  "close_p": 0.62809,
+  "clv": -0.00761,
   "result": null,
   "pnl": null,
   "score": null,
   "strategy": "qc",
-  "close_odds": 1.572,
+  "close_odds": 1.592,
   "alerted": true
  },
  {
@@ -107725,5 +107725,37 @@
   "score": null,
   "primary": true,
   "close_odds": 1.652
+ },
+ {
+  "key": "0f149fbe9cee55717a879f879613bbc2|1X2|H|",
+  "placed_ts": "2026-12-21T02:39:29Z",
+  "status": "open",
+  "event_id": "0f149fbe9cee55717a879f879613bbc2",
+  "league": "NBA",
+  "commence": "2026-12-21T03:10:00Z",
+  "home": "Los Angeles Clippers",
+  "away": "Indiana Pacers",
+  "market": "1X2",
+  "sel": "H",
+  "point": null,
+  "label": "Los Angeles Clippers",
+  "book": "sport888",
+  "book_name": "888sport",
+  "odds": 2.75,
+  "fair_odds": 2.689,
+  "p": 0.3719,
+  "edge": 0.0227,
+  "edge_bfx": -0.0072,
+  "kelly": 0.00325,
+  "stake_kelly": 3.25,
+  "tier": 1,
+  "confirmed": false,
+  "close_p": 0.37191,
+  "clv": 0.02275,
+  "result": null,
+  "pnl": null,
+  "score": null,
+  "primary": false,
+  "close_odds": 2.689
  }
 ]

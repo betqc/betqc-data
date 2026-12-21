@@ -107785,5 +107785,37 @@
    "now": "lost",
    "ts": "2026-12-21T04:52:57Z"
   }
+ },
+ {
+  "key": "e6308e90e7c8cbe47a1463f4f78e4021|1X2|H||v2",
+  "placed_ts": "2026-12-21T05:04:40Z",
+  "status": "open",
+  "event_id": "e6308e90e7c8cbe47a1463f4f78e4021",
+  "league": "NOR",
+  "commence": "2026-12-21T17:00:00Z",
+  "home": "HamKam",
+  "away": "Kongsvinger",
+  "market": "1X2",
+  "sel": "H",
+  "point": null,
+  "label": "HamKam",
+  "book": "leovegas_se",
+  "book_name": "LeoVegas SE",
+  "odds": 1.68,
+  "fair_odds": 1.649,
+  "p": 0.6063,
+  "edge": 0.0186,
+  "edge_bfx": null,
+  "kelly": 0.00684,
+  "stake_kelly": 6.84,
+  "tier": 1,
+  "confirmed": null,
+  "close_p": 0.60632,
+  "clv": 0.01861,
+  "result": null,
+  "pnl": null,
+  "score": null,
+  "strategy": "v2",
+  "close_odds": 1.649
  }
 ]

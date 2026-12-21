@@ -102851,13 +102851,13 @@
   "stake_kelly": 10.25,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.51035,
-  "clv": 0.06663,
+  "close_p": 0.50809,
+  "clv": 0.06191,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 1.959
+  "close_odds": 1.968
  },
  {
   "key": "62a071dd8ec7c330800083b0cec9f74c|1X2|A|",
@@ -102918,13 +102918,13 @@
   "stake_kelly": 2.82,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.28636,
-  "clv": 0.03089,
+  "close_p": 0.29091,
+  "clv": 0.04727,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 3.492
+  "close_odds": 3.438
  },
  {
   "key": "a05e3e42e31ae8552773d5590ecb1064|1X2|A|",
@@ -102950,13 +102950,13 @@
   "stake_kelly": 1.02,
   "tier": 1,
   "confirmed": null,
-  "close_p": 0.14675,
-  "clv": 0.02728,
+  "close_p": 0.14821,
+  "clv": 0.03744,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 6.814
+  "close_odds": 6.747
  },
  {
   "key": "26db0f34cd9185b4ee432fa46b96cbcb|TOT|U|2.5",
@@ -107162,13 +107162,13 @@
   "stake_kelly": 10.44,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.64824,
-  "clv": 0.02422,
+  "close_p": 0.63594,
+  "clv": 0.00479,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 1.543
+  "close_odds": 1.572
  },
  {
   "key": "552b63b2a82982737926242c050629ef|1X2|D|",
@@ -107296,13 +107296,13 @@
   "stake_kelly": 10.44,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.64824,
-  "clv": 0.02422,
+  "close_p": 0.63594,
+  "clv": 0.00479,
   "result": null,
   "pnl": null,
   "score": null,
   "strategy": "v2",
-  "close_odds": 1.543
+  "close_odds": 1.572
  },
  {
   "key": "0f149fbe9cee55717a879f879613bbc2|1X2|A||qc",
@@ -107328,13 +107328,13 @@
   "stake_kelly": 10.44,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.64824,
-  "clv": 0.02422,
+  "close_p": 0.63594,
+  "clv": 0.00479,
   "result": null,
   "pnl": null,
   "score": null,
   "strategy": "qc",
-  "close_odds": 1.543,
+  "close_odds": 1.572,
   "alerted": true
  },
  {
@@ -107687,5 +107687,37 @@
   "close_final": true,
   "close_lead_min": 5.3,
   "settled_ts": "2026-12-20T22:40:38Z"
+ },
+ {
+  "key": "e6308e90e7c8cbe47a1463f4f78e4021|1X2|H|",
+  "placed_ts": "2026-12-21T00:07:57Z",
+  "status": "open",
+  "event_id": "e6308e90e7c8cbe47a1463f4f78e4021",
+  "league": "NOR",
+  "commence": "2026-12-21T17:00:00Z",
+  "home": "HamKam",
+  "away": "Kongsvinger",
+  "market": "1X2",
+  "sel": "H",
+  "point": null,
+  "label": "HamKam",
+  "book": "leovegas_se",
+  "book_name": "LeoVegas SE",
+  "odds": 1.68,
+  "fair_odds": 1.652,
+  "p": 0.6053,
+  "edge": 0.0169,
+  "edge_bfx": null,
+  "kelly": 0.00622,
+  "stake_kelly": 6.22,
+  "tier": 1,
+  "confirmed": null,
+  "close_p": 0.60531,
+  "clv": 0.01692,
+  "result": null,
+  "pnl": null,
+  "score": null,
+  "primary": true,
+  "close_odds": 1.652
  }
 ]

@@ -108309,5 +108309,37 @@
    "now": "lost",
    "ts": "2026-12-22T04:49:31Z"
   }
+ },
+ {
+  "key": "afc1846227e47a2697530a805bc28b0f|1X2|H|",
+  "placed_ts": "2026-12-22T05:10:43Z",
+  "status": "open",
+  "event_id": "afc1846227e47a2697530a805bc28b0f",
+  "league": "NHL",
+  "commence": "2026-12-23T00:10:00Z",
+  "home": "Pittsburgh Penguins",
+  "away": "Buffalo Sabres",
+  "market": "1X2",
+  "sel": "H",
+  "point": null,
+  "label": "Pittsburgh Penguins",
+  "book": "nordicbet",
+  "book_name": "NordicBet",
+  "odds": 2.08,
+  "fair_odds": 2.038,
+  "p": 0.4907,
+  "edge": 0.0207,
+  "edge_bfx": null,
+  "kelly": 0.0048,
+  "stake_kelly": 4.8,
+  "tier": 1,
+  "confirmed": null,
+  "close_p": 0.49074,
+  "clv": 0.02074,
+  "result": null,
+  "pnl": null,
+  "score": null,
+  "primary": true,
+  "close_odds": 2.038
  }
 ]

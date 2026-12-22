@@ -108302,5 +108302,37 @@
    "now": "lost",
    "ts": "2026-12-22T02:25:15Z"
   }
+ },
+ {
+  "key": "9536629c7d2edf902f2dd7eac0729c35|1X2|H|",
+  "placed_ts": "2026-12-22T02:36:05Z",
+  "status": "open",
+  "event_id": "9536629c7d2edf902f2dd7eac0729c35",
+  "league": "NBA",
+  "commence": "2026-12-22T03:40:00Z",
+  "home": "Los Angeles Clippers",
+  "away": "Denver Nuggets",
+  "market": "1X2",
+  "sel": "H",
+  "point": null,
+  "label": "Los Angeles Clippers",
+  "book": "unibet_se",
+  "book_name": "Unibet SE",
+  "odds": 5.1,
+  "fair_odds": 4.765,
+  "p": 0.2098,
+  "edge": 0.0702,
+  "edge_bfx": 0.0435,
+  "kelly": 0.00428,
+  "stake_kelly": 4.28,
+  "tier": 1,
+  "confirmed": true,
+  "close_p": 0.20984,
+  "clv": 0.0702,
+  "result": null,
+  "pnl": null,
+  "score": null,
+  "primary": true,
+  "close_odds": 4.765
  }
 ]

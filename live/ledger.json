@@ -108334,15 +108334,15 @@
   "clv": -0.01244,
   "result": null,
   "pnl": null,
-  "score": "1-0",
+  "score": "1-1",
   "primary": true,
   "close_odds": 2.106,
   "close_final": true,
   "close_lead_min": 8.3,
   "live": {
-   "score": "1-0",
-   "now": "won",
-   "ts": "2026-12-23T00:12:28Z"
+   "score": "1-1",
+   "now": "lost",
+   "ts": "2026-12-23T00:45:47Z"
   }
  },
  {
@@ -108373,11 +108373,16 @@
   "clv": -0.08814,
   "result": null,
   "pnl": null,
-  "score": null,
+  "score": "29-23",
   "strategy": "v2",
   "close_odds": 2.117,
   "close_final": true,
-  "close_lead_min": 29.6
+  "close_lead_min": 29.6,
+  "live": {
+   "score": "29-23",
+   "now": "won",
+   "ts": "2026-12-23T00:45:47Z"
+  }
  },
  {
   "key": "d21907eacb8c50d2d52ce084bc76c9e6|1X2|H||qc",
@@ -108407,12 +108412,17 @@
   "clv": -0.09759,
   "result": null,
   "pnl": null,
-  "score": null,
+  "score": "29-23",
   "strategy": "qc",
   "close_odds": 2.117,
   "alerted": true,
   "close_final": true,
-  "close_lead_min": 29.6
+  "close_lead_min": 29.6,
+  "live": {
+   "score": "29-23",
+   "now": "won",
+   "ts": "2026-12-23T00:45:47Z"
+  }
  },
  {
   "key": "d21907eacb8c50d2d52ce084bc76c9e6|1X2|H|",
@@ -108442,10 +108452,79 @@
   "clv": -0.08814,
   "result": null,
   "pnl": null,
-  "score": null,
+  "score": "29-23",
   "primary": true,
   "close_odds": 2.117,
   "close_final": true,
-  "close_lead_min": 29.6
+  "close_lead_min": 29.6,
+  "live": {
+   "score": "29-23",
+   "now": "won",
+   "ts": "2026-12-23T00:45:47Z"
+  }
+ },
+ {
+  "key": "e7cb4b3b5396a6dc9d3a7a3507fde0c9|1X2|A||v2",
+  "placed_ts": "2026-12-23T00:45:47Z",
+  "status": "open",
+  "event_id": "e7cb4b3b5396a6dc9d3a7a3507fde0c9",
+  "league": "NBA",
+  "commence": "2026-12-23T01:10:00Z",
+  "home": "Oklahoma City Thunder",
+  "away": "Detroit Pistons",
+  "market": "1X2",
+  "sel": "A",
+  "point": null,
+  "label": "Detroit Pistons",
+  "book": "everygame",
+  "book_name": "Everygame",
+  "odds": 2.0,
+  "fair_odds": 1.964,
+  "p": 0.5091,
+  "edge": 0.0183,
+  "edge_bfx": 0.0137,
+  "kelly": 0.00457,
+  "stake_kelly": 4.57,
+  "tier": 1,
+  "confirmed": true,
+  "close_p": 0.50914,
+  "clv": 0.01829,
+  "result": null,
+  "pnl": null,
+  "score": null,
+  "strategy": "v2",
+  "close_odds": 1.964
+ },
+ {
+  "key": "e7cb4b3b5396a6dc9d3a7a3507fde0c9|1X2|A|",
+  "placed_ts": "2026-12-23T00:45:47Z",
+  "status": "open",
+  "event_id": "e7cb4b3b5396a6dc9d3a7a3507fde0c9",
+  "league": "NBA",
+  "commence": "2026-12-23T01:10:00Z",
+  "home": "Oklahoma City Thunder",
+  "away": "Detroit Pistons",
+  "market": "1X2",
+  "sel": "A",
+  "point": null,
+  "label": "Detroit Pistons",
+  "book": "everygame",
+  "book_name": "Everygame",
+  "odds": 2.0,
+  "fair_odds": 1.964,
+  "p": 0.5091,
+  "edge": 0.0183,
+  "edge_bfx": 0.0137,
+  "kelly": 0.00457,
+  "stake_kelly": 4.57,
+  "tier": 1,
+  "confirmed": true,
+  "close_p": 0.50914,
+  "clv": 0.01829,
+  "result": null,
+  "pnl": null,
+  "score": null,
+  "primary": true,
+  "close_odds": 1.964
  }
 ]

@@ -108552,7 +108552,7 @@
  {
   "key": "cfbfb43e7ffde821b9f5377284a52e5b|TOT|U|2.5|v2",
   "placed_ts": "2026-12-23T07:24:11Z",
-  "status": "open",
+  "status": "settled",
   "event_id": "cfbfb43e7ffde821b9f5377284a52e5b",
   "league": "G1",
   "commence": "2026-12-23T18:00:00Z",
@@ -108575,23 +108575,19 @@
   "confirmed": null,
   "close_p": 0.47687,
   "clv": -0.06057,
-  "result": null,
-  "pnl": null,
-  "score": "1-0",
+  "result": "won",
+  "pnl": 0.97,
+  "score": "1-1",
   "strategy": "v2",
   "close_odds": 2.097,
   "close_final": true,
   "close_lead_min": 5.1,
-  "live": {
-   "score": "1-0",
-   "now": "won",
-   "ts": "2026-12-23T19:56:29Z"
-  }
+  "settled_ts": "2026-12-23T20:07:04Z"
  },
  {
   "key": "cfbfb43e7ffde821b9f5377284a52e5b|TOT|U|2.5|qc",
   "placed_ts": "2026-12-23T07:24:11Z",
-  "status": "open",
+  "status": "settled",
   "event_id": "cfbfb43e7ffde821b9f5377284a52e5b",
   "league": "G1",
   "commence": "2026-12-23T18:00:00Z",
@@ -108614,19 +108610,15 @@
   "confirmed": null,
   "close_p": 0.47687,
   "clv": -0.06057,
-  "result": null,
-  "pnl": null,
-  "score": "1-0",
+  "result": "won",
+  "pnl": 0.97,
+  "score": "1-1",
   "strategy": "qc",
   "close_odds": 2.097,
   "alerted": true,
   "close_final": true,
   "close_lead_min": 5.1,
-  "live": {
-   "score": "1-0",
-   "now": "won",
-   "ts": "2026-12-23T19:56:29Z"
-  }
+  "settled_ts": "2026-12-23T20:07:04Z"
  },
  {
   "key": "f1da6293477b9faa2c3a31ffa5fbf3f4|1X2|A|",
@@ -108663,7 +108655,7 @@
  {
   "key": "cfbfb43e7ffde821b9f5377284a52e5b|TOT|U|2.5",
   "placed_ts": "2026-12-23T07:24:11Z",
-  "status": "open",
+  "status": "settled",
   "event_id": "cfbfb43e7ffde821b9f5377284a52e5b",
   "league": "G1",
   "commence": "2026-12-23T18:00:00Z",
@@ -108686,18 +108678,14 @@
   "confirmed": null,
   "close_p": 0.47687,
   "clv": -0.06057,
-  "result": null,
-  "pnl": null,
-  "score": "1-0",
+  "result": "won",
+  "pnl": 0.97,
+  "score": "1-1",
   "primary": true,
   "close_odds": 2.097,
   "close_final": true,
   "close_lead_min": 5.1,
-  "live": {
-   "score": "1-0",
-   "now": "won",
-   "ts": "2026-12-23T19:56:29Z"
-  }
+  "settled_ts": "2026-12-23T20:07:04Z"
  },
  {
   "key": "e98182283bdfd957bebeb75f998a8bd0|1X2|A|",

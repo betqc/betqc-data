@@ -108309,7 +108309,7 @@
  {
   "key": "afc1846227e47a2697530a805bc28b0f|1X2|H|",
   "placed_ts": "2026-12-22T05:10:43Z",
-  "status": "open",
+  "status": "settled",
   "event_id": "afc1846227e47a2697530a805bc28b0f",
   "league": "NHL",
   "commence": "2026-12-23T00:10:00Z",
@@ -108332,23 +108332,19 @@
   "confirmed": null,
   "close_p": 0.47479,
   "clv": -0.01244,
-  "result": null,
-  "pnl": null,
+  "result": "lost",
+  "pnl": -1.0,
   "score": "3-4",
   "primary": true,
   "close_odds": 2.106,
   "close_final": true,
   "close_lead_min": 8.3,
-  "live": {
-   "score": "3-4",
-   "now": "lost",
-   "ts": "2026-12-23T02:23:48Z"
-  }
+  "settled_ts": "2026-12-23T02:46:54Z"
  },
  {
   "key": "d21907eacb8c50d2d52ce084bc76c9e6|1X2|H||v2",
   "placed_ts": "2026-12-22T15:14:58Z",
-  "status": "open",
+  "status": "settled",
   "event_id": "d21907eacb8c50d2d52ce084bc76c9e6",
   "league": "NBA",
   "commence": "2026-12-23T00:10:00Z",
@@ -108371,23 +108367,19 @@
   "confirmed": true,
   "close_p": 0.47247,
   "clv": -0.08814,
-  "result": null,
-  "pnl": null,
-  "score": "94-89",
+  "result": "won",
+  "pnl": 0.93,
+  "score": "109-102",
   "strategy": "v2",
   "close_odds": 2.117,
   "close_final": true,
   "close_lead_min": 29.6,
-  "live": {
-   "score": "94-89",
-   "now": "won",
-   "ts": "2026-12-23T02:23:48Z"
-  }
+  "settled_ts": "2026-12-23T02:46:54Z"
  },
  {
   "key": "d21907eacb8c50d2d52ce084bc76c9e6|1X2|H||qc",
   "placed_ts": "2026-12-22T15:14:58Z",
-  "status": "open",
+  "status": "settled",
   "event_id": "d21907eacb8c50d2d52ce084bc76c9e6",
   "league": "NBA",
   "commence": "2026-12-23T00:10:00Z",
@@ -108410,24 +108402,20 @@
   "confirmed": true,
   "close_p": 0.47247,
   "clv": -0.09759,
-  "result": null,
-  "pnl": null,
-  "score": "94-89",
+  "result": "won",
+  "pnl": 0.91,
+  "score": "109-102",
   "strategy": "qc",
   "close_odds": 2.117,
   "alerted": true,
   "close_final": true,
   "close_lead_min": 29.6,
-  "live": {
-   "score": "94-89",
-   "now": "won",
-   "ts": "2026-12-23T02:23:48Z"
-  }
+  "settled_ts": "2026-12-23T02:46:54Z"
  },
  {
   "key": "d21907eacb8c50d2d52ce084bc76c9e6|1X2|H|",
   "placed_ts": "2026-12-22T15:14:58Z",
-  "status": "open",
+  "status": "settled",
   "event_id": "d21907eacb8c50d2d52ce084bc76c9e6",
   "league": "NBA",
   "commence": "2026-12-23T00:10:00Z",
@@ -108450,18 +108438,14 @@
   "confirmed": true,
   "close_p": 0.47247,
   "clv": -0.08814,
-  "result": null,
-  "pnl": null,
-  "score": "94-89",
+  "result": "won",
+  "pnl": 0.93,
+  "score": "109-102",
   "primary": true,
   "close_odds": 2.117,
   "close_final": true,
   "close_lead_min": 29.6,
-  "live": {
-   "score": "94-89",
-   "now": "won",
-   "ts": "2026-12-23T02:23:48Z"
-  }
+  "settled_ts": "2026-12-23T02:46:54Z"
  },
  {
   "key": "e7cb4b3b5396a6dc9d3a7a3507fde0c9|1X2|A||v2",
@@ -108491,15 +108475,15 @@
   "clv": 0.01829,
   "result": null,
   "pnl": null,
-  "score": "60-69",
+  "score": "80-90",
   "strategy": "v2",
   "close_odds": 1.964,
   "close_final": true,
   "close_lead_min": 24.2,
   "live": {
-   "score": "60-69",
+   "score": "80-90",
    "now": "won",
-   "ts": "2026-12-23T02:23:48Z"
+   "ts": "2026-12-23T02:46:54Z"
   }
  },
  {
@@ -108530,15 +108514,47 @@
   "clv": 0.01829,
   "result": null,
   "pnl": null,
-  "score": "60-69",
+  "score": "80-90",
   "primary": true,
   "close_odds": 1.964,
   "close_final": true,
   "close_lead_min": 24.2,
   "live": {
-   "score": "60-69",
+   "score": "80-90",
    "now": "won",
-   "ts": "2026-12-23T02:23:48Z"
+   "ts": "2026-12-23T02:46:54Z"
   }
+ },
+ {
+  "key": "f280078e36ae003a2ac61fc8b38f3855|1X2|A|",
+  "placed_ts": "2026-12-23T02:46:47Z",
+  "status": "open",
+  "event_id": "f280078e36ae003a2ac61fc8b38f3855",
+  "league": "NBA",
+  "commence": "2026-12-24T00:40:00Z",
+  "home": "Philadelphia 76ers",
+  "away": "Houston Rockets",
+  "market": "1X2",
+  "sel": "A",
+  "point": null,
+  "label": "Houston Rockets",
+  "book": "onexbet",
+  "book_name": "1xBet",
+  "odds": 1.51,
+  "fair_odds": 1.481,
+  "p": 0.6753,
+  "edge": 0.0197,
+  "edge_bfx": 0.011,
+  "kelly": 0.00967,
+  "stake_kelly": 9.67,
+  "tier": 1,
+  "confirmed": true,
+  "close_p": 0.67532,
+  "clv": 0.01973,
+  "result": null,
+  "pnl": null,
+  "score": null,
+  "primary": true,
+  "close_odds": 1.481
  }
 ]

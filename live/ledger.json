@@ -108541,13 +108541,13 @@
   "stake_kelly": 9.67,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.66394,
-  "clv": 0.00255,
+  "close_p": 0.66498,
+  "clv": 0.00413,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 1.506
+  "close_odds": 1.504
  },
  {
   "key": "cfbfb43e7ffde821b9f5377284a52e5b|TOT|U|2.5|v2",
@@ -108638,13 +108638,13 @@
   "stake_kelly": 2.67,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.30015,
-  "clv": 0.15558,
+  "close_p": 0.31502,
+  "clv": 0.21284,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 3.332
+  "close_odds": 3.174
  },
  {
   "key": "cfbfb43e7ffde821b9f5377284a52e5b|TOT|U|2.5",
@@ -108702,13 +108702,13 @@
   "stake_kelly": 3.11,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.43714,
-  "clv": 0.01416,
+  "close_p": 0.43987,
+  "clv": 0.02049,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 2.288
+  "close_odds": 2.273
  },
  {
   "key": "1331ce0cfba4f97459eee111124cdf66|1X2|A||v2",
@@ -108734,13 +108734,13 @@
   "stake_kelly": 3.89,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.39419,
-  "clv": 0.02489,
+  "close_p": 0.39343,
+  "clv": 0.02293,
   "result": null,
   "pnl": null,
   "score": null,
   "strategy": "v2",
-  "close_odds": 2.537
+  "close_odds": 2.542
  },
  {
   "key": "b1e9a52f3e419403923222a22a6927ad|1X2|H|",
@@ -108766,13 +108766,13 @@
   "stake_kelly": 1.79,
   "tier": 1,
   "confirmed": null,
-  "close_p": 0.17747,
-  "clv": 0.03467,
+  "close_p": 0.18469,
+  "clv": 0.07672,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 5.635
+  "close_odds": 5.415
  },
  {
   "key": "df0b60b0e95be0e49e55591a8403e281|1X2|A|",
@@ -108830,13 +108830,13 @@
   "stake_kelly": 3.89,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.39419,
-  "clv": 0.02489,
+  "close_p": 0.39343,
+  "clv": 0.02293,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 2.537
+  "close_odds": 2.542
  },
  {
   "key": "3998996b8d02ea480fbdd9535c5ba3e4|1X2|H|",
@@ -109125,5 +109125,37 @@
   "score": null,
   "primary": true,
   "close_odds": 3.609
+ },
+ {
+  "key": "eb98535bebbe883e46240dc1f45a5edb|1X2|H|",
+  "placed_ts": "2026-12-23T17:33:32Z",
+  "status": "open",
+  "event_id": "eb98535bebbe883e46240dc1f45a5edb",
+  "league": "NBA",
+  "commence": "2026-12-24T00:10:00Z",
+  "home": "Washington Wizards",
+  "away": "Cleveland Cavaliers",
+  "market": "1X2",
+  "sel": "H",
+  "point": null,
+  "label": "Washington Wizards",
+  "book": "onexbet",
+  "book_name": "1xBet",
+  "odds": 3.81,
+  "fair_odds": 3.551,
+  "p": 0.2816,
+  "edge": 0.073,
+  "edge_bfx": null,
+  "kelly": 0.0065,
+  "stake_kelly": 6.5,
+  "tier": 1,
+  "confirmed": null,
+  "close_p": 0.28164,
+  "clv": 0.07303,
+  "result": null,
+  "pnl": null,
+  "score": null,
+  "primary": true,
+  "close_odds": 3.551
  }
 ]

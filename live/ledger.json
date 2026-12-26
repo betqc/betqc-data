@@ -109443,15 +109443,15 @@
   "clv": 0.07922,
   "result": null,
   "pnl": null,
-  "score": "6-0",
+  "score": "35-31",
   "primary": true,
   "close_odds": 2.372,
   "close_final": true,
   "close_lead_min": 5.3,
   "live": {
-   "score": "6-0",
+   "score": "35-31",
    "now": "won",
-   "ts": "2026-12-26T03:47:13Z"
+   "ts": "2026-12-26T04:20:35Z"
   }
  },
  {
@@ -109482,15 +109482,15 @@
   "clv": -0.01088,
   "result": null,
   "pnl": null,
-  "score": "6-0",
+  "score": "35-31",
   "primary": false,
   "close_odds": 1.729,
   "close_final": true,
   "close_lead_min": 5.3,
   "live": {
-   "score": "6-0",
+   "score": "35-31",
    "now": "lost",
-   "ts": "2026-12-26T03:47:13Z"
+   "ts": "2026-12-26T04:20:35Z"
   }
  },
  {
@@ -109652,15 +109652,15 @@
   "clv": 0.19304,
   "result": null,
   "pnl": null,
-  "score": "6-0",
+  "score": "35-31",
   "strategy": "v2",
   "close_odds": 2.372,
   "close_final": true,
   "close_lead_min": 5.3,
   "live": {
-   "score": "6-0",
+   "score": "35-31",
    "now": "won",
-   "ts": "2026-12-26T03:47:13Z"
+   "ts": "2026-12-26T04:20:35Z"
   }
  },
  {
@@ -109691,16 +109691,16 @@
   "clv": 0.19304,
   "result": null,
   "pnl": null,
-  "score": "6-0",
+  "score": "35-31",
   "strategy": "qc",
   "close_odds": 2.372,
   "alerted": true,
   "close_final": true,
   "close_lead_min": 5.3,
   "live": {
-   "score": "6-0",
+   "score": "35-31",
    "now": "won",
-   "ts": "2026-12-26T03:47:13Z"
+   "ts": "2026-12-26T04:20:35Z"
   }
  },
  {
@@ -110388,5 +110388,37 @@
   "score": null,
   "primary": true,
   "close_odds": 1.705
+ },
+ {
+  "key": "31bb32c2a600456b95235768d44f8abf|1X2|H||v2",
+  "placed_ts": "2026-12-26T04:20:33Z",
+  "status": "open",
+  "event_id": "31bb32c2a600456b95235768d44f8abf",
+  "league": "I2",
+  "commence": "2026-12-26T16:15:00Z",
+  "home": "Avellino",
+  "away": "Juve Stabia",
+  "market": "1X2",
+  "sel": "H",
+  "point": null,
+  "label": "Avellino",
+  "book": "unibet_se",
+  "book_name": "Unibet SE",
+  "odds": 1.92,
+  "fair_odds": 1.871,
+  "p": 0.5344,
+  "edge": 0.026,
+  "edge_bfx": null,
+  "kelly": 0.00707,
+  "stake_kelly": 7.07,
+  "tier": 2,
+  "confirmed": null,
+  "close_p": 0.53438,
+  "clv": 0.02601,
+  "result": null,
+  "pnl": null,
+  "score": null,
+  "strategy": "v2",
+  "close_odds": 1.871
  }
 ]

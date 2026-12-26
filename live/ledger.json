@@ -109324,7 +109324,7 @@
   "live": {
    "score": "1-2",
    "now": "lost",
-   "ts": "2026-12-26T21:13:55Z"
+   "ts": "2026-12-26T21:46:14Z"
   }
  },
  {
@@ -109534,7 +109534,7 @@
  {
   "key": "569dbddc1d73b986d8446260d3da387e|1X2|H|",
   "placed_ts": "2026-12-24T15:47:48Z",
-  "status": "open",
+  "status": "settled",
   "event_id": "569dbddc1d73b986d8446260d3da387e",
   "league": "B1",
   "commence": "2026-12-26T19:45:00Z",
@@ -109557,18 +109557,14 @@
   "confirmed": null,
   "close_p": 0.13845,
   "clv": -0.10009,
-  "result": null,
-  "pnl": null,
-  "score": "0-2",
+  "result": "lost",
+  "pnl": -1.0,
+  "score": "0-3",
   "primary": true,
   "close_odds": 7.223,
   "close_final": true,
   "close_lead_min": 34.5,
-  "live": {
-   "score": "0-2",
-   "now": "lost",
-   "ts": "2026-12-26T21:35:35Z"
-  }
+  "settled_ts": "2026-12-26T21:46:14Z"
  },
  {
   "key": "66cb0f1b125af7ca4659af3183762b24|1X2|A|",

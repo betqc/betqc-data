@@ -109599,13 +109599,13 @@
   "stake_kelly": 2.18,
   "tier": 1,
   "confirmed": false,
-  "close_p": 0.38908,
-  "clv": 0.06996,
+  "close_p": 0.39121,
+  "clv": 0.07584,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 2.57
+  "close_odds": 2.556
  },
  {
   "key": "85a2379bc49135f2759709e55af0c4c6|1X2|H||v2",
@@ -109838,7 +109838,7 @@
  {
   "key": "dfd908bad3a3bfcae9e08bf128273b18|1X2|H||v2",
   "placed_ts": "2026-12-25T21:23:33Z",
-  "status": "open",
+  "status": "settled",
   "event_id": "dfd908bad3a3bfcae9e08bf128273b18",
   "league": "NBA",
   "commence": "2026-12-25T22:00:00Z",
@@ -109861,23 +109861,19 @@
   "confirmed": true,
   "close_p": 0.54033,
   "clv": 0.03203,
-  "result": null,
-  "pnl": null,
-  "score": "93-117",
+  "result": "lost",
+  "pnl": -1.0,
+  "score": "104-126",
   "strategy": "v2",
   "close_odds": 1.851,
   "close_final": true,
   "close_lead_min": 36.5,
-  "live": {
-   "score": "93-117",
-   "now": "lost",
-   "ts": "2026-12-26T00:34:06Z"
-  }
+  "settled_ts": "2026-12-26T00:45:15Z"
  },
  {
   "key": "dfd908bad3a3bfcae9e08bf128273b18|1X2|H|",
   "placed_ts": "2026-12-25T21:23:33Z",
-  "status": "open",
+  "status": "settled",
   "event_id": "dfd908bad3a3bfcae9e08bf128273b18",
   "league": "NBA",
   "commence": "2026-12-25T22:00:00Z",
@@ -109900,18 +109896,14 @@
   "confirmed": true,
   "close_p": 0.54033,
   "clv": 0.03203,
-  "result": null,
-  "pnl": null,
-  "score": "93-117",
+  "result": "lost",
+  "pnl": -1.0,
+  "score": "104-126",
   "primary": true,
   "close_odds": 1.851,
   "close_final": true,
   "close_lead_min": 36.5,
-  "live": {
-   "score": "93-117",
-   "now": "lost",
-   "ts": "2026-12-26T00:34:06Z"
-  }
+  "settled_ts": "2026-12-26T00:45:15Z"
  },
  {
   "key": "9b2b8f1670af8c1e03edf1e9f5e2e2f7|1X2|D|",
@@ -110104,5 +110096,37 @@
   "score": null,
   "primary": true,
   "close_odds": 1.324
+ },
+ {
+  "key": "2b7218aa25cf98318a40e6f2469a5c5d|1X2|A||v2",
+  "placed_ts": "2026-12-26T00:44:43Z",
+  "status": "open",
+  "event_id": "2b7218aa25cf98318a40e6f2469a5c5d",
+  "league": "NBA",
+  "commence": "2026-12-26T01:10:00Z",
+  "home": "Minnesota Timberwolves",
+  "away": "Oklahoma City Thunder",
+  "market": "1X2",
+  "sel": "A",
+  "point": null,
+  "label": "Oklahoma City Thunder",
+  "book": "sport888",
+  "book_name": "888sport",
+  "odds": 2.6,
+  "fair_odds": 2.556,
+  "p": 0.3912,
+  "edge": 0.0172,
+  "edge_bfx": 0.0172,
+  "kelly": 0.00268,
+  "stake_kelly": 2.68,
+  "tier": 1,
+  "confirmed": true,
+  "close_p": 0.39121,
+  "clv": 0.01716,
+  "result": null,
+  "pnl": null,
+  "score": null,
+  "strategy": "v2",
+  "close_odds": 2.556
  }
 ]

@@ -112408,13 +112408,13 @@
   "stake_kelly": 3.44,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.43344,
-  "clv": -0.02475,
+  "close_p": 0.41795,
+  "clv": -0.05962,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 2.307
+  "close_odds": 2.393
  },
  {
   "key": "c9278850beae8cad061017701480f1cd|1X2|H||v2",
@@ -112440,13 +112440,13 @@
   "stake_kelly": 3.44,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.43344,
-  "clv": -0.02475,
+  "close_p": 0.41795,
+  "clv": -0.05962,
   "result": null,
   "pnl": null,
   "score": null,
   "strategy": "v2",
-  "close_odds": 2.307
+  "close_odds": 2.393
  },
  {
   "key": "ed51126bb981ccdc5f5eb1ce0a811f95|1X2|D||v2",
@@ -112718,13 +112718,13 @@
   "stake_kelly": 8.71,
   "tier": 1,
   "confirmed": null,
-  "close_p": 0.20019,
-  "clv": 0.33326,
+  "close_p": 0.20948,
+  "clv": 0.39513,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 4.995
+  "close_odds": 4.774
  },
  {
   "key": "5b74cd66d034e40568553b0e702b69f1|1X2|H||v2",
@@ -113034,5 +113034,37 @@
   "strategy": "qc",
   "close_odds": 2.756,
   "alerted": true
+ },
+ {
+  "key": "6096ed1bf26268622d4bc6f3da0f0c7d|1X2|A|",
+  "placed_ts": "2026-12-27T22:37:34Z",
+  "status": "open",
+  "event_id": "6096ed1bf26268622d4bc6f3da0f0c7d",
+  "league": "NBA",
+  "commence": "2026-12-27T23:10:00Z",
+  "home": "Miami Heat",
+  "away": "Charlotte Hornets",
+  "market": "1X2",
+  "sel": "A",
+  "point": null,
+  "label": "Charlotte Hornets",
+  "book": "unibet_nl",
+  "book_name": "Unibet NL",
+  "odds": 4.7,
+  "fair_odds": 4.537,
+  "p": 0.2204,
+  "edge": 0.036,
+  "edge_bfx": 0.0001,
+  "kelly": 0.00243,
+  "stake_kelly": 2.43,
+  "tier": 1,
+  "confirmed": true,
+  "close_p": 0.22042,
+  "clv": 0.03597,
+  "result": null,
+  "pnl": null,
+  "score": null,
+  "primary": true,
+  "close_odds": 4.537
  }
 ]

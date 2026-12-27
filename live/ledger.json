@@ -109571,7 +109571,7 @@
  {
   "key": "66cb0f1b125af7ca4659af3183762b24|1X2|A|",
   "placed_ts": "2026-12-25T03:51:56Z",
-  "status": "open",
+  "status": "settled",
   "event_id": "66cb0f1b125af7ca4659af3183762b24",
   "league": "E0",
   "commence": "2026-12-27T19:00:00Z",
@@ -109594,18 +109594,14 @@
   "confirmed": true,
   "close_p": 0.68659,
   "clv": 0.01615,
-  "result": null,
-  "pnl": null,
+  "result": "lost",
+  "pnl": -1.0,
   "score": "1-1",
   "primary": true,
   "close_odds": 1.456,
   "close_final": true,
   "close_lead_min": 17.0,
-  "live": {
-   "score": "1-1",
-   "now": "lost",
-   "ts": "2026-12-27T20:45:56Z"
-  }
+  "settled_ts": "2026-12-27T20:58:16Z"
  },
  {
   "key": "d922f07d0e54f5fa9b184e49187b4d6d|1X2|H|",
@@ -112288,7 +112284,7 @@
  {
   "key": "66cb0f1b125af7ca4659af3183762b24|1X2|A||v2",
   "placed_ts": "2026-12-27T10:10:58Z",
-  "status": "open",
+  "status": "settled",
   "event_id": "66cb0f1b125af7ca4659af3183762b24",
   "league": "E0",
   "commence": "2026-12-27T19:00:00Z",
@@ -112311,23 +112307,19 @@
   "confirmed": true,
   "close_p": 0.68659,
   "clv": -0.01132,
-  "result": null,
-  "pnl": null,
+  "result": "lost",
+  "pnl": -1.0,
   "score": "1-1",
   "strategy": "v2",
   "close_odds": 1.456,
   "close_final": true,
   "close_lead_min": 17.0,
-  "live": {
-   "score": "1-1",
-   "now": "lost",
-   "ts": "2026-12-27T20:45:56Z"
-  }
+  "settled_ts": "2026-12-27T20:58:16Z"
  },
  {
   "key": "66cb0f1b125af7ca4659af3183762b24|1X2|A||qc",
   "placed_ts": "2026-12-27T10:10:58Z",
-  "status": "open",
+  "status": "settled",
   "event_id": "66cb0f1b125af7ca4659af3183762b24",
   "league": "E0",
   "commence": "2026-12-27T19:00:00Z",
@@ -112350,19 +112342,15 @@
   "confirmed": true,
   "close_p": 0.68659,
   "clv": -0.01132,
-  "result": null,
-  "pnl": null,
+  "result": "lost",
+  "pnl": -1.0,
   "score": "1-1",
   "strategy": "qc",
   "close_odds": 1.456,
   "alerted": true,
   "close_final": true,
   "close_lead_min": 17.0,
-  "live": {
-   "score": "1-1",
-   "now": "lost",
-   "ts": "2026-12-27T20:45:56Z"
-  }
+  "settled_ts": "2026-12-27T20:58:16Z"
  },
  {
   "key": "f6dae664b09deb354075b57032fdf18c|1X2|A|",

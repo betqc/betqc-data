@@ -112276,13 +112276,13 @@
   "stake_kelly": 4.23,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.47446,
-  "clv": 0.03433,
+  "close_p": 0.48133,
+  "clv": 0.04931,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 2.108
+  "close_odds": 2.078
  },
  {
   "key": "66cb0f1b125af7ca4659af3183762b24|1X2|A||v2",
@@ -112373,13 +112373,13 @@
   "stake_kelly": 2.43,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.3344,
-  "clv": 0.01992,
+  "close_p": 0.33554,
+  "clv": 0.02339,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 2.99
+  "close_odds": 2.98
  },
  {
   "key": "c9278850beae8cad061017701480f1cd|1X2|H|",
@@ -112405,13 +112405,13 @@
   "stake_kelly": 3.44,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.46134,
-  "clv": 0.03801,
+  "close_p": 0.46024,
+  "clv": 0.03554,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 2.168
+  "close_odds": 2.173
  },
  {
   "key": "c9278850beae8cad061017701480f1cd|1X2|H||v2",
@@ -112437,13 +112437,13 @@
   "stake_kelly": 3.44,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.46134,
-  "clv": 0.03801,
+  "close_p": 0.46024,
+  "clv": 0.03554,
   "result": null,
   "pnl": null,
   "score": null,
   "strategy": "v2",
-  "close_odds": 2.168
+  "close_odds": 2.173
  },
  {
   "key": "ed51126bb981ccdc5f5eb1ce0a811f95|1X2|D||v2",
@@ -112718,5 +112718,37 @@
    "now": "won",
    "ts": "2026-12-27T14:04:55Z"
   }
+ },
+ {
+  "key": "0bc6f06ce733090aebc162502efa0d7d|1X2|A|",
+  "placed_ts": "2026-12-27T14:16:34Z",
+  "status": "open",
+  "event_id": "0bc6f06ce733090aebc162502efa0d7d",
+  "league": "NBA",
+  "commence": "2026-12-27T23:10:00Z",
+  "home": "New York Knicks",
+  "away": "Brooklyn Nets",
+  "market": "1X2",
+  "sel": "A",
+  "point": null,
+  "label": "Brooklyn Nets",
+  "book": "onexbet",
+  "book_name": "1xBet",
+  "odds": 6.66,
+  "fair_odds": 5.563,
+  "p": 0.1798,
+  "edge": 0.1972,
+  "edge_bfx": null,
+  "kelly": 0.00871,
+  "stake_kelly": 8.71,
+  "tier": 1,
+  "confirmed": null,
+  "close_p": 0.17976,
+  "clv": 0.1972,
+  "result": null,
+  "pnl": null,
+  "score": null,
+  "primary": true,
+  "close_odds": 5.563
  }
 ]

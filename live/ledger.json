@@ -109417,8 +109417,8 @@
   "stake_kelly": 5.17,
   "tier": 2,
   "confirmed": null,
-  "close_p": 0.31326,
-  "clv": 0.08074,
+  "close_p": 0.31324,
+  "clv": 0.08066,
   "result": null,
   "pnl": null,
   "score": null,
@@ -109449,13 +109449,13 @@
   "stake_kelly": 6.07,
   "tier": 2,
   "confirmed": null,
-  "close_p": 0.34348,
-  "clv": 0.04762,
+  "close_p": 0.34212,
+  "clv": 0.04345,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 2.911
+  "close_odds": 2.923
  },
  {
   "key": "85a2379bc49135f2759709e55af0c4c6|1X2|H|",
@@ -109586,13 +109586,13 @@
   "stake_kelly": 10.55,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.70855,
-  "clv": 0.04865,
+  "close_p": 0.703,
+  "clv": 0.04044,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 1.411
+  "close_odds": 1.422
  },
  {
   "key": "d922f07d0e54f5fa9b184e49187b4d6d|1X2|H|",
@@ -109829,13 +109829,13 @@
   "stake_kelly": 3.69,
   "tier": 2,
   "confirmed": null,
-  "close_p": 0.48458,
-  "clv": 0.02247,
+  "close_p": 0.4755,
+  "clv": 0.00331,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 2.064
+  "close_odds": 2.103
  },
  {
   "key": "7064340b123ba9c9621fc6e531258efa|1X2|A|",
@@ -111862,13 +111862,13 @@
   "stake_kelly": 1.81,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.25411,
-  "clv": 0.00372,
+  "close_p": 0.25748,
+  "clv": 0.01706,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 3.935
+  "close_odds": 3.884
  },
  {
   "key": "c93e7c4124dedbbbdae8c014f49b46ce|1X2|A|",
@@ -111964,13 +111964,13 @@
   "stake_kelly": 1.81,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.19792,
-  "clv": 0.02917,
+  "close_p": 0.19314,
+  "clv": 0.00432,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 5.053
+  "close_odds": 5.178
  },
  {
   "key": "d82b64ce7620886067e5225b534eaf21|1X2|D|",
@@ -112227,5 +112227,37 @@
   "score": null,
   "primary": true,
   "close_odds": 7.862
+ },
+ {
+  "key": "0c4be7559b2ad55500930c8d4fb66a9f|1X2|H|",
+  "placed_ts": "2026-12-27T06:07:13Z",
+  "status": "open",
+  "event_id": "0c4be7559b2ad55500930c8d4fb66a9f",
+  "league": "NBA",
+  "commence": "2026-12-28T01:40:00Z",
+  "home": "Golden State Warriors",
+  "away": "Minnesota Timberwolves",
+  "market": "1X2",
+  "sel": "H",
+  "point": null,
+  "label": "Golden State Warriors",
+  "book": "unibet_nl",
+  "book_name": "Unibet NL",
+  "odds": 2.18,
+  "fair_odds": 2.137,
+  "p": 0.4679,
+  "edge": 0.02,
+  "edge_bfx": 0.0329,
+  "kelly": 0.00423,
+  "stake_kelly": 4.23,
+  "tier": 1,
+  "confirmed": true,
+  "close_p": 0.46788,
+  "clv": 0.01998,
+  "result": null,
+  "pnl": null,
+  "score": null,
+  "primary": true,
+  "close_odds": 2.137
  }
 ]

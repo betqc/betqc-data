@@ -109592,13 +109592,13 @@
   "stake_kelly": 10.55,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.71557,
-  "clv": 0.05904,
+  "close_p": 0.68121,
+  "clv": 0.00819,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 1.397
+  "close_odds": 1.468
  },
  {
   "key": "d922f07d0e54f5fa9b184e49187b4d6d|1X2|H|",
@@ -112271,13 +112271,13 @@
   "stake_kelly": 4.23,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.48256,
-  "clv": 0.05198,
+  "close_p": 0.48794,
+  "clv": 0.0637,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 2.072
+  "close_odds": 2.049
  },
  {
   "key": "66cb0f1b125af7ca4659af3183762b24|1X2|A||v2",
@@ -112303,13 +112303,13 @@
   "stake_kelly": 12.22,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.71557,
-  "clv": 0.03042,
+  "close_p": 0.68121,
+  "clv": -0.01906,
   "result": null,
   "pnl": null,
   "score": null,
   "strategy": "v2",
-  "close_odds": 1.397
+  "close_odds": 1.468
  },
  {
   "key": "66cb0f1b125af7ca4659af3183762b24|1X2|A||qc",
@@ -112335,13 +112335,13 @@
   "stake_kelly": 12.22,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.71557,
-  "clv": 0.03042,
+  "close_p": 0.68121,
+  "clv": -0.01906,
   "result": null,
   "pnl": null,
   "score": null,
   "strategy": "qc",
-  "close_odds": 1.397,
+  "close_odds": 1.468,
   "alerted": true
  },
  {
@@ -112368,13 +112368,13 @@
   "stake_kelly": 2.43,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.33179,
-  "clv": 0.01195,
+  "close_p": 0.3629,
+  "clv": 0.10686,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 3.014
+  "close_odds": 2.756
  },
  {
   "key": "c9278850beae8cad061017701480f1cd|1X2|H|",
@@ -112400,13 +112400,13 @@
   "stake_kelly": 3.44,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.4473,
-  "clv": 0.00643,
+  "close_p": 0.43344,
+  "clv": -0.02475,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 2.236
+  "close_odds": 2.307
  },
  {
   "key": "c9278850beae8cad061017701480f1cd|1X2|H||v2",
@@ -112432,13 +112432,13 @@
   "stake_kelly": 3.44,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.4473,
-  "clv": 0.00643,
+  "close_p": 0.43344,
+  "clv": -0.02475,
   "result": null,
   "pnl": null,
   "score": null,
   "strategy": "v2",
-  "close_odds": 2.236
+  "close_odds": 2.307
  },
  {
   "key": "ed51126bb981ccdc5f5eb1ce0a811f95|1X2|D||v2",
@@ -112710,13 +112710,13 @@
   "stake_kelly": 8.71,
   "tier": 1,
   "confirmed": null,
-  "close_p": 0.17948,
-  "clv": 0.19536,
+  "close_p": 0.20019,
+  "clv": 0.33326,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 5.572
+  "close_odds": 4.995
  },
  {
   "key": "5b74cd66d034e40568553b0e702b69f1|1X2|H||v2",
@@ -112760,7 +112760,7 @@
  {
   "key": "72759da6fb4e8aabb71b26a68f4a6dfb|1X2|H||v2",
   "placed_ts": "2026-12-27T16:06:33Z",
-  "status": "open",
+  "status": "settled",
   "event_id": "72759da6fb4e8aabb71b26a68f4a6dfb",
   "league": "I2",
   "commence": "2026-12-27T16:15:00Z",
@@ -112783,23 +112783,19 @@
   "confirmed": true,
   "close_p": 0.34994,
   "clv": 0.03232,
-  "result": null,
-  "pnl": null,
+  "result": "won",
+  "pnl": 1.95,
   "score": "2-0",
   "strategy": "v2",
   "close_odds": 2.858,
   "close_final": true,
   "close_lead_min": 8.4,
-  "live": {
-   "score": "2-0",
-   "now": "won",
-   "ts": "2026-12-27T17:47:18Z"
-  }
+  "settled_ts": "2026-12-27T18:10:03Z"
  },
  {
   "key": "72759da6fb4e8aabb71b26a68f4a6dfb|1X2|H||qc",
   "placed_ts": "2026-12-27T16:06:33Z",
-  "status": "open",
+  "status": "settled",
   "event_id": "72759da6fb4e8aabb71b26a68f4a6dfb",
   "league": "I2",
   "commence": "2026-12-27T16:15:00Z",
@@ -112822,19 +112818,15 @@
   "confirmed": true,
   "close_p": 0.34994,
   "clv": 0.03232,
-  "result": null,
-  "pnl": null,
+  "result": "won",
+  "pnl": 1.95,
   "score": "2-0",
   "strategy": "qc",
   "close_odds": 2.858,
   "alerted": true,
   "close_final": true,
   "close_lead_min": 8.4,
-  "live": {
-   "score": "2-0",
-   "now": "won",
-   "ts": "2026-12-27T17:47:18Z"
-  }
+  "settled_ts": "2026-12-27T18:10:03Z"
  },
  {
   "key": "5b74cd66d034e40568553b0e702b69f1|1X2|H||qc",
@@ -112900,13 +112892,13 @@
   "stake_kelly": 2.83,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.21731,
-  "clv": 0.04307,
+  "close_p": 0.20376,
+  "clv": -0.02196,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 4.602
+  "close_odds": 4.908
  },
  {
   "key": "5b74cd66d034e40568553b0e702b69f1|1X2|H|",
@@ -112950,7 +112942,7 @@
  {
   "key": "72759da6fb4e8aabb71b26a68f4a6dfb|1X2|H|",
   "placed_ts": "2026-12-27T16:06:33Z",
-  "status": "open",
+  "status": "settled",
   "event_id": "72759da6fb4e8aabb71b26a68f4a6dfb",
   "league": "I2",
   "commence": "2026-12-27T16:15:00Z",
@@ -112973,17 +112965,78 @@
   "confirmed": true,
   "close_p": 0.34994,
   "clv": 0.03232,
-  "result": null,
-  "pnl": null,
+  "result": "won",
+  "pnl": 1.95,
   "score": "2-0",
   "primary": true,
   "close_odds": 2.858,
   "close_final": true,
   "close_lead_min": 8.4,
-  "live": {
-   "score": "2-0",
-   "now": "won",
-   "ts": "2026-12-27T17:47:18Z"
-  }
+  "settled_ts": "2026-12-27T18:10:03Z"
+ },
+ {
+  "key": "f6dae664b09deb354075b57032fdf18c|1X2|A||v2",
+  "placed_ts": "2026-12-27T18:09:42Z",
+  "status": "open",
+  "event_id": "f6dae664b09deb354075b57032fdf18c",
+  "league": "NBA",
+  "commence": "2026-12-28T00:10:00Z",
+  "home": "San Antonio Spurs",
+  "away": "Atlanta Hawks",
+  "market": "1X2",
+  "sel": "A",
+  "point": null,
+  "label": "Atlanta Hawks",
+  "book": "onexbet",
+  "book_name": "1xBet",
+  "odds": 2.86,
+  "fair_odds": 2.756,
+  "p": 0.3629,
+  "edge": 0.0379,
+  "edge_bfx": 0.0372,
+  "kelly": 0.00509,
+  "stake_kelly": 5.09,
+  "tier": 1,
+  "confirmed": true,
+  "close_p": 0.3629,
+  "clv": 0.03791,
+  "result": null,
+  "pnl": null,
+  "score": null,
+  "strategy": "v2",
+  "close_odds": 2.756
+ },
+ {
+  "key": "f6dae664b09deb354075b57032fdf18c|1X2|A||qc",
+  "placed_ts": "2026-12-27T18:09:42Z",
+  "status": "open",
+  "event_id": "f6dae664b09deb354075b57032fdf18c",
+  "league": "NBA",
+  "commence": "2026-12-28T00:10:00Z",
+  "home": "San Antonio Spurs",
+  "away": "Atlanta Hawks",
+  "market": "1X2",
+  "sel": "A",
+  "point": null,
+  "label": "Atlanta Hawks",
+  "book": "onexbet",
+  "book_name": "1xBet",
+  "odds": 2.86,
+  "fair_odds": 2.756,
+  "p": 0.3629,
+  "edge": 0.0379,
+  "edge_bfx": 0.0372,
+  "kelly": 0.00509,
+  "stake_kelly": 5.09,
+  "tier": 1,
+  "confirmed": true,
+  "close_p": 0.3629,
+  "clv": 0.03791,
+  "result": null,
+  "pnl": null,
+  "score": null,
+  "strategy": "qc",
+  "close_odds": 2.756,
+  "alerted": true
  }
 ]

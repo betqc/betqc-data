@@ -109456,13 +109456,13 @@
   "stake_kelly": 6.07,
   "tier": 2,
   "confirmed": null,
-  "close_p": 0.34185,
-  "clv": 0.04266,
+  "close_p": 0.34428,
+  "clv": 0.05005,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 2.925
+  "close_odds": 2.905
  },
  {
   "key": "85a2379bc49135f2759709e55af0c4c6|1X2|H|",
@@ -109836,13 +109836,13 @@
   "stake_kelly": 3.69,
   "tier": 2,
   "confirmed": null,
-  "close_p": 0.49694,
-  "clv": 0.04854,
+  "close_p": 0.50171,
+  "clv": 0.05861,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 2.012
+  "close_odds": 1.993
  },
  {
   "key": "7064340b123ba9c9621fc6e531258efa|1X2|A|",
@@ -112003,13 +112003,13 @@
   "stake_kelly": 2.17,
   "tier": 2,
   "confirmed": true,
-  "close_p": 0.32198,
-  "clv": 0.01425,
+  "close_p": 0.32234,
+  "clv": 0.01536,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 3.106
+  "close_odds": 3.102
  },
  {
   "key": "329f6584171248cf65e86ad42b7934fb|1X2|A|",
@@ -112427,5 +112427,37 @@
   "score": null,
   "strategy": "v2",
   "close_odds": 2.168
+ },
+ {
+  "key": "ed51126bb981ccdc5f5eb1ce0a811f95|1X2|D||v2",
+  "placed_ts": "2026-12-27T12:59:07Z",
+  "status": "open",
+  "event_id": "ed51126bb981ccdc5f5eb1ce0a811f95",
+  "league": "I2",
+  "commence": "2026-12-27T14:00:00Z",
+  "home": "Südtirol",
+  "away": "Carrarese",
+  "market": "1X2",
+  "sel": "D",
+  "point": null,
+  "label": "Nul",
+  "book": "unibet_se",
+  "book_name": "Unibet SE",
+  "odds": 2.95,
+  "fair_odds": 2.905,
+  "p": 0.3443,
+  "edge": 0.0156,
+  "edge_bfx": 0.0054,
+  "kelly": 0.002,
+  "stake_kelly": 2.0,
+  "tier": 2,
+  "confirmed": true,
+  "close_p": 0.34428,
+  "clv": 0.01563,
+  "result": null,
+  "pnl": null,
+  "score": null,
+  "strategy": "v2",
+  "close_odds": 2.905
  }
 ]

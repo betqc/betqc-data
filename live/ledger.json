@@ -112773,7 +112773,9 @@
   "pnl": null,
   "score": null,
   "strategy": "v2",
-  "close_odds": 2.858
+  "close_odds": 2.858,
+  "close_final": true,
+  "close_lead_min": 8.4
  },
  {
   "key": "72759da6fb4e8aabb71b26a68f4a6dfb|1X2|H||qc",
@@ -112806,7 +112808,9 @@
   "score": null,
   "strategy": "qc",
   "close_odds": 2.858,
-  "alerted": true
+  "alerted": true,
+  "close_final": true,
+  "close_lead_min": 8.4
  },
  {
   "key": "5b74cd66d034e40568553b0e702b69f1|1X2|H||qc",
@@ -112935,6 +112939,8 @@
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 2.858
+  "close_odds": 2.858,
+  "close_final": true,
+  "close_lead_min": 8.4
  }
 ]

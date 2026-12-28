@@ -112049,13 +112049,13 @@
   "stake_kelly": 1.68,
   "tier": 2,
   "confirmed": null,
-  "close_p": 0.1533,
-  "clv": 0.03474,
+  "close_p": 0.15356,
+  "clv": 0.03652,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 6.523
+  "close_odds": 6.512
  },
  {
   "key": "da614c397d7e606863247ea98b998b13|1X2|A|",
@@ -112081,13 +112081,13 @@
   "stake_kelly": 2.78,
   "tier": 2,
   "confirmed": null,
-  "close_p": 0.25232,
-  "clv": 0.03451,
+  "close_p": 0.25609,
+  "clv": 0.04996,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 3.963
+  "close_odds": 3.905
  },
  {
   "key": "7b8e9fbe2e01f6d226912da50200056b|1X2|D|",
@@ -112145,13 +112145,13 @@
   "stake_kelly": 2.52,
   "tier": 2,
   "confirmed": false,
-  "close_p": 0.28323,
-  "clv": -0.03701,
+  "close_p": 0.28339,
+  "clv": -0.03646,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 3.531
+  "close_odds": 3.529
  },
  {
   "key": "9ff1eae910f9d622906b6d019f1a6569|1X2|H|",
@@ -112177,13 +112177,13 @@
   "stake_kelly": 13.52,
   "tier": 2,
   "confirmed": null,
-  "close_p": 0.7078,
-  "clv": -0.002,
+  "close_p": 0.67753,
+  "clv": -0.04468,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 1.413
+  "close_odds": 1.476
  },
  {
   "key": "25a02894ed0deb2521cb3f46d17ec5fc|1X2|A|",
@@ -112241,13 +112241,13 @@
   "stake_kelly": 0.63,
   "tier": 2,
   "confirmed": null,
-  "close_p": 0.12531,
-  "clv": 0.00252,
+  "close_p": 0.12855,
+  "clv": 0.02841,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 7.98
+  "close_odds": 7.779
  },
  {
   "key": "0c4be7559b2ad55500930c8d4fb66a9f|1X2|H|",
@@ -113319,13 +113319,13 @@
   "stake_kelly": 2.34,
   "tier": 2,
   "confirmed": true,
-  "close_p": 0.28771,
-  "clv": 0.03576,
+  "close_p": 0.28778,
+  "clv": 0.036,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": false,
-  "close_odds": 3.476
+  "close_odds": 3.475
  },
  {
   "key": "7173e037440dfe4d2677523af25d7a9c|1X2|H|",
@@ -113447,13 +113447,13 @@
   "stake_kelly": 10.04,
   "tier": 1,
   "confirmed": false,
-  "close_p": 0.66498,
-  "clv": 0.00413,
+  "close_p": 0.66973,
+  "clv": 0.0113,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 1.504
+  "close_odds": 1.493
  },
  {
   "key": "dd1720cb77d181b17fd0b9da9685f471|1X2|H|",
@@ -113479,13 +113479,13 @@
   "stake_kelly": 1.13,
   "tier": 2,
   "confirmed": null,
-  "close_p": 0.16007,
-  "clv": 0.02444,
+  "close_p": 0.16998,
+  "clv": 0.08786,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 6.247
+  "close_odds": 5.883
  },
  {
   "key": "59173e89b34c91bdb63264dfe7bc8d44|1X2|A|",
@@ -113607,13 +113607,13 @@
   "stake_kelly": 5.37,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.39783,
-  "clv": 0.03435,
+  "close_p": 0.38981,
+  "clv": 0.0135,
   "result": null,
   "pnl": null,
   "score": null,
   "strategy": "v2",
-  "close_odds": 2.514
+  "close_odds": 2.565
  },
  {
   "key": "ceaad85f17bd8cb38c3d891b53f18dc7|1X2|A|",
@@ -113639,12 +113639,44 @@
   "stake_kelly": 5.37,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.39783,
-  "clv": 0.03435,
+  "close_p": 0.38981,
+  "clv": 0.0135,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 2.514
+  "close_odds": 2.565
+ },
+ {
+  "key": "4e17fad141a9395cd652d186d98607ea|1X2|H|",
+  "placed_ts": "2026-12-28T20:17:28Z",
+  "status": "open",
+  "event_id": "4e17fad141a9395cd652d186d98607ea",
+  "league": "E1",
+  "commence": "2026-12-29T19:45:00Z",
+  "home": "Swansea City",
+  "away": "Queens Park Rangers",
+  "market": "1X2",
+  "sel": "H",
+  "point": null,
+  "label": "Swansea City",
+  "book": "sport888",
+  "book_name": "888sport",
+  "odds": 2.2,
+  "fair_odds": 2.137,
+  "p": 0.468,
+  "edge": 0.0296,
+  "edge_bfx": -0.0036,
+  "kelly": 0.00616,
+  "stake_kelly": 6.16,
+  "tier": 2,
+  "confirmed": false,
+  "close_p": 0.46798,
+  "clv": 0.02955,
+  "result": null,
+  "pnl": null,
+  "score": null,
+  "primary": true,
+  "close_odds": 2.137
  }
 ]

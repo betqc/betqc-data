@@ -112113,13 +112113,13 @@
   "stake_kelly": 2.51,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.28333,
-  "clv": 0.02,
+  "close_p": 0.28341,
+  "clv": 0.02029,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 3.529
+  "close_odds": 3.528
  },
  {
   "key": "99af2e7079e930122d2be1d425da4bb7|1X2|A|",
@@ -113543,13 +113543,13 @@
   "stake_kelly": 6.34,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.60207,
-  "clv": 0.0175,
+  "close_p": 0.60298,
+  "clv": 0.01904,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 1.661
+  "close_odds": 1.658
  },
  {
   "key": "7b8e9fbe2e01f6d226912da50200056b|TOT|O|2.5",
@@ -113678,5 +113678,37 @@
   "score": null,
   "primary": true,
   "close_odds": 2.137
+ },
+ {
+  "key": "11f8dde7b5944d106be79aee8c88f4db|1X2|A|",
+  "placed_ts": "2026-12-28T21:35:16Z",
+  "status": "open",
+  "event_id": "11f8dde7b5944d106be79aee8c88f4db",
+  "league": "E0",
+  "commence": "2026-12-29T19:30:00Z",
+  "home": "Hull City",
+  "away": "Leeds United",
+  "market": "1X2",
+  "sel": "A",
+  "point": null,
+  "label": "Leeds United",
+  "book": "onexbet",
+  "book_name": "1xBet",
+  "odds": 1.92,
+  "fair_odds": 1.89,
+  "p": 0.5291,
+  "edge": 0.0159,
+  "edge_bfx": 0.0014,
+  "kelly": 0.00433,
+  "stake_kelly": 4.33,
+  "tier": 1,
+  "confirmed": true,
+  "close_p": 0.52914,
+  "clv": 0.01595,
+  "result": null,
+  "pnl": null,
+  "score": null,
+  "primary": true,
+  "close_odds": 1.89
  }
 ]

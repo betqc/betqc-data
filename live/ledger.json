@@ -113097,7 +113097,7 @@
  {
   "key": "63b6ce78d173fb2b424ca34daf663502|1X2|H||v2",
   "placed_ts": "2026-12-28T01:11:51Z",
-  "status": "open",
+  "status": "settled",
   "event_id": "63b6ce78d173fb2b424ca34daf663502",
   "league": "NBA",
   "commence": "2026-12-28T02:10:00Z",
@@ -113120,23 +113120,19 @@
   "confirmed": true,
   "close_p": 0.53131,
   "clv": 0.12637,
-  "result": null,
-  "pnl": null,
-  "score": "93-83",
+  "result": "won",
+  "pnl": 1.12,
+  "score": "110-98",
   "strategy": "v2",
   "close_odds": 1.882,
   "close_final": true,
   "close_lead_min": 24.5,
-  "live": {
-   "score": "93-83",
-   "now": "won",
-   "ts": "2026-12-28T04:10:12Z"
-  }
+  "settled_ts": "2026-12-28T04:41:55Z"
  },
  {
   "key": "63b6ce78d173fb2b424ca34daf663502|1X2|H|",
   "placed_ts": "2026-12-28T01:11:51Z",
-  "status": "open",
+  "status": "settled",
   "event_id": "63b6ce78d173fb2b424ca34daf663502",
   "league": "NBA",
   "commence": "2026-12-28T02:10:00Z",
@@ -113159,23 +113155,19 @@
   "confirmed": true,
   "close_p": 0.53131,
   "clv": 0.12637,
-  "result": null,
-  "pnl": null,
-  "score": "93-83",
+  "result": "won",
+  "pnl": 1.12,
+  "score": "110-98",
   "primary": true,
   "close_odds": 1.882,
   "close_final": true,
   "close_lead_min": 24.5,
-  "live": {
-   "score": "93-83",
-   "now": "won",
-   "ts": "2026-12-28T04:10:12Z"
-  }
+  "settled_ts": "2026-12-28T04:41:55Z"
  },
  {
   "key": "905903cb978f25e3d19378be9f4d166a|1X2|H|",
   "placed_ts": "2026-12-28T01:45:32Z",
-  "status": "open",
+  "status": "settled",
   "event_id": "905903cb978f25e3d19378be9f4d166a",
   "league": "NBA",
   "commence": "2026-12-28T02:10:00Z",
@@ -113198,18 +113190,14 @@
   "confirmed": true,
   "close_p": 0.19484,
   "clv": 0.05214,
-  "result": null,
-  "pnl": null,
-  "score": "106-110",
+  "result": "lost",
+  "pnl": -1.0,
+  "score": "117-119",
   "primary": true,
   "close_odds": 5.132,
   "close_final": true,
   "close_lead_min": 24.5,
-  "live": {
-   "score": "106-110",
-   "now": "lost",
-   "ts": "2026-12-28T04:10:12Z"
-  }
+  "settled_ts": "2026-12-28T04:41:55Z"
  },
  {
   "key": "9c2249676e25040a6e28e430b8067ed3|1X2|H|",

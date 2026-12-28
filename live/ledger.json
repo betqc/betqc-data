@@ -112380,15 +112380,15 @@
   "clv": 0.11037,
   "result": null,
   "pnl": null,
-  "score": "10-6",
+  "score": "45-29",
   "primary": true,
   "close_odds": 2.747,
   "close_final": true,
   "close_lead_min": 27.0,
   "live": {
-   "score": "10-6",
+   "score": "45-29",
    "now": "lost",
-   "ts": "2026-12-28T00:17:31Z"
+   "ts": "2026-12-28T00:50:56Z"
   }
  },
  {
@@ -112419,15 +112419,15 @@
   "clv": -0.05962,
   "result": null,
   "pnl": null,
-  "score": "60-75",
+  "score": "90-93",
   "primary": true,
   "close_odds": 2.393,
   "close_final": true,
   "close_lead_min": 32.5,
   "live": {
-   "score": "60-75",
+   "score": "90-93",
    "now": "lost",
-   "ts": "2026-12-28T00:17:31Z"
+   "ts": "2026-12-28T00:50:56Z"
   }
  },
  {
@@ -112458,15 +112458,15 @@
   "clv": -0.05962,
   "result": null,
   "pnl": null,
-  "score": "60-75",
+  "score": "90-93",
   "strategy": "v2",
   "close_odds": 2.393,
   "close_final": true,
   "close_lead_min": 32.5,
   "live": {
-   "score": "60-75",
+   "score": "90-93",
    "now": "lost",
-   "ts": "2026-12-28T00:17:31Z"
+   "ts": "2026-12-28T00:50:56Z"
   }
  },
  {
@@ -112743,15 +112743,15 @@
   "clv": 0.39513,
   "result": null,
   "pnl": null,
-  "score": "56-60",
+  "score": "79-74",
   "primary": true,
   "close_odds": 4.774,
   "close_final": true,
   "close_lead_min": 32.5,
   "live": {
-   "score": "56-60",
-   "now": "won",
-   "ts": "2026-12-28T00:17:31Z"
+   "score": "79-74",
+   "now": "lost",
+   "ts": "2026-12-28T00:50:56Z"
   }
  },
  {
@@ -113026,15 +113026,15 @@
   "clv": 0.0412,
   "result": null,
   "pnl": null,
-  "score": "10-6",
+  "score": "45-29",
   "strategy": "v2",
   "close_odds": 2.747,
   "close_final": true,
   "close_lead_min": 27.0,
   "live": {
-   "score": "10-6",
+   "score": "45-29",
    "now": "lost",
-   "ts": "2026-12-28T00:17:31Z"
+   "ts": "2026-12-28T00:50:56Z"
   }
  },
  {
@@ -113065,16 +113065,16 @@
   "clv": 0.0412,
   "result": null,
   "pnl": null,
-  "score": "10-6",
+  "score": "45-29",
   "strategy": "qc",
   "close_odds": 2.747,
   "alerted": true,
   "close_final": true,
   "close_lead_min": 27.0,
   "live": {
-   "score": "10-6",
+   "score": "45-29",
    "now": "lost",
-   "ts": "2026-12-28T00:17:31Z"
+   "ts": "2026-12-28T00:50:56Z"
   }
  },
  {
@@ -113105,15 +113105,15 @@
   "clv": 0.03597,
   "result": null,
   "pnl": null,
-  "score": "68-64",
+  "score": "87-92",
   "primary": true,
   "close_odds": 4.537,
   "close_final": true,
   "close_lead_min": 32.5,
   "live": {
-   "score": "68-64",
-   "now": "lost",
-   "ts": "2026-12-28T00:17:31Z"
+   "score": "87-92",
+   "now": "won",
+   "ts": "2026-12-28T00:50:56Z"
   }
  }
 ]

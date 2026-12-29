@@ -112113,13 +112113,13 @@
   "stake_kelly": 2.51,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.28006,
-  "clv": 0.0082,
+  "close_p": 0.28076,
+  "clv": 0.01072,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 3.571
+  "close_odds": 3.562
  },
  {
   "key": "99af2e7079e930122d2be1d425da4bb7|1X2|A|",
@@ -113712,13 +113712,13 @@
   "stake_kelly": 4.33,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.54377,
-  "clv": 0.04404,
+  "close_p": 0.55232,
+  "clv": 0.06045,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 1.839
+  "close_odds": 1.811
  },
  {
   "key": "bcbe960e6a5b39536305f784e72be6c9|1X2|H|",
@@ -113840,13 +113840,13 @@
   "stake_kelly": 5.25,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.43823,
-  "clv": 0.04298,
+  "close_p": 0.44418,
+  "clv": 0.05716,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": false,
-  "close_odds": 2.282
+  "close_odds": 2.251
  },
  {
   "key": "4ab02caf3f250a3f93f2bef187c94082|1X2|H|",
@@ -113904,13 +113904,13 @@
   "stake_kelly": 5.25,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.43823,
-  "clv": 0.04298,
+  "close_p": 0.44418,
+  "clv": 0.05716,
   "result": null,
   "pnl": null,
   "score": null,
   "strategy": "v2",
-  "close_odds": 2.282
+  "close_odds": 2.251
  },
  {
   "key": "11f8dde7b5944d106be79aee8c88f4db|1X2|A||v2",
@@ -113936,13 +113936,13 @@
   "stake_kelly": 4.39,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.54377,
-  "clv": 0.04404,
+  "close_p": 0.55232,
+  "clv": 0.06045,
   "result": null,
   "pnl": null,
   "score": null,
   "strategy": "v2",
-  "close_odds": 1.839
+  "close_odds": 1.811
  },
  {
   "key": "7b8e9fbe2e01f6d226912da50200056b|1X2|A||qc",
@@ -113968,13 +113968,13 @@
   "stake_kelly": 4.5,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.43823,
-  "clv": 0.0386,
+  "close_p": 0.44418,
+  "clv": 0.05271,
   "result": null,
   "pnl": null,
   "score": null,
   "strategy": "qc",
-  "close_odds": 2.282,
+  "close_odds": 2.251,
   "alerted": true
  },
  {
@@ -114001,13 +114001,13 @@
   "stake_kelly": 4.39,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.54377,
-  "clv": 0.04404,
+  "close_p": 0.55232,
+  "clv": 0.06045,
   "result": null,
   "pnl": null,
   "score": null,
   "strategy": "qc",
-  "close_odds": 1.839,
+  "close_odds": 1.811,
   "alerted": true
  },
  {
@@ -114259,13 +114259,13 @@
   "stake_kelly": 2.99,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.28172,
-  "clv": -0.05625,
+  "close_p": 0.27506,
+  "clv": -0.07855,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": false,
-  "close_odds": 3.55
+  "close_odds": 3.636
  },
  {
   "key": "11f8dde7b5944d106be79aee8c88f4db|1X2|D|",
@@ -114291,13 +114291,13 @@
   "stake_kelly": 1.77,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.2715,
-  "clv": 0.00727,
+  "close_p": 0.26595,
+  "clv": -0.01333,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": false,
-  "close_odds": 3.683
+  "close_odds": 3.76
  },
  {
   "key": "32b89ff2a640c0bb29c7e49d27ca4998|1X2|H||v2",
@@ -114483,13 +114483,13 @@
   "stake_kelly": 5.46,
   "tier": 1,
   "confirmed": null,
-  "close_p": 0.47893,
-  "clv": 0.0249,
+  "close_p": 0.48012,
+  "clv": 0.02746,
   "result": null,
   "pnl": null,
   "score": null,
   "strategy": "v2",
-  "close_odds": 2.088
+  "close_odds": 2.083
  },
  {
   "key": "bcbe960e6a5b39536305f784e72be6c9|1X2|A||qc",
@@ -114548,13 +114548,13 @@
   "stake_kelly": 5.46,
   "tier": 1,
   "confirmed": null,
-  "close_p": 0.47893,
-  "clv": 0.0249,
+  "close_p": 0.48012,
+  "clv": 0.02746,
   "result": null,
   "pnl": null,
   "score": null,
   "strategy": "qc",
-  "close_odds": 2.088,
+  "close_odds": 2.083,
   "alerted": true
  },
  {
@@ -114581,12 +114581,12 @@
   "stake_kelly": 5.46,
   "tier": 1,
   "confirmed": null,
-  "close_p": 0.47893,
-  "clv": 0.0249,
+  "close_p": 0.48012,
+  "clv": 0.02746,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 2.088
+  "close_odds": 2.083
  }
 ]

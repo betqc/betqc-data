@@ -113546,13 +113546,13 @@
   "stake_kelly": 6.34,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.6151,
-  "clv": 0.03952,
+  "close_p": 0.61639,
+  "clv": 0.0417,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 1.626
+  "close_odds": 1.622
  },
  {
   "key": "7b8e9fbe2e01f6d226912da50200056b|TOT|O|2.5",
@@ -113744,13 +113744,13 @@
   "stake_kelly": 1.91,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.16359,
-  "clv": -0.05939,
+  "close_p": 0.16084,
+  "clv": -0.07515,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": false,
-  "close_odds": 6.113
+  "close_odds": 6.217
  },
  {
   "key": "aac71b496263ce2637259cbac589d7bd|1X2|H|",
@@ -114451,13 +114451,13 @@
   "stake_kelly": 12.27,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.6151,
-  "clv": 0.03337,
+  "close_p": 0.61639,
+  "clv": 0.03554,
   "result": null,
   "pnl": null,
   "score": null,
   "strategy": "v2",
-  "close_odds": 1.626
+  "close_odds": 1.622
  },
  {
   "key": "11f8dde7b5944d106be79aee8c88f4db|TOT|O|2.5|v2",
@@ -114515,13 +114515,13 @@
   "stake_kelly": 12.27,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.6151,
-  "clv": 0.03337,
+  "close_p": 0.61639,
+  "clv": 0.03554,
   "result": null,
   "pnl": null,
   "score": null,
   "strategy": "qc",
-  "close_odds": 1.626,
+  "close_odds": 1.622,
   "alerted": true
  },
  {
@@ -114780,5 +114780,37 @@
   "score": null,
   "primary": false,
   "close_odds": 1.359
+ },
+ {
+  "key": "bcbe960e6a5b39536305f784e72be6c9|1X2|D|",
+  "placed_ts": "2026-12-29T19:29:09Z",
+  "status": "open",
+  "event_id": "bcbe960e6a5b39536305f784e72be6c9",
+  "league": "E0",
+  "commence": "2026-12-29T20:15:00Z",
+  "home": "Everton",
+  "away": "Manchester City",
+  "market": "1X2",
+  "sel": "D",
+  "point": null,
+  "label": "Nul",
+  "book": "unibet_nl",
+  "book_name": "Unibet NL",
+  "odds": 4.6,
+  "fair_odds": 4.489,
+  "p": 0.2228,
+  "edge": 0.0247,
+  "edge_bfx": 0.0095,
+  "kelly": 0.00172,
+  "stake_kelly": 1.72,
+  "tier": 1,
+  "confirmed": true,
+  "close_p": 0.22276,
+  "clv": 0.02471,
+  "result": null,
+  "pnl": null,
+  "score": null,
+  "primary": false,
+  "close_odds": 4.489
  }
 ]

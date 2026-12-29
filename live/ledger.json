@@ -112049,13 +112049,13 @@
   "stake_kelly": 1.68,
   "tier": 2,
   "confirmed": null,
-  "close_p": 0.16526,
-  "clv": 0.11551,
+  "close_p": 0.17022,
+  "clv": 0.14899,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 6.051
+  "close_odds": 5.875
  },
  {
   "key": "da614c397d7e606863247ea98b998b13|1X2|A|",
@@ -112081,13 +112081,13 @@
   "stake_kelly": 2.78,
   "tier": 2,
   "confirmed": null,
-  "close_p": 0.25523,
-  "clv": 0.04645,
+  "close_p": 0.25562,
+  "clv": 0.04803,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 3.918
+  "close_odds": 3.912
  },
  {
   "key": "7b8e9fbe2e01f6d226912da50200056b|1X2|D|",
@@ -112113,13 +112113,13 @@
   "stake_kelly": 2.51,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.28043,
-  "clv": 0.00956,
+  "close_p": 0.27654,
+  "clv": -0.00446,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 3.566
+  "close_odds": 3.616
  },
  {
   "key": "99af2e7079e930122d2be1d425da4bb7|1X2|A|",
@@ -112145,13 +112145,13 @@
   "stake_kelly": 2.52,
   "tier": 2,
   "confirmed": false,
-  "close_p": 0.27944,
-  "clv": -0.0499,
+  "close_p": 0.28544,
+  "clv": -0.02952,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 3.579
+  "close_odds": 3.503
  },
  {
   "key": "9ff1eae910f9d622906b6d019f1a6569|1X2|H|",
@@ -112177,13 +112177,13 @@
   "stake_kelly": 13.52,
   "tier": 2,
   "confirmed": null,
-  "close_p": 0.67759,
-  "clv": -0.0446,
+  "close_p": 0.6815,
+  "clv": -0.03909,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 1.476
+  "close_odds": 1.467
  },
  {
   "key": "25a02894ed0deb2521cb3f46d17ec5fc|1X2|A|",
@@ -113255,13 +113255,13 @@
   "stake_kelly": 11.52,
   "tier": 4,
   "confirmed": null,
-  "close_p": 0.57431,
-  "clv": 0.01653,
+  "close_p": 0.57416,
+  "clv": 0.01626,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 1.741
+  "close_odds": 1.742
  },
  {
   "key": "f75d58e41afc77de7f5e1fbf892a579d|1X2|A|",
@@ -113319,13 +113319,13 @@
   "stake_kelly": 2.34,
   "tier": 2,
   "confirmed": true,
-  "close_p": 0.28635,
-  "clv": 0.03085,
+  "close_p": 0.28632,
+  "clv": 0.03074,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": false,
-  "close_odds": 3.492
+  "close_odds": 3.493
  },
  {
   "key": "7173e037440dfe4d2677523af25d7a9c|1X2|H|",
@@ -113482,13 +113482,13 @@
   "stake_kelly": 1.13,
   "tier": 2,
   "confirmed": null,
-  "close_p": 0.16998,
-  "clv": 0.08786,
+  "close_p": 0.18184,
+  "clv": 0.16376,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 5.883
+  "close_odds": 5.499
  },
  {
   "key": "59173e89b34c91bdb63264dfe7bc8d44|1X2|A|",
@@ -113546,13 +113546,13 @@
   "stake_kelly": 6.34,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.60657,
-  "clv": 0.02511,
+  "close_p": 0.60259,
+  "clv": 0.01837,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 1.649
+  "close_odds": 1.66
  },
  {
   "key": "7b8e9fbe2e01f6d226912da50200056b|TOT|O|2.5",
@@ -113578,13 +113578,13 @@
   "stake_kelly": 4.45,
   "tier": 1,
   "confirmed": null,
-  "close_p": 0.52672,
-  "clv": 0.01657,
+  "close_p": 0.53326,
+  "clv": 0.02919,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 1.899
+  "close_odds": 1.875
  },
  {
   "key": "ceaad85f17bd8cb38c3d891b53f18dc7|1X2|A||v2",
@@ -113680,13 +113680,13 @@
   "stake_kelly": 6.16,
   "tier": 2,
   "confirmed": false,
-  "close_p": 0.46616,
-  "clv": 0.02555,
+  "close_p": 0.45916,
+  "clv": 0.01016,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 2.145
+  "close_odds": 2.178
  },
  {
   "key": "11f8dde7b5944d106be79aee8c88f4db|1X2|A|",
@@ -113712,13 +113712,13 @@
   "stake_kelly": 4.33,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.52103,
-  "clv": 0.00039,
+  "close_p": 0.52925,
+  "clv": 0.01616,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 1.919
+  "close_odds": 1.889
  },
  {
   "key": "bcbe960e6a5b39536305f784e72be6c9|1X2|H|",
@@ -113744,13 +113744,13 @@
   "stake_kelly": 1.91,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.18006,
-  "clv": 0.03536,
+  "close_p": 0.18065,
+  "clv": 0.03872,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": false,
-  "close_odds": 5.554
+  "close_odds": 5.536
  },
  {
   "key": "aac71b496263ce2637259cbac589d7bd|1X2|H|",
@@ -113776,13 +113776,13 @@
   "stake_kelly": 10.52,
   "tier": 1,
   "confirmed": null,
-  "close_p": 0.69461,
-  "clv": 0.03497,
+  "close_p": 0.7015,
+  "clv": 0.04524,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 1.44
+  "close_odds": 1.426
  },
  {
   "key": "614e16c3fea8e90c03ccb61f5f66eea7|1X2|A|",
@@ -113815,5 +113815,69 @@
   "score": null,
   "primary": true,
   "close_odds": 2.065
+ },
+ {
+  "key": "7b8e9fbe2e01f6d226912da50200056b|1X2|A|",
+  "placed_ts": "2026-12-29T06:21:57Z",
+  "status": "open",
+  "event_id": "7b8e9fbe2e01f6d226912da50200056b",
+  "league": "E0",
+  "commence": "2026-12-29T19:30:00Z",
+  "home": "Tottenham Hotspur",
+  "away": "Brighton and Hove Albion",
+  "market": "1X2",
+  "sel": "A",
+  "point": null,
+  "label": "Brighton and Hove Albion",
+  "book": "unibet_nl",
+  "book_name": "Unibet NL",
+  "odds": 2.38,
+  "fair_odds": 2.313,
+  "p": 0.4323,
+  "edge": 0.029,
+  "edge_bfx": 0.0208,
+  "kelly": 0.00525,
+  "stake_kelly": 5.25,
+  "tier": 1,
+  "confirmed": true,
+  "close_p": 0.43235,
+  "clv": 0.02899,
+  "result": null,
+  "pnl": null,
+  "score": null,
+  "primary": false,
+  "close_odds": 2.313
+ },
+ {
+  "key": "4ab02caf3f250a3f93f2bef187c94082|1X2|H|",
+  "placed_ts": "2026-12-29T06:21:57Z",
+  "status": "open",
+  "event_id": "4ab02caf3f250a3f93f2bef187c94082",
+  "league": "E1",
+  "commence": "2026-12-29T19:45:00Z",
+  "home": "Millwall",
+  "away": "Portsmouth",
+  "market": "1X2",
+  "sel": "H",
+  "point": null,
+  "label": "Millwall",
+  "book": "leovegas_se",
+  "book_name": "LeoVegas SE",
+  "odds": 2.05,
+  "fair_odds": 1.998,
+  "p": 0.5005,
+  "edge": 0.026,
+  "edge_bfx": 0.0037,
+  "kelly": 0.00618,
+  "stake_kelly": 6.18,
+  "tier": 2,
+  "confirmed": true,
+  "close_p": 0.50047,
+  "clv": 0.02596,
+  "result": null,
+  "pnl": null,
+  "score": null,
+  "primary": true,
+  "close_odds": 1.998
  }
 ]

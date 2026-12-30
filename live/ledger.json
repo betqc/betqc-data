@@ -115219,13 +115219,13 @@
   "stake_kelly": 2.3,
   "tier": 1,
   "confirmed": null,
-  "close_p": 0.30181,
-  "clv": 0.02617,
+  "close_p": 0.29982,
+  "clv": 0.01937,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 3.313
+  "close_odds": 3.335
  },
  {
   "key": "0fbfb5212bfa372cab98c23f8177d015|1X2|H||v2",
@@ -115884,13 +115884,13 @@
   "stake_kelly": 6.19,
   "tier": 1,
   "confirmed": null,
-  "close_p": 0.5,
-  "clv": 0.0,
+  "close_p": 0.52191,
+  "clv": 0.04381,
   "result": null,
   "pnl": null,
   "score": null,
   "strategy": "v2",
-  "close_odds": 2.0
+  "close_odds": 1.916
  },
  {
   "key": "1ab7c73655a4bd8084c599fdfed40988|TOT|U|3.5",
@@ -115916,13 +115916,13 @@
   "stake_kelly": 6.19,
   "tier": 1,
   "confirmed": null,
-  "close_p": 0.5,
-  "clv": 0.0,
+  "close_p": 0.52191,
+  "clv": 0.04381,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 2.0
+  "close_odds": 1.916
  },
  {
   "key": "3a22512dccf13c475e6592e80fc898e3|TOT|O|3.5|v2",
@@ -116857,5 +116857,37 @@
   "score": null,
   "primary": false,
   "close_odds": 4.17
+ },
+ {
+  "key": "790a640b1f3643b34515321d27c49149|1X2|H|",
+  "placed_ts": "2026-12-30T19:14:00Z",
+  "status": "open",
+  "event_id": "790a640b1f3643b34515321d27c49149",
+  "league": "SC0",
+  "commence": "2026-12-30T19:45:00Z",
+  "home": "St Johnstone",
+  "away": "Hearts",
+  "market": "1X2",
+  "sel": "H",
+  "point": null,
+  "label": "St Johnstone",
+  "book": "unibet_nl",
+  "book_name": "Unibet NL",
+  "odds": 5.1,
+  "fair_odds": 4.947,
+  "p": 0.2022,
+  "edge": 0.031,
+  "edge_bfx": -0.0224,
+  "kelly": 0.00189,
+  "stake_kelly": 1.89,
+  "tier": 1,
+  "confirmed": false,
+  "close_p": 0.20216,
+  "clv": 0.03101,
+  "result": null,
+  "pnl": null,
+  "score": null,
+  "primary": true,
+  "close_odds": 4.947
  }
 ]

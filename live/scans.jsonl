@@ -4886,3 +4886,5 @@
 {"mode": "recalc", "new_bets": 0, "settled": 1, "credits_remaining": 7121, "credits_used": 2, "ts": "2026-12-30T02:50:03Z"}
 {"scan_ts": "2026-12-30T03:11:10Z", "horizon_h": 1.1666666666666665, "leagues": {"NBA": "1 matchs"}, "rows": 92, "credits_remaining": 7119, "credits_used_scan": 2, "mode": "near"}
 {"mode": "recalc", "new_bets": 0, "settled": 0, "credits_remaining": 7117, "credits_used": 2, "ts": "2026-12-30T03:22:53Z"}
+{"scan_ts": "2026-12-30T03:44:30Z", "horizon_h": 1.1666666666666665, "leagues": {"NBA": "aucun match dans l'horizon"}, "rows": 0, "credits_remaining": 7117, "credits_used_scan": 0, "mode": "near"}
+{"mode": "recalc", "new_bets": 0, "settled": 5, "credits_remaining": 7115, "credits_used": 2, "ts": "2026-12-30T03:44:31Z"}

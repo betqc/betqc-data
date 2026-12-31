@@ -115667,13 +115667,13 @@
   "stake_kelly": 5.11,
   "tier": 2,
   "confirmed": true,
-  "close_p": 0.28569,
-  "clv": 0.02848,
+  "close_p": 0.28346,
+  "clv": 0.02046,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 3.5
+  "close_odds": 3.528
  },
  {
   "key": "2b6b1e061864a59d84c05cd379520c95|1X2|A|",
@@ -115862,13 +115862,13 @@
   "stake_kelly": 8.24,
   "tier": 4,
   "confirmed": null,
-  "close_p": 0.64492,
-  "clv": 0.03188,
+  "close_p": 0.64074,
+  "clv": 0.02519,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 1.551
+  "close_odds": 1.561
  },
  {
   "key": "f965485de2969e890fa437e73a1855f3|1X2|A|",
@@ -117568,13 +117568,13 @@
   "stake_kelly": 1.0,
   "tier": 2,
   "confirmed": null,
-  "close_p": 0.18564,
-  "clv": 0.021,
+  "close_p": 0.18459,
+  "clv": 0.01523,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 5.387
+  "close_odds": 5.417
  },
  {
   "key": "5b81cd2df3e19c274d7ffdd0519c5c16|1X2|H|",
@@ -117600,13 +117600,13 @@
   "stake_kelly": 4.23,
   "tier": 2,
   "confirmed": false,
-  "close_p": 0.49268,
-  "clv": 0.00999,
+  "close_p": 0.49481,
+  "clv": 0.01436,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": false,
-  "close_odds": 2.03
+  "close_odds": 2.021
  },
  {
   "key": "c2478bdbc2c0590f4acf60d1cc4c0f04|1X2|A|",
@@ -118168,13 +118168,13 @@
   "stake_kelly": 2.81,
   "tier": 4,
   "confirmed": null,
-  "close_p": 0.33269,
-  "clv": -0.11836,
+  "close_p": 0.32571,
+  "clv": -0.13686,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 3.006
+  "close_odds": 3.07
  },
  {
   "key": "0276df663d26b2c7adf88cba58ec14d6|1X2|H|",
@@ -118441,7 +118441,7 @@
  {
   "key": "7f574a0b266a333e413928b1db45dea6|1X2|A||v2",
   "placed_ts": "2026-12-31T19:40:48Z",
-  "status": "open",
+  "status": "settled",
   "event_id": "7f574a0b266a333e413928b1db45dea6",
   "league": "NHL",
   "commence": "2026-12-31T20:10:00Z",
@@ -118464,18 +118464,14 @@
   "confirmed": null,
   "close_p": 0.4307,
   "clv": 0.03367,
-  "result": null,
-  "pnl": null,
-  "score": "2-3",
+  "result": "won",
+  "pnl": 1.4,
+  "score": "2-4",
   "strategy": "v2",
   "close_odds": 2.322,
   "close_final": true,
   "close_lead_min": 29.2,
-  "live": {
-   "score": "2-3",
-   "now": "won",
-   "ts": "2026-12-31T22:17:52Z"
-  }
+  "settled_ts": "2026-12-31T22:51:16Z"
  },
  {
   "key": "66abf40b523ff6a4121e1f6b3576635e|1X2|H||v2",
@@ -118515,7 +118511,7 @@
  {
   "key": "7f574a0b266a333e413928b1db45dea6|1X2|A|",
   "placed_ts": "2026-12-31T19:40:48Z",
-  "status": "open",
+  "status": "settled",
   "event_id": "7f574a0b266a333e413928b1db45dea6",
   "league": "NHL",
   "commence": "2026-12-31T20:10:00Z",
@@ -118538,18 +118534,14 @@
   "confirmed": null,
   "close_p": 0.4307,
   "clv": 0.03367,
-  "result": null,
-  "pnl": null,
-  "score": "2-3",
+  "result": "won",
+  "pnl": 1.4,
+  "score": "2-4",
   "primary": true,
   "close_odds": 2.322,
   "close_final": true,
   "close_lead_min": 29.2,
-  "live": {
-   "score": "2-3",
-   "now": "won",
-   "ts": "2026-12-31T22:17:52Z"
-  }
+  "settled_ts": "2026-12-31T22:51:16Z"
  },
  {
   "key": "66abf40b523ff6a4121e1f6b3576635e|1X2|H|",

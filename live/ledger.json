@@ -119412,9 +119412,16 @@
   "clv": 0.15755,
   "result": null,
   "pnl": null,
-  "score": null,
+  "score": "7-6",
   "primary": true,
-  "close_odds": 5.874
+  "close_odds": 5.874,
+  "close_final": true,
+  "close_lead_min": 5.8,
+  "live": {
+   "score": "7-6",
+   "now": "won",
+   "ts": "2027-01-01T22:15:30Z"
+  }
  },
  {
   "key": "1bc2adecf74f1d68e8e32c5d96fdba5b|1X2|H||v2",

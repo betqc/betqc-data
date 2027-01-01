@@ -5024,3 +5024,5 @@
 {"mode": "recalc", "new_bets": 0, "settled": 3, "credits_remaining": 19852, "credits_used": 2, "ts": "2027-01-01T14:35:26Z"}
 {"scan_ts": "2027-01-01T14:57:39Z", "horizon_h": 24, "leagues": {"E2": "aucun match dans l'horizon", "E3": "aucun match dans l'horizon", "E0": "2 matchs", "NHL": "5 matchs, 5 en 3 issues", "NBA": "6 matchs"}, "rows": 1247, "credits_remaining": 19841, "credits_used_scan": 11, "mode": "near+mid"}
 {"scan_ts": "2027-01-01T14:58:54Z", "horizon_h": 1.1666666666666665, "leagues": {"E2": "aucun match dans l'horizon", "E3": "aucun match dans l'horizon"}, "rows": 0, "credits_remaining": 19841, "credits_used_scan": 0, "mode": "near"}
+{"scan_ts": "2027-01-01T15:09:55Z", "horizon_h": 24, "leagues": {"SP1": "1 matchs", "SP2": "1 matchs"}, "rows": 185, "credits_remaining": 19837, "credits_used_scan": 4, "mode": "mid"}
+{"mode": "recalc", "new_bets": 0, "settled": 0, "credits_remaining": 19831, "credits_used": 6, "ts": "2027-01-01T15:09:56Z"}

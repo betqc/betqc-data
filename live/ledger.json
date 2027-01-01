@@ -117836,13 +117836,13 @@
   "stake_kelly": 22.63,
   "tier": 1,
   "confirmed": null,
-  "close_p": 0.42123,
-  "clv": 0.15839,
+  "close_p": 0.41911,
+  "clv": 0.15254,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 2.374
+  "close_odds": 2.386
  },
  {
   "key": "6776264263d5e568f589adf3611aea7b|1X2|A|",
@@ -119235,9 +119235,16 @@
   "clv": 0.02413,
   "result": null,
   "pnl": null,
-  "score": null,
+  "score": "0-0",
   "strategy": "v2",
-  "close_odds": 1.953
+  "close_odds": 1.953,
+  "close_final": true,
+  "close_lead_min": 34.0,
+  "live": {
+   "score": "0-0",
+   "now": "won",
+   "ts": "2027-01-01T12:31:31Z"
+  }
  },
  {
   "key": "3db4d9ab526996b32653b5a59ab623f0|TOT|U|2.5",
@@ -119267,9 +119274,16 @@
   "clv": 0.02413,
   "result": null,
   "pnl": null,
-  "score": null,
+  "score": "0-0",
   "primary": true,
-  "close_odds": 1.953
+  "close_odds": 1.953,
+  "close_final": true,
+  "close_lead_min": 34.0,
+  "live": {
+   "score": "0-0",
+   "now": "won",
+   "ts": "2027-01-01T12:31:31Z"
+  }
  },
  {
   "key": "3db4d9ab526996b32653b5a59ab623f0|1X2|H|",
@@ -119299,8 +119313,15 @@
   "clv": 0.02111,
   "result": null,
   "pnl": null,
-  "score": null,
+  "score": "0-0",
   "primary": true,
-  "close_odds": 3.477
+  "close_odds": 3.477,
+  "close_final": true,
+  "close_lead_min": 34.0,
+  "live": {
+   "score": "0-0",
+   "now": "lost",
+   "ts": "2027-01-01T12:31:31Z"
+  }
  }
 ]

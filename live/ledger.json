@@ -115699,13 +115699,13 @@
   "stake_kelly": 5.79,
   "tier": 3,
   "confirmed": null,
-  "close_p": 0.4571,
-  "clv": 0.13361,
+  "close_p": 0.46168,
+  "clv": 0.14496,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 2.188
+  "close_odds": 2.166
  },
  {
   "key": "9efcfab98311d6391e2fb8971c859cfe|1X2|H|",
@@ -115731,13 +115731,13 @@
   "stake_kelly": 3.77,
   "tier": 4,
   "confirmed": null,
-  "close_p": 0.33499,
-  "clv": 0.05521,
+  "close_p": 0.3344,
+  "clv": 0.05337,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 2.985
+  "close_odds": 2.99
  },
  {
   "key": "efea37119b47c9fcab3f8bf10e977e57|1X2|H|",
@@ -115763,13 +115763,13 @@
   "stake_kelly": 5.85,
   "tier": 4,
   "confirmed": null,
-  "close_p": 0.46345,
-  "clv": -0.03603,
+  "close_p": 0.47023,
+  "clv": -0.02192,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 2.158
+  "close_odds": 2.127
  },
  {
   "key": "4e10de9a396f152d6bb6b718c7a30d2f|1X2|A|",
@@ -115830,13 +115830,13 @@
   "stake_kelly": 6.29,
   "tier": 1,
   "confirmed": false,
-  "close_p": 0.52287,
-  "clv": -0.03793,
+  "close_p": 0.52845,
+  "clv": -0.02766,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 1.913
+  "close_odds": 1.892
  },
  {
   "key": "58583cd5087562661872175869e8ae3b|1X2|H|",
@@ -115862,8 +115862,8 @@
   "stake_kelly": 8.24,
   "tier": 4,
   "confirmed": null,
-  "close_p": 0.63864,
-  "clv": 0.02182,
+  "close_p": 0.63857,
+  "clv": 0.0217,
   "result": null,
   "pnl": null,
   "score": null,
@@ -116651,13 +116651,13 @@
   "stake_kelly": 2.36,
   "tier": 3,
   "confirmed": null,
-  "close_p": 0.31144,
-  "clv": -0.00339,
+  "close_p": 0.28827,
+  "clv": -0.07754,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 3.211
+  "close_odds": 3.469
  },
  {
   "key": "0adfaae378e6b3c226a470a9b771409e|1X2|H|",
@@ -116715,13 +116715,13 @@
   "stake_kelly": 6.45,
   "tier": 1,
   "confirmed": false,
-  "close_p": 0.5386,
-  "clv": -0.06822,
+  "close_p": 0.5354,
+  "clv": -0.07375,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 1.857
+  "close_odds": 1.868
  },
  {
   "key": "b177e05c48833c136e845f4aa1fb115c|1X2|D|",
@@ -116779,13 +116779,13 @@
   "stake_kelly": 3.28,
   "tier": 4,
   "confirmed": null,
-  "close_p": 0.43335,
-  "clv": -0.02497,
+  "close_p": 0.43313,
+  "clv": -0.02546,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 2.308
+  "close_odds": 2.309
  },
  {
   "key": "dd26c58d8d16d61459d2f466db206ed5|1X2|A||v2",
@@ -117536,13 +117536,13 @@
   "stake_kelly": 1.4,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.23329,
-  "clv": 0.00316,
+  "close_p": 0.23552,
+  "clv": 0.01272,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": false,
-  "close_odds": 4.286
+  "close_odds": 4.246
  },
  {
   "key": "8cc0bbc69d1a1b718352a3202ab8fee9|1X2|H|",
@@ -118156,13 +118156,13 @@
   "stake_kelly": 2.81,
   "tier": 4,
   "confirmed": null,
-  "close_p": 0.32639,
-  "clv": -0.13507,
+  "close_p": 0.32505,
+  "clv": -0.13863,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 3.064
+  "close_odds": 3.076
  },
  {
   "key": "0276df663d26b2c7adf88cba58ec14d6|1X2|H|",
@@ -118590,13 +118590,13 @@
   "stake_kelly": 1.4,
   "tier": 1,
   "confirmed": false,
-  "close_p": 0.20809,
-  "clv": 0.04047,
+  "close_p": 0.20117,
+  "clv": 0.00586,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": false,
-  "close_odds": 4.806
+  "close_odds": 4.971
  },
  {
   "key": "6c6e37e9f543534624f7d133c221021f|1X2|A|",
@@ -118878,13 +118878,13 @@
   "stake_kelly": 2.46,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.26904,
-  "clv": -0.00455,
+  "close_p": 0.27038,
+  "clv": 0.00041,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": false,
-  "close_odds": 3.717
+  "close_odds": 3.698
  },
  {
   "key": "69cac53d669bdd8b4f232c9a95a51e4a|1X2|H||v2",
@@ -118910,8 +118910,8 @@
   "stake_kelly": 7.6,
   "tier": 3,
   "confirmed": true,
-  "close_p": 0.38466,
-  "clv": 0.07705,
+  "close_p": 0.38467,
+  "clv": 0.07708,
   "result": null,
   "pnl": null,
   "score": null,
@@ -118942,13 +118942,13 @@
   "stake_kelly": 4.86,
   "tier": 3,
   "confirmed": true,
-  "close_p": 0.4571,
-  "clv": 0.06047,
+  "close_p": 0.46168,
+  "clv": 0.07109,
   "result": null,
   "pnl": null,
   "score": null,
   "strategy": "v2",
-  "close_odds": 2.188
+  "close_odds": 2.166
  },
  {
   "key": "492547ec98d3a41f3820acf0f0735516|1X2|A||v2",
@@ -118974,13 +118974,13 @@
   "stake_kelly": 3.79,
   "tier": 3,
   "confirmed": true,
-  "close_p": 0.383,
-  "clv": 0.00728,
+  "close_p": 0.39602,
+  "clv": 0.04153,
   "result": null,
   "pnl": null,
   "score": null,
   "strategy": "v2",
-  "close_odds": 2.611
+  "close_odds": 2.525
  },
  {
   "key": "f965485de2969e890fa437e73a1855f3|TOT|U|2.5|v2",
@@ -119070,8 +119070,8 @@
   "stake_kelly": 7.6,
   "tier": 3,
   "confirmed": true,
-  "close_p": 0.38466,
-  "clv": 0.07705,
+  "close_p": 0.38467,
+  "clv": 0.07708,
   "result": null,
   "pnl": null,
   "score": null,
@@ -119103,8 +119103,8 @@
   "stake_kelly": 7.6,
   "tier": 3,
   "confirmed": true,
-  "close_p": 0.38466,
-  "clv": 0.07705,
+  "close_p": 0.38467,
+  "clv": 0.07708,
   "result": null,
   "pnl": null,
   "score": null,
@@ -119135,13 +119135,13 @@
   "stake_kelly": 3.79,
   "tier": 3,
   "confirmed": true,
-  "close_p": 0.383,
-  "clv": 0.00728,
+  "close_p": 0.39602,
+  "clv": 0.04153,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 2.611
+  "close_odds": 2.525
  },
  {
   "key": "f965485de2969e890fa437e73a1855f3|TOT|U|2.5",
@@ -119323,5 +119323,37 @@
    "now": "lost",
    "ts": "2027-01-01T12:31:31Z"
   }
+ },
+ {
+  "key": "6aaf2faa33b42f9639075b084d480ddb|1X2|H|",
+  "placed_ts": "2027-01-01T12:54:49Z",
+  "status": "open",
+  "event_id": "6aaf2faa33b42f9639075b084d480ddb",
+  "league": "NBA",
+  "commence": "2027-01-01T22:10:00Z",
+  "home": "Washington Wizards",
+  "away": "San Antonio Spurs",
+  "market": "1X2",
+  "sel": "H",
+  "point": null,
+  "label": "Washington Wizards",
+  "book": "coolbet",
+  "book_name": "Coolbet",
+  "odds": 6.8,
+  "fair_odds": 6.66,
+  "p": 0.1501,
+  "edge": 0.021,
+  "edge_bfx": -0.0414,
+  "kelly": 0.0009,
+  "stake_kelly": 0.9,
+  "tier": 1,
+  "confirmed": false,
+  "close_p": 0.15014,
+  "clv": 0.02097,
+  "result": null,
+  "pnl": null,
+  "score": null,
+  "primary": true,
+  "close_odds": 6.66
  }
 ]

@@ -115699,13 +115699,13 @@
   "stake_kelly": 5.79,
   "tier": 3,
   "confirmed": null,
-  "close_p": 0.46168,
-  "clv": 0.14496,
+  "close_p": 0.41155,
+  "clv": 0.02064,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 2.166
+  "close_odds": 2.43
  },
  {
   "key": "9efcfab98311d6391e2fb8971c859cfe|1X2|H|",
@@ -115731,13 +115731,13 @@
   "stake_kelly": 3.77,
   "tier": 4,
   "confirmed": null,
-  "close_p": 0.3344,
-  "clv": 0.05337,
+  "close_p": 0.3393,
+  "clv": 0.06879,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 2.99
+  "close_odds": 2.947
  },
  {
   "key": "efea37119b47c9fcab3f8bf10e977e57|1X2|H|",
@@ -115862,13 +115862,13 @@
   "stake_kelly": 8.24,
   "tier": 4,
   "confirmed": null,
-  "close_p": 0.63857,
-  "clv": 0.0217,
+  "close_p": 0.5798,
+  "clv": -0.07232,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 1.566
+  "close_odds": 1.725
  },
  {
   "key": "f965485de2969e890fa437e73a1855f3|1X2|A|",
@@ -116651,13 +116651,13 @@
   "stake_kelly": 2.36,
   "tier": 3,
   "confirmed": null,
-  "close_p": 0.28827,
-  "clv": -0.07754,
+  "close_p": 0.31672,
+  "clv": 0.0135,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 3.469
+  "close_odds": 3.157
  },
  {
   "key": "0adfaae378e6b3c226a470a9b771409e|1X2|H|",
@@ -116779,13 +116779,13 @@
   "stake_kelly": 3.28,
   "tier": 4,
   "confirmed": null,
-  "close_p": 0.43313,
-  "clv": -0.02546,
+  "close_p": 0.39737,
+  "clv": -0.10592,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 2.309
+  "close_odds": 2.517
  },
  {
   "key": "dd26c58d8d16d61459d2f466db206ed5|1X2|A||v2",
@@ -118156,13 +118156,13 @@
   "stake_kelly": 2.81,
   "tier": 4,
   "confirmed": null,
-  "close_p": 0.32505,
-  "clv": -0.13863,
+  "close_p": 0.32122,
+  "clv": -0.14876,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 3.076
+  "close_odds": 3.113
  },
  {
   "key": "0276df663d26b2c7adf88cba58ec14d6|1X2|H|",
@@ -118910,13 +118910,13 @@
   "stake_kelly": 7.6,
   "tier": 3,
   "confirmed": true,
-  "close_p": 0.38467,
-  "clv": 0.07708,
+  "close_p": 0.37817,
+  "clv": 0.05888,
   "result": null,
   "pnl": null,
   "score": null,
   "strategy": "v2",
-  "close_odds": 2.6
+  "close_odds": 2.644
  },
  {
   "key": "2b6b1e061864a59d84c05cd379520c95|1X2|A||v2",
@@ -118942,13 +118942,13 @@
   "stake_kelly": 4.86,
   "tier": 3,
   "confirmed": true,
-  "close_p": 0.46168,
-  "clv": 0.07109,
+  "close_p": 0.41155,
+  "clv": -0.04521,
   "result": null,
   "pnl": null,
   "score": null,
   "strategy": "v2",
-  "close_odds": 2.166
+  "close_odds": 2.43
  },
  {
   "key": "492547ec98d3a41f3820acf0f0735516|1X2|A||v2",
@@ -118974,13 +118974,13 @@
   "stake_kelly": 3.79,
   "tier": 3,
   "confirmed": true,
-  "close_p": 0.39602,
-  "clv": 0.04153,
+  "close_p": 0.43224,
+  "clv": 0.1368,
   "result": null,
   "pnl": null,
   "score": null,
   "strategy": "v2",
-  "close_odds": 2.525
+  "close_odds": 2.314
  },
  {
   "key": "f965485de2969e890fa437e73a1855f3|TOT|U|2.5|v2",
@@ -119070,13 +119070,13 @@
   "stake_kelly": 7.6,
   "tier": 3,
   "confirmed": true,
-  "close_p": 0.38467,
-  "clv": 0.07708,
+  "close_p": 0.37817,
+  "clv": 0.05888,
   "result": null,
   "pnl": null,
   "score": null,
   "strategy": "qc",
-  "close_odds": 2.6,
+  "close_odds": 2.644,
   "alerted": true
  },
  {
@@ -119103,13 +119103,13 @@
   "stake_kelly": 7.6,
   "tier": 3,
   "confirmed": true,
-  "close_p": 0.38467,
-  "clv": 0.07708,
+  "close_p": 0.37817,
+  "clv": 0.05888,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 2.6
+  "close_odds": 2.644
  },
  {
   "key": "492547ec98d3a41f3820acf0f0735516|1X2|A|",
@@ -119135,13 +119135,13 @@
   "stake_kelly": 3.79,
   "tier": 3,
   "confirmed": true,
-  "close_p": 0.39602,
-  "clv": 0.04153,
+  "close_p": 0.43224,
+  "clv": 0.1368,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 2.525
+  "close_odds": 2.314
  },
  {
   "key": "f965485de2969e890fa437e73a1855f3|TOT|U|2.5",
@@ -119515,5 +119515,37 @@
   "score": null,
   "primary": true,
   "close_odds": 2.2
+ },
+ {
+  "key": "58583cd5087562661872175869e8ae3b|1X2|A|",
+  "placed_ts": "2027-01-01T14:24:37Z",
+  "status": "open",
+  "event_id": "58583cd5087562661872175869e8ae3b",
+  "league": "E3",
+  "commence": "2027-01-01T15:00:00Z",
+  "home": "Walsall",
+  "away": "Cheltenham Town",
+  "market": "1X2",
+  "sel": "A",
+  "point": null,
+  "label": "Cheltenham Town",
+  "book": "miseojeu",
+  "book_name": "Mise-o-jeu",
+  "odds": 4.75,
+  "fair_odds": 4.596,
+  "p": 0.2176,
+  "edge": 0.0336,
+  "edge_bfx": 0.0329,
+  "kelly": 0.00224,
+  "stake_kelly": 2.24,
+  "tier": 4,
+  "confirmed": true,
+  "close_p": 0.21759,
+  "clv": 0.03356,
+  "result": null,
+  "pnl": null,
+  "score": null,
+  "primary": false,
+  "close_odds": 4.596
  }
 ]

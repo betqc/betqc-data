@@ -118064,13 +118064,13 @@
   "stake_kelly": 2.4,
   "tier": 2,
   "confirmed": null,
-  "close_p": 0.20765,
-  "clv": -0.0656,
+  "close_p": 0.22057,
+  "clv": -0.00744,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 4.816
+  "close_odds": 4.534
  },
  {
   "key": "c44277ff0597923c6275930c59af3302|1X2|A|",
@@ -119793,13 +119793,13 @@
   "stake_kelly": 2.72,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.18643,
-  "clv": 0.02537,
+  "close_p": 0.19196,
+  "clv": 0.05579,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 5.364
+  "close_odds": 5.209
  },
  {
   "key": "c2478bdbc2c0590f4acf60d1cc4c0f04|1X2|D|",
@@ -119899,13 +119899,13 @@
   "stake_kelly": 3.45,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.45063,
-  "clv": 0.03195,
+  "close_p": 0.43623,
+  "clv": -0.00104,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 2.219
+  "close_odds": 2.292
  },
  {
   "key": "6776264263d5e568f589adf3611aea7b|1X2|D|",
@@ -121162,13 +121162,13 @@
   "stake_kelly": 3.87,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.45063,
-  "clv": 0.00041,
+  "close_p": 0.43623,
+  "clv": -0.03157,
   "result": null,
   "pnl": null,
   "score": null,
   "strategy": "v2",
-  "close_odds": 2.219
+  "close_odds": 2.292
  },
  {
   "key": "0adfaae378e6b3c226a470a9b771409e|TOT|O|3.5|v2",
@@ -121305,13 +121305,13 @@
   "stake_kelly": 3.87,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.45063,
-  "clv": 0.00041,
+  "close_p": 0.43623,
+  "clv": -0.03157,
   "result": null,
   "pnl": null,
   "score": null,
   "strategy": "qc",
-  "close_odds": 2.219,
+  "close_odds": 2.292,
   "alerted": true
  },
  {
@@ -121709,13 +121709,13 @@
   "stake_kelly": 2.37,
   "tier": 1,
   "confirmed": false,
-  "close_p": 0.26675,
-  "clv": 0.02698,
+  "close_p": 0.25658,
+  "clv": -0.01217,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": false,
-  "close_odds": 3.749
+  "close_odds": 3.897
  },
  {
   "key": "906346f7b6b9a79b8e1995cdcbfc8120|1X2|H|",

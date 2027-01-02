@@ -5111,3 +5111,5 @@
 {"scan_ts": "2027-01-02T14:39:40Z", "horizon_h": 1.1666666666666665, "leagues": {"SP1": "1 matchs", "SP2": "1 matchs"}, "rows": 186, "credits_remaining": 19340, "credits_used_scan": 4, "mode": "near"}
 {"mode": "recalc", "new_bets": 0, "settled": 0, "credits_remaining": 19338, "credits_used": 2, "ts": "2027-01-02T14:39:42Z"}
 {"mode": "recalc", "new_bets": 0, "settled": 0, "credits_remaining": 19334, "credits_used": 4, "ts": "2027-01-02T14:50:18Z"}
+{"scan_ts": "2027-01-02T15:00:53Z", "horizon_h": 1.1666666666666665, "leagues": {"SC0": "1 matchs"}, "rows": 88, "credits_remaining": 19332, "credits_used_scan": 2, "mode": "near"}
+{"mode": "recalc", "new_bets": 1, "settled": 4, "credits_remaining": 19320, "credits_used": 12, "ts": "2027-01-02T15:00:54Z"}

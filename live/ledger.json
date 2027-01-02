@@ -120797,15 +120797,15 @@
   "clv": 0.03544,
   "result": null,
   "pnl": null,
-  "score": "1-1",
+  "score": "2-1",
   "primary": true,
   "close_odds": 3.042,
   "close_final": true,
   "close_lead_min": 3.1,
   "live": {
-   "score": "1-1",
-   "now": "won",
-   "ts": "2027-01-02T12:12:47Z"
+   "score": "2-1",
+   "now": "lost",
+   "ts": "2027-01-02T12:45:26Z"
   }
  },
  {
@@ -121320,15 +121320,15 @@
   "clv": 0.00857,
   "result": null,
   "pnl": null,
-  "score": "1-1",
+  "score": "2-1",
   "strategy": "v2",
   "close_odds": 1.933,
   "close_final": true,
   "close_lead_min": 3.1,
   "live": {
-   "score": "1-1",
-   "now": "push",
-   "ts": "2027-01-02T12:12:47Z"
+   "score": "2-1",
+   "now": "won",
+   "ts": "2027-01-02T12:45:26Z"
   }
  },
  {
@@ -121359,15 +121359,15 @@
   "clv": 0.00857,
   "result": null,
   "pnl": null,
-  "score": "1-1",
+  "score": "2-1",
   "primary": true,
   "close_odds": 1.933,
   "close_final": true,
   "close_lead_min": 3.1,
   "live": {
-   "score": "1-1",
-   "now": "push",
-   "ts": "2027-01-02T12:12:47Z"
+   "score": "2-1",
+   "now": "won",
+   "ts": "2027-01-02T12:45:26Z"
   }
  },
  {

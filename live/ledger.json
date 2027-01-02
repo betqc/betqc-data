@@ -119728,7 +119728,7 @@
  {
   "key": "fd7f1e2627194d4c3aac56e52b2313f2|1X2|A|",
   "placed_ts": "2027-01-01T16:51:08Z",
-  "status": "open",
+  "status": "settled",
   "event_id": "fd7f1e2627194d4c3aac56e52b2313f2",
   "league": "NBA",
   "commence": "2027-01-02T00:40:00Z",
@@ -119751,18 +119751,14 @@
   "confirmed": true,
   "close_p": 0.30159,
   "clv": 0.0254,
-  "result": null,
-  "pnl": null,
-  "score": "108-93",
+  "result": "lost",
+  "pnl": -1.0,
+  "score": "119-104",
   "primary": true,
   "close_odds": 3.316,
   "close_final": true,
   "close_lead_min": 31.8,
-  "live": {
-   "score": "108-93",
-   "now": "lost",
-   "ts": "2027-01-02T02:47:14Z"
-  }
+  "settled_ts": "2027-01-02T03:20:28Z"
  },
  {
   "key": "abc1f8407d11fdad443f46c5e26ae3ed|1X2|H|",

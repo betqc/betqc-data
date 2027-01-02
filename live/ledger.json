@@ -116654,15 +116654,15 @@
   "clv": 0.04312,
   "result": null,
   "pnl": null,
-  "score": "2-1",
+  "score": "3-1",
   "primary": true,
   "close_odds": 2.061,
   "close_final": true,
   "close_lead_min": 29.7,
   "live": {
-   "score": "2-1",
+   "score": "3-1",
    "now": "lost",
-   "ts": "2027-01-02T14:39:46Z"
+   "ts": "2027-01-02T15:13:12Z"
   }
  },
  {
@@ -117712,13 +117712,13 @@
   "stake_kelly": 2.18,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.3532,
-  "clv": 0.0278,
+  "close_p": 0.32624,
+  "clv": -0.05063,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 2.831
+  "close_odds": 3.065
  },
  {
   "key": "4090dc4cb10ca182aaeceebaf1ec4eea|1X2|H|",
@@ -118445,15 +118445,15 @@
   "clv": -0.00079,
   "result": null,
   "pnl": null,
-  "score": "2-1",
+  "score": "3-1",
   "primary": false,
   "close_odds": 3.753,
   "close_final": true,
   "close_lead_min": 29.7,
   "live": {
-   "score": "2-1",
+   "score": "3-1",
    "now": "won",
-   "ts": "2027-01-02T14:39:46Z"
+   "ts": "2027-01-02T15:13:12Z"
   }
  },
  {
@@ -119743,7 +119743,7 @@
   "live": {
    "score": "1-1",
    "now": "won",
-   "ts": "2027-01-02T14:39:46Z"
+   "ts": "2027-01-02T15:13:12Z"
   }
  },
  {
@@ -119802,13 +119802,13 @@
   "stake_kelly": 3.29,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.3,
-  "clv": 0.05,
+  "close_p": 0.31968,
+  "clv": 0.11889,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": false,
-  "close_odds": 3.333
+  "close_odds": 3.128
  },
  {
   "key": "fd7f1e2627194d4c3aac56e52b2313f2|1X2|A|",
@@ -120764,7 +120764,7 @@
   "live": {
    "score": "1-1",
    "now": "lost",
-   "ts": "2027-01-02T14:39:46Z"
+   "ts": "2027-01-02T15:13:12Z"
   }
  },
  {
@@ -120884,7 +120884,7 @@
   "live": {
    "score": "1-1",
    "now": "lost",
-   "ts": "2027-01-02T14:39:46Z"
+   "ts": "2027-01-02T15:13:12Z"
   }
  },
  {
@@ -121061,7 +121061,7 @@
   "live": {
    "score": "1-1",
    "now": "lost",
-   "ts": "2027-01-02T14:39:46Z"
+   "ts": "2027-01-02T15:13:12Z"
   }
  },
  {
@@ -121735,15 +121735,15 @@
   "clv": 0.01832,
   "result": null,
   "pnl": null,
-  "score": "2-1",
+  "score": "3-1",
   "primary": false,
   "close_odds": 4.026,
   "close_final": true,
   "close_lead_min": 29.7,
   "live": {
-   "score": "2-1",
+   "score": "3-1",
    "now": "lost",
-   "ts": "2027-01-02T14:39:46Z"
+   "ts": "2027-01-02T15:13:12Z"
   }
  },
  {
@@ -121776,6 +121776,105 @@
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 2.947
+  "close_odds": 2.947,
+  "close_final": true,
+  "close_lead_min": 3.1
+ },
+ {
+  "key": "c2478bdbc2c0590f4acf60d1cc4c0f04|TOT|U|2|v2",
+  "placed_ts": "2027-01-02T15:13:08Z",
+  "status": "open",
+  "event_id": "c2478bdbc2c0590f4acf60d1cc4c0f04",
+  "league": "SP1",
+  "commence": "2027-01-02T15:20:00Z",
+  "home": "Levante",
+  "away": "Valencia",
+  "market": "TOT",
+  "sel": "U",
+  "point": 2.0,
+  "label": "Moins de 2",
+  "book": "coolbet",
+  "book_name": "Coolbet",
+  "odds": 2.24,
+  "fair_odds": 2.148,
+  "p": 0.4656,
+  "edge": 0.043,
+  "edge_bfx": null,
+  "kelly": 0.00867,
+  "stake_kelly": 8.67,
+  "tier": 1,
+  "confirmed": null,
+  "close_p": 0.46562,
+  "clv": 0.04298,
+  "result": null,
+  "pnl": null,
+  "score": null,
+  "strategy": "v2",
+  "close_odds": 2.148
+ },
+ {
+  "key": "c2478bdbc2c0590f4acf60d1cc4c0f04|TOT|U|2|qc",
+  "placed_ts": "2027-01-02T15:13:08Z",
+  "status": "open",
+  "event_id": "c2478bdbc2c0590f4acf60d1cc4c0f04",
+  "league": "SP1",
+  "commence": "2027-01-02T15:20:00Z",
+  "home": "Levante",
+  "away": "Valencia",
+  "market": "TOT",
+  "sel": "U",
+  "point": 2.0,
+  "label": "Moins de 2",
+  "book": "coolbet",
+  "book_name": "Coolbet",
+  "odds": 2.24,
+  "fair_odds": 2.148,
+  "p": 0.4656,
+  "edge": 0.043,
+  "edge_bfx": null,
+  "kelly": 0.00867,
+  "stake_kelly": 8.67,
+  "tier": 1,
+  "confirmed": null,
+  "close_p": 0.46562,
+  "clv": 0.04298,
+  "result": null,
+  "pnl": null,
+  "score": null,
+  "strategy": "qc",
+  "close_odds": 2.148,
+  "alerted": true
+ },
+ {
+  "key": "c2478bdbc2c0590f4acf60d1cc4c0f04|TOT|U|2",
+  "placed_ts": "2027-01-02T15:13:08Z",
+  "status": "open",
+  "event_id": "c2478bdbc2c0590f4acf60d1cc4c0f04",
+  "league": "SP1",
+  "commence": "2027-01-02T15:20:00Z",
+  "home": "Levante",
+  "away": "Valencia",
+  "market": "TOT",
+  "sel": "U",
+  "point": 2.0,
+  "label": "Moins de 2",
+  "book": "coolbet",
+  "book_name": "Coolbet",
+  "odds": 2.24,
+  "fair_odds": 2.148,
+  "p": 0.4656,
+  "edge": 0.043,
+  "edge_bfx": null,
+  "kelly": 0.00867,
+  "stake_kelly": 8.67,
+  "tier": 1,
+  "confirmed": null,
+  "close_p": 0.46562,
+  "clv": 0.04298,
+  "result": null,
+  "pnl": null,
+  "score": null,
+  "primary": false,
+  "close_odds": 2.148
  }
 ]

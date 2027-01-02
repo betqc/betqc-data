@@ -116647,13 +116647,13 @@
   "stake_kelly": 5.9,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.48029,
-  "clv": 0.03263,
+  "close_p": 0.48517,
+  "clv": 0.04312,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 2.082
+  "close_odds": 2.061
  },
  {
   "key": "e708da29846b3efc546729c5d019bff5|1X2|H|",
@@ -118419,13 +118419,13 @@
   "stake_kelly": 1.39,
   "tier": 1,
   "confirmed": false,
-  "close_p": 0.26942,
-  "clv": 0.01034,
+  "close_p": 0.26646,
+  "clv": -0.00079,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": false,
-  "close_odds": 3.712
+  "close_odds": 3.753
  },
  {
   "key": "b99000fb6de5782563a48e05c5a88e8c|1X2|A||v2",
@@ -119688,13 +119688,13 @@
   "stake_kelly": 1.94,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.28835,
-  "clv": -0.00519,
+  "close_p": 0.29671,
+  "clv": 0.02366,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": true,
-  "close_odds": 3.468
+  "close_odds": 3.37
  },
  {
   "key": "34def6f4750119856258d02831d6c9ea|1X2|A|",
@@ -120658,13 +120658,13 @@
   "stake_kelly": 2.8,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.41704,
-  "clv": -0.01162,
+  "close_p": 0.40841,
+  "clv": -0.03206,
   "result": null,
   "pnl": null,
   "score": null,
   "strategy": "v2",
-  "close_odds": 2.398
+  "close_odds": 2.449
  },
  {
   "key": "cada5c8a52a62c6c13d3afe23ca1b4c5|TOT|U|2.5|qc",
@@ -120756,13 +120756,13 @@
   "stake_kelly": 2.8,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.41704,
-  "clv": -0.01162,
+  "close_p": 0.40841,
+  "clv": -0.03206,
   "result": null,
   "pnl": null,
   "score": null,
   "strategy": "qc",
-  "close_odds": 2.398,
+  "close_odds": 2.449,
   "alerted": true
  },
  {
@@ -120800,7 +120800,7 @@
  {
   "key": "af77ba575e7ab544baf7f063b89d1d3c|1X2|D|",
   "placed_ts": "2027-01-02T07:04:26Z",
-  "status": "open",
+  "status": "settled",
   "event_id": "af77ba575e7ab544baf7f063b89d1d3c",
   "league": "I1",
   "commence": "2027-01-02T11:30:00Z",
@@ -120823,18 +120823,14 @@
   "confirmed": true,
   "close_p": 0.32871,
   "clv": 0.03544,
-  "result": null,
-  "pnl": null,
+  "result": "lost",
+  "pnl": -1.0,
   "score": "2-1",
   "primary": true,
   "close_odds": 3.042,
   "close_final": true,
   "close_lead_min": 3.1,
-  "live": {
-   "score": "2-1",
-   "now": "lost",
-   "ts": "2027-01-02T13:19:36Z"
-  }
+  "settled_ts": "2027-01-02T13:30:26Z"
  },
  {
   "key": "cada5c8a52a62c6c13d3afe23ca1b4c5|TOT|U|2.5",
@@ -120924,13 +120920,13 @@
   "stake_kelly": 2.8,
   "tier": 1,
   "confirmed": true,
-  "close_p": 0.41704,
-  "clv": -0.01162,
+  "close_p": 0.40841,
+  "clv": -0.03206,
   "result": null,
   "pnl": null,
   "score": null,
   "primary": false,
-  "close_odds": 2.398
+  "close_odds": 2.449
  },
  {
   "key": "8f6ffa84b862696e58ac925c172d29dc|1X2|H||v2",
@@ -121323,7 +121319,7 @@
  {
   "key": "af77ba575e7ab544baf7f063b89d1d3c|TOT|O|2|v2",
   "placed_ts": "2027-01-02T10:53:01Z",
-  "status": "open",
+  "status": "settled",
   "event_id": "af77ba575e7ab544baf7f063b89d1d3c",
   "league": "I1",
   "commence": "2027-01-02T11:30:00Z",
@@ -121346,23 +121342,19 @@
   "confirmed": null,
   "close_p": 0.51722,
   "clv": 0.00857,
-  "result": null,
-  "pnl": null,
+  "result": "won",
+  "pnl": 0.95,
   "score": "2-1",
   "strategy": "v2",
   "close_odds": 1.933,
   "close_final": true,
   "close_lead_min": 3.1,
-  "live": {
-   "score": "2-1",
-   "now": "won",
-   "ts": "2027-01-02T13:19:36Z"
-  }
+  "settled_ts": "2027-01-02T13:30:26Z"
  },
  {
   "key": "af77ba575e7ab544baf7f063b89d1d3c|TOT|O|2",
   "placed_ts": "2027-01-02T10:53:01Z",
-  "status": "open",
+  "status": "settled",
   "event_id": "af77ba575e7ab544baf7f063b89d1d3c",
   "league": "I1",
   "commence": "2027-01-02T11:30:00Z",
@@ -121385,18 +121377,14 @@
   "confirmed": null,
   "close_p": 0.51722,
   "clv": 0.00857,
-  "result": null,
-  "pnl": null,
+  "result": "won",
+  "pnl": 0.95,
   "score": "2-1",
   "primary": true,
   "close_odds": 1.933,
   "close_final": true,
   "close_lead_min": 3.1,
-  "live": {
-   "score": "2-1",
-   "now": "won",
-   "ts": "2027-01-02T13:19:36Z"
-  }
+  "settled_ts": "2027-01-02T13:30:26Z"
  },
  {
   "key": "65fb374c9824e5fc73c075002d5bf2d9|1X2|H||v2",
@@ -121526,5 +121514,37 @@
   "score": null,
   "primary": true,
   "close_odds": 3.685
+ },
+ {
+  "key": "19cd4e77eb4b0ccc0a46af26273d2cc6|1X2|D|",
+  "placed_ts": "2027-01-02T13:30:20Z",
+  "status": "open",
+  "event_id": "19cd4e77eb4b0ccc0a46af26273d2cc6",
+  "league": "I1",
+  "commence": "2027-01-02T14:00:00Z",
+  "home": "Fiorentina",
+  "away": "Lazio",
+  "market": "1X2",
+  "sel": "D",
+  "point": null,
+  "label": "Nul",
+  "book": "unibet_se",
+  "book_name": "Unibet SE",
+  "odds": 4.1,
+  "fair_odds": 4.026,
+  "p": 0.2484,
+  "edge": 0.0183,
+  "edge_bfx": 0.0292,
+  "kelly": 0.00148,
+  "stake_kelly": 1.48,
+  "tier": 1,
+  "confirmed": true,
+  "close_p": 0.24837,
+  "clv": 0.01832,
+  "result": null,
+  "pnl": null,
+  "score": null,
+  "primary": false,
+  "close_odds": 4.026
  }
 ]
